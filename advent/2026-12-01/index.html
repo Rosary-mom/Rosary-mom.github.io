@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Schatzkästchen · 01.12.2026 · Das Intro · Advent 2026</title>
+<style>
+@font-face{font-family:'Rosario';src:url('../fonts/Rosario-Regular.ttf') format('truetype');font-weight:400;font-style:normal}
+@font-face{font-family:'Rosario';src:url('../fonts/Rosario-Medium.ttf') format('truetype');font-weight:500;font-style:normal}
+@font-face{font-family:'Rosario';src:url('../fonts/Rosario-SemiBold.ttf') format('truetype');font-weight:600;font-style:normal}
+@font-face{font-family:'Rosario';src:url('../fonts/Rosario-Bold.ttf') format('truetype');font-weight:700;font-style:normal}
+@font-face{font-family:'RockwellXB';src:url('../fonts/RobotoSlab-ExtraBold.ttf') format('truetype');font-weight:800;font-style:normal}
+@font-face{font-family:'PalatinoCI';src:url('../fonts/texgyrepagella-regular.ttf') format('truetype');font-weight:400;font-style:normal}
+@font-face{font-family:'PalatinoCI';src:url('../fonts/texgyrepagella-italic.ttf') format('truetype');font-weight:400;font-style:italic}
+@font-face{font-family:'PalatinoCI';src:url('../fonts/texgyrepagella-bold.ttf') format('truetype');font-weight:700;font-style:normal}
+#mh-schatzkaestchen-2026-12-01{--sand:#F3EBDD;--sand-hell:#FCF5E0;--bord:#7B1E2B;--gold:#C9A227;--ink:#1F1A17;background:var(--sand);color:var(--ink);font-family:'Rosario','Palatino Linotype','Book Antiqua',serif;font-size:17px;line-height:1.65;max-width:720px;margin:0 auto;border:2px solid var(--gold);border-radius:8px;overflow:hidden;box-shadow:0 1px 0 rgba(201,162,39,.35);position:relative}
+#mh-schatzkaestchen-2026-12-01 .kopf{background:var(--bord);color:var(--sand);padding:9px 16px 8px;display:flex;justify-content:space-between;align-items:center;gap:12px;position:relative;z-index:3}
+#mh-schatzkaestchen-2026-12-01 .kopf .kicker{margin:0;font-family:'Rosario',serif;font-weight:500;font-size:.72em;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+#mh-schatzkaestchen-2026-12-01 .kopf .rechts{margin:0;font-size:.78em;color:var(--sand);white-space:nowrap}
+#mh-schatzkaestchen-2026-12-01 .goldlinie{height:4px;background:var(--gold);margin:0}
+#mh-schatzkaestchen-2026-12-01 .innen{padding:16px 18px 8px;position:relative;z-index:3}
+#mh-schatzkaestchen-2026-12-01 h2{font-family:'RockwellXB',Rockwell,'Roboto Slab',serif;font-weight:800;color:var(--bord);font-size:1.45em;line-height:1.2;margin:0 0 .15em}
+#mh-schatzkaestchen-2026-12-01 .unter{margin:0 0 0.85em;font-size:.86em;color:var(--bord);letter-spacing:.04em}
+#mh-schatzkaestchen-2026-12-01 p{margin:0 0 .85em}
+#mh-schatzkaestchen-2026-12-01 .formel{font-family:'PalatinoCI','Palatino Linotype','Book Antiqua',serif;font-style:italic;color:var(--bord);white-space:nowrap}
+#mh-schatzkaestchen-2026-12-01 .abschnitt-kopf{display:flex;align-items:center;gap:8px;margin:0 0 .45em;flex-wrap:wrap}
+#mh-schatzkaestchen-2026-12-01 .abschnitt-kopf h3{font-family:'RockwellXB',Rockwell,'Roboto Slab',serif;font-weight:800;color:var(--bord);font-size:1.05em;margin:0}
+#mh-schatzkaestchen-2026-12-01 .abschnitt-kopf .rolle{font-size:.72em;letter-spacing:.1em;text-transform:uppercase;color:#6a5a4c;font-weight:600}
+#mh-schatzkaestchen-2026-12-01 .diamond-icon{flex:0 0 14px;width:14px;height:14px;background:var(--bord);transform:rotate(45deg);box-shadow:0 0 0 2px var(--gold)}
+#mh-schatzkaestchen-2026-12-01 .nugget-icon{flex:0 0 18px;width:18px;height:13px;background:var(--gold);border-radius:60% 40% 55% 45%;box-shadow:inset -2px -1px 0 rgba(123,30,43,.25)}
+#mh-schatzkaestchen-2026-12-01 .diamant,#mh-schatzkaestchen-2026-12-01 .nugget,#mh-schatzkaestchen-2026-12-01 .klang-bild{background:var(--sand-hell);border:1px solid var(--gold);border-radius:6px;padding:12px 14px;margin:0 0 1em}
+#mh-schatzkaestchen-2026-12-01 .diamant{border-left:5px solid var(--bord)}
+#mh-schatzkaestchen-2026-12-01 .nugget{border-left:5px solid var(--gold)}
+#mh-schatzkaestchen-2026-12-01 .klang-bild{border-left:5px solid var(--bord)}
+#mh-schatzkaestchen-2026-12-01 .klang-bild audio,#mh-schatzkaestchen-2026-12-01 .klang-bild video{display:block;width:100%;max-width:100%;margin:0 0 .7em;background:#fff}
+#mh-schatzkaestchen-2026-12-01 .bibel{font-family:'PalatinoCI','Palatino Linotype','Book Antiqua',serif;background:#fff;border-left:5px solid var(--bord);padding:12px 16px;border-radius:0 8px 8px 0;margin:.7em 0 0}
+#mh-schatzkaestchen-2026-12-01 .bibel p{margin:0}
+#mh-schatzkaestchen-2026-12-01 .quelle{font-size:.8em;color:#6a5a4c;margin-top:.55em}
+#mh-schatzkaestchen-2026-12-01 .pruefen{display:inline-block;border:1px dashed var(--bord);color:var(--bord);background:#fff;padding:1px 8px;border-radius:3px;font-weight:700;letter-spacing:.03em;font-style:italic;font-size:.92em}
+#mh-schatzkaestchen-2026-12-01 .codefeld{background:var(--sand-hell);border:1px solid var(--gold);border-radius:6px;padding:10px 14px;margin:0 0 1em}
+#mh-schatzkaestchen-2026-12-01 .codefeld table{width:100%;border-collapse:collapse;font-size:.86em}
+#mh-schatzkaestchen-2026-12-01 .codefeld th{text-align:left;font-weight:600;color:var(--bord);padding:3px 10px 3px 0;vertical-align:top;white-space:nowrap;width:8.5em}
+#mh-schatzkaestchen-2026-12-01 .codefeld td{padding:3px 0;vertical-align:top}
+#mh-schatzkaestchen-2026-12-01 .platzhalter{display:inline-block;border:1px dashed var(--bord);color:var(--bord);background:#fff;padding:1px 8px;border-radius:3px;font-weight:700;letter-spacing:.04em}
+#mh-schatzkaestchen-2026-12-01 .limiter{font-size:.8em;font-style:italic;color:#6a5a4c;margin:0 0 .9em}
+#mh-schatzkaestchen-2026-12-01 .fuss{background:var(--bord);color:var(--sand);padding:8px 16px;font-size:.78em;position:relative;z-index:3}
+#mh-schatzkaestchen-2026-12-01 .fuss .goldlinie-oben{height:3px;background:var(--gold);margin:-8px -16px 7px}
+#mh-schatzkaestchen-2026-12-01 .byline{margin:0;font-size:.95em}
+/* SURPRISE-Laufband, eingeschaltet */
+#mh-schatzkaestchen-2026-12-01 .surprise-laufband{background:var(--bord);color:var(--sand);display:flex;align-items:stretch;overflow:hidden;min-height:2.15em;border-bottom:2px solid var(--gold);position:relative;z-index:4}
+#mh-schatzkaestchen-2026-12-01 .surprise-laufband .skicker{flex:0 0 auto;background:var(--gold);color:var(--bord);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.68em;padding:0 12px;display:flex;align-items:center}
+#mh-schatzkaestchen-2026-12-01 .surprise-laufband .band{overflow:hidden;flex:1;position:relative;mask-image:linear-gradient(to right,transparent 0,#000 18px,#000 calc(100% - 18px),transparent 100%)}
+#mh-schatzkaestchen-2026-12-01 .surprise-laufband .track{display:inline-block;white-space:nowrap;padding:6px 0 6px 24px;font-size:.86em;animation:mh-laufband-scroll 32s linear infinite;animation-delay:0s}
+#mh-schatzkaestchen-2026-12-01 .surprise-laufband.ist-aus{display:none}
+/* Sterntaler-Regen, eingeschaltet; Startpositionen schon sichtbar (Screenshot) */
+#mh-schatzkaestchen-2026-12-01 .sterntaler-regen{pointer-events:none;position:absolute;inset:0;overflow:hidden;z-index:2}
+#mh-schatzkaestchen-2026-12-01 .sterntaler-regen.ist-aus{display:none}
+#mh-schatzkaestchen-2026-12-01 .sterntaler-regen .taler{position:absolute;top:-14px;width:9px;height:9px;background:var(--gold);border-radius:50%;box-shadow:0 0 5px rgba(201,162,39,.9);opacity:.85;animation-name:mh-sterntaler-fall;animation-timing-function:linear;animation-iteration-count:infinite}
+#mh-schatzkaestchen-2026-12-01 .sterntaler-regen .taler.raute{border-radius:0;transform:rotate(45deg);width:8px;height:8px;background:var(--sand-hell);box-shadow:0 0 0 1px var(--gold),0 0 6px var(--gold)}
+@keyframes mh-laufband-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes mh-sterntaler-fall{0%{transform:translateY(0) rotate(0deg);opacity:0}8%{opacity:.9}85%{opacity:.75}100%{transform:translateY(780px) rotate(360deg);opacity:0}}
+
+*{box-sizing:border-box}
+body{margin:0;background:#e8dcc8;color:#1F1A17;font-family:'Rosario','Palatino Linotype',serif}
+.page{max-width:920px;margin:0 auto;padding:28px 18px 48px}
+h1.preview-title{font-family:'RockwellXB',Rockwell,'Roboto Slab',serif;font-weight:800;color:#7B1E2B;font-size:1.55rem;margin:1.2em 0 .35em}
+h2.abschnitt{font-family:'RockwellXB',Rockwell,'Roboto Slab',serif;font-weight:800;color:#7B1E2B;font-size:1.2rem;margin:2em 0 .4em;border-bottom:2px solid #C9A227;padding-bottom:.2em}
+.lead{font-family:'PalatinoCI','Palatino Linotype',serif;font-style:italic;margin:0 0 1.4em;color:#4a3f38}
+.karte-druck{
+  --sand:#F3EBDD;--sand-hell:#FCF5E0;--bord:#7B1E2B;--gold:#C9A227;--ink:#1F1A17;
+  width:100mm;height:54mm;background:var(--sand);color:var(--ink);
+  font-family:'Rosario','Palatino Linotype',serif;
+  border:0.8mm solid var(--gold);border-radius:1.2mm;overflow:hidden;
+  position:relative;box-sizing:border-box;
+}
+.karte-druck .k-kopf{background:var(--bord);color:var(--sand);height:8mm;display:flex;justify-content:space-between;align-items:flex-end;padding:0 2.8mm 1.6mm;font-size:5.6pt;letter-spacing:.08em;text-transform:uppercase;font-weight:500}
+.karte-druck .k-kopf .kr{letter-spacing:0;text-transform:none;font-size:5.2pt;font-weight:400}
+.karte-druck .k-gold{height:0.6mm;background:var(--gold)}
+.karte-druck .k-innen{display:flex;padding:2.2mm 2.8mm 0;height:calc(54mm - 8mm - 0.6mm - 6.2mm - 0.45mm);box-sizing:border-box}
+.karte-druck .k-text{flex:1;min-width:0;padding-right:2.4mm}
+.karte-druck .k-nr{font-family:'RockwellXB',Rockwell,'Roboto Slab',serif;font-weight:800;color:var(--bord);font-size:16pt;line-height:1;margin:0 0 0.6mm}
+.karte-druck .k-diamond{display:flex;align-items:flex-start;gap:1.6mm;margin:0}
+.karte-druck .k-dia{flex:0 0 3.2mm;width:3.2mm;height:3.2mm;background:var(--bord);transform:rotate(45deg);margin-top:1.1mm;box-shadow:0 0 0 0.4mm var(--gold)}
+.karte-druck .k-zeile{font-family:'PalatinoCI','Palatino Linotype',serif;font-size:7.6pt;line-height:1.3;margin:0;color:var(--ink)}
+.karte-druck .k-hint{margin:1.2mm 0 0;font-size:5.4pt;color:#6a5a4c}
+.karte-druck .k-qr{flex:0 0 28mm;width:28mm;height:28mm;background:var(--sand-hell);border:0.3mm dashed var(--gold);padding:1mm;align-self:center;display:flex;align-items:center;justify-content:center;font-size:6pt;color:var(--bord);text-align:center;letter-spacing:.04em;text-transform:uppercase;font-weight:700}
+.karte-druck .k-fuss{position:absolute;left:0;right:0;bottom:0;background:var(--bord);color:var(--sand);height:6.2mm;padding:0 2.8mm;display:flex;align-items:center;font-size:5pt;letter-spacing:.01em}
+.karte-druck .k-fuss::before{content:"";position:absolute;left:0;right:0;top:-0.45mm;height:0.45mm;background:var(--gold)}
+.karte-druck .k-innenlinie{position:absolute;left:0.9mm;right:0.9mm;top:0.9mm;bottom:0.9mm;border:0.25mm solid var(--gold);pointer-events:none;border-radius:0.4mm}
+.mass{font-size:12px;color:#6a5a4c;margin:6px 0 0}
+.hinweis{margin-top:28px;font-size:14px;color:#4a3f38;background:#F3EBDD;border:1px dashed #C9A227;padding:14px 16px;border-radius:8px}
+
+</style>
+</head>
+<body>
+<div class="page">
+<aside id="mh-schatzkaestchen-2026-12-01">
+<div class="sterntaler-regen" aria-hidden="true">
+<span class="taler" style="left:6%;animation-duration:7.5s;animation-delay:-1.2s;width:8px;height:8px" aria-hidden="true"></span>
+<span class="taler raute" style="left:14%;animation-duration:8.8s;animation-delay:-3.1s;width:10px;height:10px" aria-hidden="true"></span>
+<span class="taler" style="left:22%;animation-duration:6.4s;animation-delay:-0.4s;width:7px;height:7px" aria-hidden="true"></span>
+<span class="taler" style="left:31%;animation-duration:9.2s;animation-delay:-4.6s;width:9px;height:9px" aria-hidden="true"></span>
+<span class="taler raute" style="left:39%;animation-duration:7.0s;animation-delay:-2.0s;width:8px;height:8px" aria-hidden="true"></span>
+<span class="taler" style="left:47%;animation-duration:8.1s;animation-delay:-5.5s;width:11px;height:11px" aria-hidden="true"></span>
+<span class="taler" style="left:55%;animation-duration:6.8s;animation-delay:-1.7s;width:7px;height:7px" aria-hidden="true"></span>
+<span class="taler raute" style="left:63%;animation-duration:9.5s;animation-delay:-3.8s;width:9px;height:9px" aria-hidden="true"></span>
+<span class="taler" style="left:71%;animation-duration:7.3s;animation-delay:-0.8s;width:8px;height:8px" aria-hidden="true"></span>
+<span class="taler" style="left:78%;animation-duration:8.6s;animation-delay:-4.1s;width:10px;height:10px" aria-hidden="true"></span>
+<span class="taler raute" style="left:86%;animation-duration:6.9s;animation-delay:-2.6s;width:7px;height:7px" aria-hidden="true"></span>
+<span class="taler" style="left:93%;animation-duration:9.0s;animation-delay:-5.0s;width:9px;height:9px" aria-hidden="true"></span>
+<span class="taler" style="left:11%;animation-duration:10.2s;animation-delay:-6.2s;width:6px;height:6px" aria-hidden="true"></span>
+<span class="taler raute" style="left:58%;animation-duration:11.0s;animation-delay:-7.4s;width:8px;height:8px" aria-hidden="true"></span>
+<span class="taler" style="left:84%;animation-duration:10.5s;animation-delay:-3.3s;width:6px;height:6px" aria-hidden="true"></span>
+</div>
+<div class="surprise-laufband" data-status="an">
+<p class="skicker">SURPRISE</p>
+<div class="band"><div class="track">Breaking News  ·  21.11.2026, 13:55 (laut Lean-Erklärung)  ·  Q-Hebel: Zentrierung u = Q(s − 1/2), Q größer als null, als Arbeitsgrundlage der Riemann-Arbeiten. Im Vault belegt, nicht als Lean-zertifiziert ausgewiesen.  ·  Riemann- und Lean-Monitoring: Beweis, Formalisierung, Review und Hype getrennt halten. Verfahren angelegt, noch ohne Wochen-Digest in dieser Schatzkammer. Kein Lean-Zertifikat in den ausgewerteten Notizen zitiert.   ·   Breaking News  ·  21.11.2026, 13:55 (laut Lean-Erklärung)  ·  Q-Hebel: Zentrierung u = Q(s − 1/2), Q größer als null, als Arbeitsgrundlage der Riemann-Arbeiten. Im Vault belegt, nicht als Lean-zertifiziert ausgewiesen.  ·  Riemann- und Lean-Monitoring: Beweis, Formalisierung, Review und Hype getrennt halten. Verfahren angelegt, noch ohne Wochen-Digest in dieser Schatzkammer. Kein Lean-Zertifikat in den ausgewerteten Notizen zitiert.   ·   </div></div>
+</div>
+<div class="kopf">
+<p class="kicker">Licht aus der Schatzkammer</p>
+<p class="rechts">Tag 1</p>
+</div>
+<div class="goldlinie"></div>
+<div class="innen">
+<h2>Schatzkästchen</h2>
+<p class="unter">01.12.2026 · Das Intro · Die Mitte</p>
+<div class="diamant">
+<div class="abschnitt-kopf">
+<span class="diamond-icon" aria-hidden="true"></span>
+<h3>Diamond</h3>
+<span class="rolle">Q-Hebel-Kern</span>
+</div>
+<p>Eine Mitte ist nicht deshalb eine Mitte, weil wir sie mit einer bestimmten Ziffer beschriften. Sie ist eine Mitte, weil sich etwas auf sie bezieht. Der Q-Hebel schreibt das als <span class="formel">u = Q(s − 1/2)</span> und rückt so die Mitte in den Blick.</p><div class="bibel"><p>Die Kalenderkarte spricht von einem neuen Himmel und einer neuen Erde. Stelle: Offb 21,1.</p><p class="quelle">Elberfelder Bibel 2016.</p></div><p style="margin-top:.7em;margin-bottom:0">Nicht als Beweis, sondern als Bild: wie das Zeichen, das sich im All dreht, sucht der Blick nicht am Rand, sondern in der Mitte, bei der alles seinen Bezug hat.</p>
+</div>
+<div class="nugget">
+<div class="abschnitt-kopf">
+<span class="nugget-icon" aria-hidden="true"></span>
+<h3>Gold-Nugget</h3>
+<span class="rolle">praktischer Nutzen</span>
+</div>
+<p>Heute öffnet sich das erste Türchen. Lass den Tag von der Mitte her beginnen, nicht vom Lärm am Rand.</p>
+<p style="margin-bottom:0">Im Shop unter https://uwerosenkranz.com/wp/shop gibt es einen Geschenk-Hinweis mit dem Code <strong>cybermonday26</strong>. Zahlung nur per Vorkasse.</p>
+</div>
+<section class="klang-bild" aria-label="Klang und Bild">
+<div class="abschnitt-kopf">
+<h3>Klang und Bild</h3>
+<span class="rolle">Ton und Clip</span>
+</div>
+<p>Hier liegen Ton und Bild zum Türchen: Öffnen, Stimmung und Filmclip.</p>
+
+<p>Öffnen:</p>
+<audio controls preload="metadata" src="./audio/oeffnen.mp3">Datei: ./audio/oeffnen.mp3</audio>
+<p>Stimmung:</p>
+<audio controls preload="metadata" src="./audio/stimmung.mp3">Datei: ./audio/stimmung.mp3</audio>
+<p>Filmclip:</p>
+<video controls preload="metadata" src="./audio/clip.mp4" width="640">Datei: ./audio/clip.mp4</video>
+</section>
+<p class="limiter">Der Q-Hebel ist nicht als Lean-zertifiziert ausgewiesen. Die Brücke zur Schrift ist ein Gleichnis, kein Nachweis.</p>
+</div>
+<div class="fuss">
+<div class="goldlinie-oben"></div>
+<p class="byline">Archbishop Dr. (h.c. mult.) Uwe A. E. Rosenkranz</p>
+</div>
+</aside>
+</div>
+</body>
+</html>
