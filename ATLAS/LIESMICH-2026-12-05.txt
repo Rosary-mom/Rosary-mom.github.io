@@ -1,0 +1,65 @@
+BUFFETT-RECHERCHE-NOTEBOOK - LIESMICH (5.12.2026)
+=================================================
+
+Datei: buffett-recherche-2026-12-05.ipynb
+
+WAS ES IST
+Ein Jupyter-Notebook (Deutsch), das die frei erhältliche Sammlung
+"Warren Buffett Through the Years" (12mv2.com, 4.839 PDF-Seiten:
+Partnerschaftsbriefe 1957-1970, Berkshire-Aktionaersbriefe 1977-2022,
+Hauptversammlungen 1994-2020, Artikel, Charlie-Rose-Gespraeche) herunterlaedt
+und daraus eine private Recherche-Datenbank baut:
+ - Textextraktion je Seite mit Jahr und Dokumenttyp
+ - Teil-Dateien (Text und PDF) fuer den NotebookLM-Upload
+   (je unter 500.000 Woerter und unter 200 MB)
+ - Stichwortsuche (BM25) mit Seite, Jahr, Kontext; deutsche Suchbegriffe
+   werden ueber ein Glossar ins Englische uebersetzt
+ - optional semantische Suche (mehrsprachig, laeuft auch auf CPU, abschaltbar)
+ - Buffett-Kompass: 9 Kriterien mit geprueften Originalzitaten (Seite, Jahr),
+   Bewertungsbogen zu einem Unternehmen/Thema als Markdown und CSV
+ - optional yfinance-Kennzahlen (KGV, Eigenkapitalrendite, Verschuldung,
+   Free Cashflow) neben der Checkliste (abschaltbar)
+ - Export der Treffer als CSV
+Kein API-Schluessel, keine Kosten.
+
+WICHTIG
+ * KEINE ANLAGEBERATUNG. Nur Recherchehilfe. Keine Kauf-, Verkaufs- oder
+   Halteempfehlungen.
+ * Die Rechte an der Sammlung sind unklar: nur private Recherche. Das PDF und
+   die erzeugten Dateien nicht weitergeben oder veroeffentlichen.
+
+SCHRITTE - GOOGLE COLAB
+ 1. colab.research.google.com oeffnen (mit Google-Konto anmelden).
+ 2. Datei -> Notebook hochladen -> buffett-recherche-2026-12-05.ipynb waehlen.
+ 3. Laufzeit -> Alle ausfuehren. Der Download (ca. 42 MB) und die
+    Textextraktion dauern ca. 1-2 Minuten.
+ 4. Optional schneller: Laufzeit -> Laufzeittyp aendern -> GPU (T4), dann geht
+    die semantische Suche in wenigen Minuten. Ohne GPU: ca. 10-25 Minuten
+    oder in Abschnitt 1 USE_SEMANTIC = False setzen.
+ 5. Ergebnisse: linke Leiste -> Dateien -> buffett/notebooklm (Teile fuer
+    NotebookLM) und buffett/ergebnisse (CSV, Bewertungsboegen). Rechtsklick ->
+    Herunterladen.
+
+SCHRITTE - KAGGLE
+ 1. kaggle.com -> Create -> Import Notebook (Konto noetig) -> Datei hochladen.
+ 2. Rechts in den Notebook-Einstellungen (Session options) INTERNET
+    EINSCHALTEN. Ohne Internet schlagen Download, Modell-Download und
+    yfinance fehl. (Fuer Internet ist bei Kaggle meist eine Telefon-
+    verifizierung des Kontos noetig.)
+ 3. Run All. Ergebnisse erscheinen unter /kaggle/working/buffett/ im
+    Output-Reiter.
+
+SCHALTER (Abschnitt 1 im Notebook)
+ USE_SEMANTIC   True/False  semantische Suche
+ USE_YFINANCE   True/False  Kennzahlen ueber yfinance
+ MAKE_PDF_PARTS True/False  zusaetzlich Teil-PDFs erzeugen
+ SEMANTIC_PAGE_STRIDE       nur jede n-te Seite semantisch indexieren (Test)
+
+BEKANNTE GRENZEN
+ * Etwa 34 Seiten haben keinen Text (Scans): Walter-Schloss-Briefe,
+   Superinvestors-Artikel (S. 4512-4527), Paulson-Brief (S. 4547-4550) u. a.
+ * Der Brief fuer 2020 fehlt in der Sammlung.
+ * "Seite" = PDF-Seite der Sammlung (1-4839), nicht die Originalseite.
+ * An Briefgrenzen kann eine Seite zwei Briefe enthalten; sie wird dem
+   neuen Brief zugeordnet.
+ * yfinance nutzt Yahoo-Daten (inoffiziell, unverbindlich, kann ausfallen).
