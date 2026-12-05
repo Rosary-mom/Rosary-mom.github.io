@@ -12,21 +12,24 @@ und daraus eine private Recherche-Datenbank baut:
  - Textextraktion je Seite mit Jahr und Dokumenttyp
  - Teil-Dateien (Text und PDF) fuer den NotebookLM-Upload
    (je unter 500.000 Woerter und unter 200 MB)
- - Stichwortsuche (BM25) mit Seite, Jahr, Kontext; deutsche Suchbegriffe
+ - Stichwortsuche (BM25) mit Quelle, Seite, Jahr, Kontext; deutsche Suchbegriffe
    werden ueber ein Glossar ins Englische uebersetzt
  - optional semantische Suche (mehrsprachig, laeuft auch auf CPU, abschaltbar)
  - Buffett-Kompass: 9 Kriterien mit geprueften Originalzitaten (Seite, Jahr),
    Bewertungsbogen zu einem Unternehmen/Thema als Markdown und CSV
  - optional yfinance-Kennzahlen (KGV, Eigenkapitalrendite, Verschuldung,
    Free Cashflow) neben der Checkliste (abschaltbar)
+ - optional Zusatzquelle Leon 2003: Intro zu "Mind of Wall Street"
+   (Trostpreis beim Hanukka-Dreidel-Spiel, Ausgleich fuer fehlende
+   Buffett-Seiten). Wird nicht verkauft. Nur zur Laufzeit ueber den Link
+   geladen (USE_LEON = True/False). Im Bewertungsbogen optional je Kriterium.
  - Export der Treffer als CSV
 Kein API-Schluessel, keine Kosten.
 
 WICHTIG
  * KEINE ANLAGEBERATUNG. Nur Recherchehilfe. Keine Kauf-, Verkaufs- oder
    Halteempfehlungen.
- * Die Rechte an der Sammlung sind unklar: nur private Recherche. Das PDF und
-   die erzeugten Dateien nicht weitergeben oder veroeffentlichen.
+ * Nur zur privaten Recherche; die Dateien werden nicht verkauft.
 
 SCHRITTE - GOOGLE COLAB
  1. colab.research.google.com oeffnen (mit Google-Konto anmelden).
@@ -53,7 +56,9 @@ SCHALTER (Abschnitt 1 im Notebook)
  USE_SEMANTIC   True/False  semantische Suche
  USE_YFINANCE   True/False  Kennzahlen ueber yfinance
  MAKE_PDF_PARTS True/False  zusaetzlich Teil-PDFs erzeugen
- SEMANTIC_PAGE_STRIDE       nur jede n-te Seite semantisch indexieren (Test)
+ USE_LEON       True/False  Zusatzquelle Leon 2003 (Intro Mind of Wall Street)
+ SEMANTIC_PAGE_STRIDE       nur jede n-te Buffett-Seite semantisch indexieren (Test);
+                            Leon-Seiten werden trotzdem vollstaendig indexiert
 
 BEKANNTE GRENZEN
  * Etwa 34 Seiten haben keinen Text (Scans): Walter-Schloss-Briefe,
