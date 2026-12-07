@@ -1,0 +1,75 @@
+LIESMICH – Täglicher Blogbeitrag „Abrahamitischer Segen heute“ (Num 6,24–27)
+Stand: 7. Dezember 2026, Europe/Berlin
+
+Nichts davon ist veröffentlicht. Nichts wurde hochgeladen. Diese Datei
+ist nur die Anleitung für dich. Veröffentlicht wird erst nach deinem Ja.
+
+1. Bilder
+
+  haussegen-numeri-6.webp
+  (1920×1080, WebP, unter 400 KB) – bildhafte Fassung als Titelbild
+
+  haussegen-wand-1.webp
+  (2100×2800, WebP, unter 400 KB) – klarere Aufnahme des Haussegens an der Wand
+
+  haussegen-wand-2.webp
+  (2100×2800, WebP, unter 400 KB) – zweite Aufnahme, im Sonnenlicht etwas aufgehellt
+
+Adressen, sobald der Ordner im Repo liegt:
+
+  https://rosary-mom.github.io/blog/2026-12-07-abrahamitischer-segen/haussegen-numeri-6.webp
+  https://rosary-mom.github.io/blog/2026-12-07-abrahamitischer-segen/haussegen-wand-1.webp
+  https://rosary-mom.github.io/blog/2026-12-07-abrahamitischer-segen/haussegen-wand-2.webp
+
+Diese Adressen sind in den HTML-Dateien bereits eingetragen. Die HTML-Dateien
+lade bitte nicht auf den Server. Sie sind zum Einfügen in den jeweiligen Editor.
+
+Die Wandfotos sind nur in der Ausrichtung korrigiert und verkleinert.
+Es gab keine Belichtungs- oder Farbretusche, damit sie authentisch bleiben.
+
+2. Welche HTML-Datei für welche Seite
+
+- WordPress (rosary.health oder uwerosenkranz.com):
+  Datei wordpress-paste-2026-12-07.html
+  Im Beitrag als Block „Individuelles HTML“ / „Eigenes HTML“ einfügen
+  (der Inhalt beginnt mit <!-- wp:html -->). Ein einziger Custom-HTML-Block.
+
+- Blogger (rosary-news.blogspot):
+  Datei blogger-paste-2026-12-07.html
+  Im HTML-Editor einfügen. Diese Fassung hat keine WordPress-Kommentare.
+
+index-2026-12-07.html (und index.html) im Ordner ist nur die lokale Vorschau.
+Die Dateien ohne Datum im Namen sind inhaltlich gleich.
+
+3. Inhalt in Kürze
+
+- Mitte: Num 6,24–27 (Elberfelder Bibel 2016) und der Haussegen an der Wand.
+- Dazu: der abrahamitische Segen (Gen 12,2–3; Gen 18,19), Gal 3,6–14,
+  und Mt 18,3 (Umkehr und werden wie die Kinder).
+- Zur Frage „Hohepriester im eigenen Haus“: Bild der Verantwortung ja;
+  Christus ist der große Hohepriester; königliches Priestertum der Gemeinde;
+  genauere Formulierung: „ein vom Hohepriester Christus berufener Diener
+  und geistlicher Verantwortlicher im Haus.“
+- Quellen [1] Taylor und [2] Robinson mit Logos-Links.
+
+4. Einbettungen
+
+- Wandfotos: nach dem Titelbild, nebeneinander auf breiten Screens, untereinander auf dem Handy.
+- Video: BibleProject – Deutsch, „Fluch und Segen“
+  https://www.youtube.com/watch?v=wfBTZhrLhmA
+  oEmbed geprüft: HTTP 200 am 7. Dezember 2026.
+- Karte: OpenStreetMap, Gegend von Mamre, biblisch bei Hebron.
+- Grafik: SVG „Der Strom des Segens“ (Abraham, Israel/Aaron, Christus, Haus, Völker).
+- Simulation: fünf Regler, Wert 0–100, Rangliste nur lokal (localStorage).
+
+5. Ordner
+
+Box, Repo-Ordner:
+  /workspace/Rosary-mom.github.io/blog/2026-12-07-abrahamitischer-segen/
+Box, Arbeitsordner:
+  /workspace/brain/blog/2026-12-07-abrahamitischer-segen/
+Logos-Antwort (intern):
+  /workspace/brain/logos-preinsight/2026-12-07.md
+
+Veröffentlicht oder ins Repo geschoben wird weiterhin nur nach deinem
+ausdrücklichen Ja.

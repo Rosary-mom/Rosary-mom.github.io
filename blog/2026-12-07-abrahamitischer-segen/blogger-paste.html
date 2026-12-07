@@ -1,0 +1,309 @@
+<link href="https://fonts.googleapis.com/css2?family=Rosario:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+#mh-abraham-segen{background:linear-gradient(180deg,#f7f1e6 0%,#f3ece0 25%,#efe6d6 50%,#e8dcc8 75%,#dccaa8 100%)!important;background-color:#efe6d6!important;color:#1a1210!important;font:19px/1.7 Rosario,Palatino,'Palatino Linotype','Book Antiqua',Georgia,serif!important;max-width:900px;width:auto!important;margin:0 auto!important;padding:16px!important;border-radius:16px;box-sizing:border-box!important;overflow-wrap:break-word;overflow-x:hidden!important;border-top:6px solid #6b1028;border-bottom:6px solid #b8902f}
+#mh-abraham-segen *{box-sizing:border-box}
+#mh-abraham-segen p,#mh-abraham-segen li,#mh-abraham-segen figcaption,#mh-abraham-segen label,#mh-abraham-segen td,#mh-abraham-segen th,#mh-abraham-segen output{color:#1a1210!important;font-size:19px!important;line-height:1.7!important}
+#mh-abraham-segen h1,#mh-abraham-segen h2,#mh-abraham-segen h3{font-family:'Rockwell Extra Bold',Rockwell,'Roboto Slab',Georgia,serif!important;font-weight:800;color:#5a0d20!important;line-height:1.25!important;margin:1.15em 0 .45em;max-width:100%!important}
+#mh-abraham-segen h1{font-size:2.05em!important;text-align:center;margin:.1em 0 .4em}
+#mh-abraham-segen h2{font-size:1.45em!important;border-bottom:4px solid #b8902f;padding-bottom:.2em}
+#mh-abraham-segen h3{font-size:1.2em!important}
+#mh-abraham-segen a{color:#4a0a1a!important;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+#mh-abraham-segen a:hover{background:#efe6d6!important;color:#1a1210!important}
+#mh-abraham-segen a:focus,#mh-abraham-segen a:focus-visible,#mh-abraham-segen button:focus,#mh-abraham-segen button:focus-visible,#mh-abraham-segen input:focus,#mh-abraham-segen input:focus-visible{outline:3px solid #1a1210!important;outline-offset:3px;box-shadow:0 0 0 6px #f0d58a}
+#mh-abraham-segen img{max-width:100%!important;height:auto!important;display:block}
+#mh-abraham-segen .kicker{text-align:center;color:#6b1028!important;letter-spacing:.14em;text-transform:uppercase;font-size:.85em!important;font-weight:700;margin:0 0 .5em}
+#mh-abraham-segen .lead{text-align:center;font-style:italic;margin:0 0 .4em}
+#mh-abraham-segen .lesen{background:rgba(247,241,230,.92)!important;color:#1a1210!important;padding:20px 22px;border-radius:12px;box-shadow:0 4px 18px rgba(26,18,12,.16);max-width:100%!important;position:relative;z-index:1}
+#mh-abraham-segen .lesen>h2:first-child,#mh-abraham-segen .lesen>h3:first-child{margin-top:0}
+#mh-abraham-segen .hero{background:linear-gradient(180deg,#f7f1e6 0%,#e8d9b0 40%,#c4a15a 70%,#6b1028 100%)!important;background-color:#6b1028!important;padding:36px 16px;border-radius:14px;margin:0 0 16px;max-width:100%!important}
+#mh-abraham-segen .mh-glatt-sandmorgen{background:linear-gradient(180deg,#f7f1e6 0%,#efe6d6 25%,#e8d9b0 50%,#dccaa8 75%,#c4a15a 100%)!important;background-color:#f7f1e6!important}
+#mh-abraham-segen .mh-glatt-weihrauchhimmel{background:linear-gradient(180deg,#f7f1e6 0%,#e8d9b0 25%,#c4a15a 50%,#6b1028 75%,#2a0810 100%)!important;background-color:#f7f1e6!important}
+#mh-abraham-segen .mh-glatt-pergament{background:linear-gradient(180deg,#f7f1e6 0%,#f3ece0 25%,#efe6d6 50%,#e8dcc8 75%,#dccaa8 100%)!important;background-color:#f7f1e6!important}
+#mh-abraham-segen .mh-glatt-zedernschatten{background:linear-gradient(180deg,#efe6d6 0%,#c4b098 25%,#3d2a1c 50%,#2a1c14 75%,#1a120c 100%)!important;background-color:#efe6d6!important}
+#mh-abraham-segen .block{padding:22px 14px;border-radius:14px;margin:1.15em 0;max-width:100%!important;position:relative}
+#mh-abraham-segen .bibel{font-family:Palatino,'Palatino Linotype','Book Antiqua',Georgia,serif!important;background:rgba(247,241,230,.92)!important;border-left:6px solid #6b1028;padding:16px 20px;border-radius:0 10px 10px 0;margin:1em 0}
+#mh-abraham-segen .quelle{color:#3d322c!important;margin-top:.6em}
+#mh-abraham-segen .kern{font-family:Palatino,'Palatino Linotype','Book Antiqua',Georgia,serif!important;font-size:1.15em!important;text-align:center;color:#5a0d20!important;border:3px solid #b8902f;border-radius:12px;padding:18px;background:rgba(247,241,230,.92)!important;margin:1em 0}
+#mh-abraham-segen figure{margin:1.4em 0;text-align:center;max-width:100%!important}
+#mh-abraham-segen figure img{border-radius:12px;border:3px solid #b8902f;margin:0 auto}
+#mh-abraham-segen figcaption{font-style:italic;color:#3d322c!important;margin-top:8px}
+#mh-abraham-segen .card,#mh-abraham-segen .sim{background:linear-gradient(180deg,#f7f1e6 0%,#efe6d6 50%,#e8d9b0 100%)!important;background-color:#efe6d6!important;border:3px solid #1a1210;border-radius:12px;padding:16px 20px;margin:1em 0;max-width:100%!important}
+#mh-abraham-segen .sim{border-width:4px;border-color:#4a0a1a}
+#mh-abraham-segen table{width:100%!important;border-collapse:collapse;max-width:100%!important}
+#mh-abraham-segen th{background:#6b1028!important;color:#fff!important;text-align:left;padding:8px 10px}
+#mh-abraham-segen td{padding:8px 10px;border-bottom:1px solid #d3c19f;vertical-align:top;background:transparent}
+#mh-abraham-segen .sim label{display:block;font-weight:700;margin-top:16px;max-width:100%!important}
+#mh-abraham-segen .sim .zeile{display:flex;align-items:center;gap:12px;max-width:100%!important}
+#mh-abraham-segen .sim output,#mh-abraham-segen .sim .val{min-width:3.2ch;font-weight:800;font-size:1.15em!important;text-align:right;color:#5a0d20!important;float:none}
+#mh-abraham-segen .sim input[type=range]{flex:1;min-width:0;width:100%;height:44px;margin:0;background:transparent;accent-color:#4a0a1a;cursor:pointer;-webkit-appearance:none;appearance:none;max-width:100%!important}
+#mh-abraham-segen .sim input[type=range]::-webkit-slider-runnable-track{height:12px;background:#6b5a4e;border-radius:6px}
+#mh-abraham-segen .sim input[type=range]::-moz-range-track{height:12px;background:#6b5a4e;border-radius:6px}
+#mh-abraham-segen .sim input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:44px;height:44px;margin-top:-16px;border-radius:50%;background:#4a0a1a;border:4px solid #f0d58a;box-shadow:0 0 0 2px #1a1210}
+#mh-abraham-segen .sim input[type=range]::-moz-range-thumb{width:36px;height:36px;border-radius:50%;background:#4a0a1a;border:4px solid #f0d58a;box-shadow:0 0 0 2px #1a1210}
+#mh-abraham-segen .sim input[type=text]{font:1em inherit!important;min-height:48px;padding:8px 12px;border:3px solid #1a1210;background:#fff!important;color:#1a1210!important;width:100%;max-width:30rem!important}
+#mh-abraham-segen .score{font-family:'Rockwell Extra Bold',Rockwell,'Roboto Slab',Georgia,serif;font-size:2.6em!important;line-height:1.1!important;color:#5a0d20!important;text-align:center;margin:.35em 0 0;max-width:none!important}
+#mh-abraham-segen .bar{height:20px;background:#fff!important;border:3px solid #1a1210;border-radius:7px;overflow:hidden;max-width:100%!important}
+#mh-abraham-segen .bar i{display:block;height:100%;background:linear-gradient(90deg,#6b1028,#4a0a1a)!important;width:50%}
+#mh-abraham-segen .stufe{font-weight:700;text-align:center;font-style:italic;margin:.5em 0 0}
+#mh-abraham-segen button,#mh-abraham-segen .btn{display:inline-block;min-height:48px;padding:10px 16px;background:linear-gradient(180deg,#6b1028 0%,#4a0a1a 55%,#2a0810 100%)!important;background-color:#4a0a1a!important;color:#fff!important;font:700 1em/1.3 inherit!important;border:3px solid #4a0a1a;border-radius:8px;cursor:pointer;margin:6px 8px 0 0;text-align:center}
+#mh-abraham-segen button:hover,#mh-abraham-segen .btn:hover{background:#1a120c!important;color:#fff!important}
+#mh-abraham-segen button.alt{background:linear-gradient(180deg,#d4bc70 0%,#c4a15a 100%)!important;background-color:#d4bc70!important;color:#1a120c!important;border-color:#1a1210}
+#mh-abraham-segen ol.rank{padding-left:1.5em}
+#mh-abraham-segen ol.rank li{padding:3px 0}
+#mh-abraham-segen .gebet{font-style:italic;text-align:center}
+#mh-abraham-segen .autor{text-align:center;font-weight:800;color:#5a0d20!important;margin-top:1.5em;font-size:1.08em!important}
+#mh-abraham-segen .fn{font-size:.85em;vertical-align:super}
+#mh-abraham-segen .liste-fragen li{margin:.4em 0}
+#mh-abraham-segen .actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px;max-width:100%!important}
+#mh-abraham-segen .handeln{margin:.8em 0;padding:14px 18px;border:3px solid #1a1210;border-left:10px solid #6b1028;border-radius:10px;background:rgba(247,241,230,.92)!important}
+#mh-abraham-segen .handeln h3{margin-top:0}
+#mh-abraham-segen .video{position:relative;padding-bottom:56.25%;height:0;border:3px solid #b8902f;border-radius:12px;overflow:hidden;max-width:100%!important;margin:0 0 1em}
+#mh-abraham-segen .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+#mh-abraham-segen .map{width:100%;height:380px;border:3px solid #b8902f;border-radius:12px;max-width:100%!important}
+#mh-abraham-segen svg{max-width:100%;height:auto;display:block;margin:0 auto}
+#mh-abraham-segen .grafik{background:rgba(247,241,230,.92)!important;border:3px solid #1a1210;border-radius:12px;padding:12px 12px 8px;margin:1em 0;max-width:100%!important}
+
+#mh-abraham-segen .wandfotos{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0;max-width:100%!important}
+#mh-abraham-segen .wandfotos img{width:100%!important;height:auto!important;border-radius:12px;border:3px solid #b8902f;margin:0}
+#mh-abraham-segen figure.wandfotos-wrap{margin:1.4em 0;text-align:center;max-width:100%!important}
+
+@media (max-width:600px){#mh-abraham-segen{padding:10px!important;border-radius:10px}#mh-abraham-segen h1{font-size:1.55em!important}#mh-abraham-segen .lesen{padding:14px}#mh-abraham-segen table,#mh-abraham-segen thead,#mh-abraham-segen tbody,#mh-abraham-segen th,#mh-abraham-segen td,#mh-abraham-segen tr{display:block!important;width:100%!important}#mh-abraham-segen th{margin-top:8px}#mh-abraham-segen .sim .zeile{flex-wrap:wrap}#mh-abraham-segen .wandfotos{grid-template-columns:1fr}}
+</style>
+<div id="mh-abraham-segen">
+<div class="hero">
+<div class="lesen">
+<p class="kicker">Magnifica Humanitas · Andacht · 7. Dezember 2026</p>
+<h1>Abrahamitischer Segen heute</h1>
+<p class="lead">Diesen Segen haben wir als Spruch im Hause hängen. Wie wird der abrahamitische Segen im Hier und Heute wirksam? Und was hat Umkehr und das Werden wie die Kinder damit zu tun?</p>
+</div>
+</div>
+
+<figure>
+<img src="https://rosary-mom.github.io/blog/2026-12-07-abrahamitischer-segen/haussegen-numeri-6.webp" width="1920" height="1080" alt="Haussegen mit Numeri 6: Der HERR segne dich und behüte dich. Aquarellblumen auf hellem Grund.">
+<figcaption>Eine bildhafte Fassung des aaronitischen Segens. Den Spruch selbst haben wir als deutsch-hebräischen Haussegen an der Wand.</figcaption>
+</figure>
+
+<figure class="wandfotos-wrap">
+<div class="wandfotos">
+<img src="https://rosary-mom.github.io/blog/2026-12-07-abrahamitischer-segen/haussegen-wand-1.webp" width="2100" height="2800" alt="Haussegen an der Wand: der aaronitische Segen auf Deutsch und Hebräisch, mit Menora und Jerusalem-Motiv, im Morgenlicht.">
+<img src="https://rosary-mom.github.io/blog/2026-12-07-abrahamitischer-segen/haussegen-wand-2.webp" width="2100" height="2800" alt="Zweite Aufnahme desselben Haussegens an der Wand, deutsch und hebräisch, im Licht der Morgensonne.">
+</div>
+<figcaption>Unser Haussegen an der Wand – deutsch und hebräisch, im Licht der Morgensonne.</figcaption>
+</figure>
+
+<h2>Der Bibeltext</h2>
+<div class="bibel">
+<p>Der HERR segne dich und behüte dich!<br>
+Der HERR lasse sein Angesicht über dir leuchten und sei dir gnädig!<br>
+Der HERR erhebe sein Angesicht auf dich und gebe dir Frieden!<br>
+Und so sollen sie meinen Namen auf die Söhne Israel legen, und ich werde sie segnen.</p>
+<p class="quelle">Elberfelder Bibel, SCM R. Brockhaus; Christliche Verlagsgesellschaft, Witten; Dillenburg 2016, Num 6,24–27. (<a href="https://ref.ly/logosref/bible$2Belber2016.4.6.24-4.6.27">Num 6,24–27 in Logos</a>)</p>
+</div>
+
+<div class="kern">Der Segen Abrahams ist nicht zuerst ein Versprechen persönlichen Wohlstands. Gott segnet, damit sein Segen durch ein Haus zu anderen weitergeht. Im Neuen Testament kommt dieser Segen in Christus zu den Völkern. Im Haus wird er wirksam, wo Menschen ihn wie Kinder empfangen und selbst zum Segen werden.</div>
+
+<div class="block mh-glatt-pergament">
+<div class="lesen">
+<h2>Damals: Der Segen über Israel und die Verheißung an Abraham</h2>
+<p>Numeri 6,22–27 steht in der Wüstenzeit. Der HERR sagt dem Mose, Aaron und seine Söhne sollen die Söhne Israel segnen. Der Segen hat drei Glieder, und jedes beginnt mit dem Namen des HERRN: Er segnet und behütet. Er lässt sein Angesicht leuchten und ist gnädig. Er erhebt sein Angesicht und gibt Frieden. Nicht der Priester erzeugt den Segen. Er spricht ihn zu. Vers 27 macht den Grundsatz klar: Sie sollen den Namen des HERRN auf die Söhne Israel legen, und Gott selbst wird sie segnen.</p>
+<p>Auf dem Haussegen an der Wand steht der Segen deutsch und hebräisch, mit Menora und einem Jerusalem-Motiv. Die dritte Zeile lautet dort: Der Herr erhebe sein Angesicht zu dir hin und gewähre dir Frieden. Die Elberfelder Bibel 2016 sagt: Der HERR erhebe sein Angesicht auf dich und gebe dir Frieden. Beides trägt denselben Grundton: Gottes zugewandtes Angesicht und der Frieden, den er schenkt. Das Schild ist dann keine magische Formel, sondern eine sichtbare Erinnerung an Verheißung und Auftrag.</p>
+<p>Dieser priesterliche Segen steht in einem größeren Rahmen. In Genesis 12,2–3 (<a href="https://ref.ly/logosref/bible$2Belber2016.1.12.2-1.12.3">Logos</a>) gehören zwei Seiten zusammen: Gott segnet Abraham, und Abraham soll selbst „ein Segen sein“. Der abrahamitische Segen ist Gottes Zusage, durch Abraham und seine Nachkommenschaft Segen für alle Völker zu bringen. Genesis 18,19 (<a href="https://ref.ly/logosref/bible$2Belber2016.1.18.19">Logos</a>) verbindet diese Berufung mit dem Haus: Abraham soll den Seinen den Weg des HERRN, Gerechtigkeit und Recht, befehlen.</p>
+</div>
+</div>
+
+<h2>Der Strom des Segens</h2>
+<div class="grafik">
+<svg viewBox="0 0 900 260" role="img" aria-label="Grafik: Der Strom des Segens fließt von Abraham über Israel und Aaron zu Christus, von dort ins Haus und zu den Völkern.">
+<text x="450" y="28" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="22" font-weight="700" fill="#5a0d20">Der Strom des Segens</text>
+<rect x="16" y="58" width="148" height="130" rx="12" fill="#f7f1e6" stroke="#6b1028" stroke-width="3"/>
+<text x="90" y="96" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="18" font-weight="700" fill="#1a1210">Abraham</text>
+<text x="90" y="126" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="14" fill="#1a1210">Gott segnet</text>
+<text x="90" y="148" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="14" fill="#1a1210">„sei ein Segen“</text>
+<text x="90" y="170" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="13" fill="#3d322c">Gen 12,2–3</text>
+<polygon points="172,123 198,123 198,113 222,133 198,153 198,143 172,143" fill="#6b1028"/>
+<rect x="230" y="58" width="148" height="130" rx="12" fill="#f7f1e6" stroke="#6b1028" stroke-width="3"/>
+<text x="304" y="96" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="18" font-weight="700" fill="#1a1210">Israel und Aaron</text>
+<text x="304" y="126" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="14" fill="#1a1210">Der Name des</text>
+<text x="304" y="148" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="14" fill="#1a1210">HERRN wird gelegt</text>
+<text x="304" y="170" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="13" fill="#3d322c">Num 6,24–27</text>
+<polygon points="386,123 412,123 412,113 436,133 412,153 412,143 386,143" fill="#6b1028"/>
+<rect x="444" y="58" width="148" height="130" rx="12" fill="#6b1028" stroke="#b8902f" stroke-width="3"/>
+<text x="518" y="96" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="18" font-weight="700" fill="#ffffff">Christus</text>
+<text x="518" y="126" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="14" fill="#ffffff">Der große</text>
+<text x="518" y="148" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="14" fill="#ffffff">Hohepriester</text>
+<text x="518" y="170" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="13" fill="#f7f1e6">Gal 3 · Hebr 10</text>
+<polygon points="600,123 626,123 626,113 650,133 626,153 626,143 600,143" fill="#6b1028"/>
+<rect x="658" y="50" width="110" height="70" rx="12" fill="#f7f1e6" stroke="#6b1028" stroke-width="3"/>
+<text x="713" y="80" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="16" font-weight="700" fill="#1a1210">Das Haus</text>
+<text x="713" y="104" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="13" fill="#3d322c">Gen 18,19</text>
+<polygon points="713,120 703,136 723,136" fill="#6b1028"/>
+<rect x="658" y="140" width="110" height="70" rx="12" fill="#f7f1e6" stroke="#6b1028" stroke-width="3"/>
+<text x="713" y="170" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="16" font-weight="700" fill="#1a1210">Die Völker</text>
+<text x="713" y="194" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="13" fill="#3d322c">Gal 3,14</text>
+<text x="450" y="236" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="15" fill="#1a1210">Gott segnet, damit sein Segen durch dieses Haus weitergeht.</text>
+</svg>
+<p class="quelle">Von Abraham über Israel und den aaronitischen Segen zu Christus, und von ihm ins Haus und zu den Völkern.</p>
+</div>
+
+<div class="block mh-glatt-sandmorgen">
+<div class="lesen">
+<h2>Zum Hören und Einordnen</h2>
+<p>Das BibleProject – Deutsch verfolgt das Thema Segen und Fluch durch die ganze Schrift: Gott segnet, damit Leben wächst und weitergegeben wird. Auch Abraham und Sara kommen darin vor, gesegnet, um ein Segen zu sein.</p>
+<div class="video"><iframe src="https://www.youtube.com/embed/wfBTZhrLhmA" title="BibleProject – Deutsch: Fluch und Segen" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<p class="quelle">Video: BibleProject – Deutsch, <em>Fluch und Segen</em>, geprüft über youtube.com/oembed (HTTP 200, 7. Dezember 2026).</p>
+</div>
+</div>
+
+<div class="block mh-glatt-pergament">
+<div class="lesen">
+<h3>Mamre: Ein Haus, das den HERRN bewirtet</h3>
+<p>Nach Genesis 18 empfängt Abraham bei den Terebinthen von Mamre den HERRN als Gast. Dort fällt auch das Wort über das Haus: Abraham soll den Seinen den Weg des HERRN lehren, Gerechtigkeit und Recht.</p>
+<iframe class="map" title="Karte: Die Gegend von Mamre, biblisch bei Hebron (OpenStreetMap)" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=35.05%2C31.50%2C35.18%2C31.62&amp;layer=mapnik&amp;marker=31.5567%2C35.1056"></iframe>
+<p class="quelle">Die Gegend von Mamre, biblisch bei Hebron, Ort der Abraham-Erzählung in Genesis 18. Karte © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap-Mitwirkende</a>.</p>
+</div>
+</div>
+
+<div class="block mh-glatt-weihrauchhimmel">
+<div class="lesen">
+<h2>Heute: Wie der Segen wirksam wird</h2>
+<p>Im Neuen Testament wird die Verheißung an Abraham auf Jesus Christus zugespitzt. Paulus versteht den Segen Abrahams als das Evangelium, das schon Abraham angekündigt wurde: Menschen aus allen Völkern werden durch den Glauben gerechtfertigt und empfangen in Christus die Verheißung des Geistes (Gal 3,6–14, <a href="https://ref.ly/logosref/bible$2Belber2016.69.3.6-69.3.14">Logos</a>).</p>
+<p>Darum wird der Segen heute vor allem in diesen Formen sichtbar:</p>
+<div class="handeln">
+<h3>1. Zugehörigkeit zu Christus</h3>
+<p>Wer Christus angehört, ist nach Galater 3 „Abrahams Nachkomme“ und Erbe der Verheißung: nicht aufgrund ethnischer Abstammung, sondern durch den Glauben.</p>
+</div>
+<div class="handeln">
+<h3>2. Der Heilige Geist</h3>
+<p>Galater 3,14 (<a href="https://ref.ly/logosref/bible$2Belber2016.69.3.14">Logos</a>) nennt ausdrücklich den Empfang der Verheißung des Geistes als Ziel des abrahamitischen Segens.</p>
+</div>
+<div class="handeln">
+<h3>3. Segen für andere</h3>
+<p>Der Empfang bleibt nicht privat. Abrahams Berufung enthält den Auftrag, selbst zum Segen zu werden. Paulus beschreibt die Erfüllung als Segen, der zu den Nationen kommt.<a class="fn" href="https://ref.ly/res/LLS:TYNBUL_63/2025-10-13T16:49:51Z/779007?len=273">[1]</a></p>
+</div>
+<div class="handeln">
+<h3>4. Ein Leben nach Gottes Weg</h3>
+<p>Genesis 18,19 verbindet die Berufung mit der Verantwortung, das Haus den Weg des HERRN, Gerechtigkeit und Recht zu lehren. Ein Haus empfängt den Segen, indem es ihn lebt und weitergibt.</p>
+</div>
+</div>
+</div>
+
+<div class="block mh-glatt-sandmorgen">
+<div class="lesen">
+<h2>Umkehr und werden wie die Kinder</h2>
+<div class="bibel">
+<p>Wahrlich, ich sage euch: Wenn ihr nicht umkehrt und werdet wie die Kinder, so werdet ihr nicht in das Reich der Himmel hineinkommen.</p>
+<p class="quelle">Elberfelder Bibel, SCM R. Brockhaus; Christliche Verlagsgesellschaft, Witten; Dillenburg 2016, Mt 18,3. (<a href="https://ref.ly/logosref/bible$2Belber2016.61.18.3">Mt 18,3 in Logos</a>)</p>
+</div>
+<p>Im Advent kommt uns dieser Vers besonders nah. Die Umkehr ist möglich, und das Reich der Himmel wird denen zugesagt, die wie Kinder empfangen. Der Segen über einem Haus beginnt nicht mit Würde, Amt oder Stärke. Er beginnt dort, wo jemand sich dem HERRN zuwendet, klein wird und den Frieden Gottes annimmt, wie ein Kind eine Gabe annimmt.</p>
+<p>„Wie die Kinder werden“ heißt nicht, kindisch zu werden. Es heißt: angewiesen bleiben, empfänglich bleiben, bereit zur Umkehr. Gerade so kann ein Haus ein Ort des Segens sein: nicht weil es vollkommen wäre, sondern weil es von Christus her empfängt und diesen Empfang nicht für sich behält.</p>
+</div>
+</div>
+
+<div class="block mh-glatt-zedernschatten">
+<div class="lesen">
+<h2>„Hohepriester im eigenen Haus“?</h2>
+<p>Die Frage ist gut und wächst aus einem gelebten Haussegen. Als Bild für geistliche Verantwortung im Haushalt trägt die Wendung etwas Wahres in sich. Ein christliches Haus soll den Glauben nicht nur auf dem Papier tragen, sondern Gottes Weg durch Gebet, Wahrhaftigkeit, Barmherzigkeit, Gerechtigkeit und gelebte Unterweisung sichtbar machen. Genesis 18,19 ist dafür ein wichtiger Bezugspunkt.</p>
+<p>Als eigentliche theologische Bezeichnung ist „Hohepriester im eigenen Haus“ jedoch leicht missverständlich. Im Neuen Testament ist Jesus der große Hohepriester über Gottes Haus. Durch ihn haben alle Glaubenden Zugang zu Gott (Hebr 10,19–23, <a href="https://ref.ly/logosref/bible$2Belber2016.79.10.19-79.10.23">Logos</a>). Das Priestertum wird nicht einem Familienoberhaupt exklusiv übertragen, sondern der ganzen Gemeinde zugesprochen: Die Glaubenden insgesamt sind ein „königliches Priestertum“ (1. Petr 2,9–10, <a href="https://ref.ly/logosref/bible$2Belber2016.81.2.9-81.2.10">Logos</a>). Auch der Zugang zu Gott ist gemeinschaftlich und nicht an eine besondere Hausperson gebunden. Die Gemeinde wird als Gottes Haus und als geistlicher Tempel beschrieben (Eph 2,18–22, <a href="https://ref.ly/logosref/bible$2Belber2016.70.2.18-70.2.22">Logos</a>).</p>
+<p>Die Wendung hat eine historische Vorgeschichte. Im Puritanismus wurde die Vorstellung geprägt: „every father a priest in his own family“ – jeder Vater solle geistliche Verantwortung für seine Familie übernehmen.<a class="fn" href="https://ref.ly/res/LLS:JDFMV03ISSUE01/2025-10-09T15:59:28Z/102338?len=350">[2]</a> Das war eine wichtige Betonung häuslicher Glaubenspraxis, ist aber nicht dasselbe wie ein besonderes neutestamentliches Priesteramt.</p>
+<p>Eine biblisch genauere Formulierung wäre daher: nicht „Hohepriester im eigenen Haus“, sondern „ein vom Hohepriester Christus berufener Diener und geistlicher Verantwortlicher im Haus“. Diese Verantwortung ist keine geistliche Herrschaft und keine alleinige Vermittlung zwischen Gott und der Familie.</p>
+<p>Der abrahamitische Segen wird im Haushalt wirksam, wenn das Haus von Christus her empfängt und dadurch für andere zum Segen wird: durch Glauben, gelebte Gerechtigkeit, gastfreundliche Liebe, Weitergabe des Evangeliums und eine Atmosphäre, in der Gottes Barmherzigkeit erkennbar ist. Das Schild an der Wand erinnert daran: Gott segnet, damit sein Segen durch dieses Haus weitergeht.</p>
+</div>
+</div>
+
+<h2>Dein 5-Tage-Leseplan</h2>
+<div class="card">
+<table>
+<thead>
+<tr><th>Tag</th><th>Text</th><th>Impuls</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>Num 6,22–27</td><td>Wer spricht den Segen, und wer segnet wirklich? Lies die drei Zeilen langsam und empfange sie wie ein Kind.</td></tr>
+<tr><td>2</td><td>Gen 12,1–3</td><td>Gott segnet Abraham, und Abraham soll ein Segen sein. Wo bleibt der Segen bei dir, und wo geht er weiter?</td></tr>
+<tr><td>3</td><td>Gen 18,16–19</td><td>Abraham soll sein Haus den Weg des HERRN lehren. Was wird in deinem Haus von diesem Weg sichtbar?</td></tr>
+<tr><td>4</td><td>Gal 3,6–14</td><td>In Christus kommt der Segen zu den Völkern, und die Verheißung des Geistes wird empfangen. Wofür danksagst du heute?</td></tr>
+<tr><td>5</td><td>Mt 18,1–5 und Hebr 10,19–23</td><td>Umkehr und Kindsein, und der Zugang durch den großen Hohepriester. Wo wirst du heute klein, um zu empfangen und zu dienen?</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>Simulation: Segen, der weitergeht</h2>
+<div class="sim">
+<p>Stell dir vor, der Segen soll durch dein Haus hindurchgehen. Die Regler sind keine Bewertung deines Glaubens, sondern eine ehrliche Selbstwahrnehmung. 0 bedeutet: Hier bin ich noch ganz am Anfang. 100: Hier möchte ich bewusst leben. Der Gesamtwert liegt zwischen 0 und 100.</p>
+<label for="mhas-e">Empfangen: Ich empfange den Segen von Christus her, nicht als privaten Besitz <output class="val" id="mhas-v-e" for="mhas-e">50</output></label>
+<div class="zeile"><input type="range" min="0" max="100" value="50" id="mhas-e"></div>
+<label for="mhas-h">Haus: In meinem Haus wird Gottes Weg sichtbar: Gebet, Wahrhaftigkeit, Barmherzigkeit <output class="val" id="mhas-v-h" for="mhas-h">50</output></label>
+<div class="zeile"><input type="range" min="0" max="100" value="50" id="mhas-h"></div>
+<label for="mhas-u">Umkehr: Ich kehre um und werde wie ein Kind (Mt 18,3) <output class="val" id="mhas-v-u" for="mhas-u">50</output></label>
+<div class="zeile"><input type="range" min="0" max="100" value="50" id="mhas-u"></div>
+<label for="mhas-w">Weitergeben: Der Segen bleibt nicht bei mir; ich möchte für andere zum Segen werden <output class="val" id="mhas-v-w" for="mhas-w">50</output></label>
+<div class="zeile"><input type="range" min="0" max="100" value="50" id="mhas-w"></div>
+<label for="mhas-d">Dienen: Ich diene im Haus als Berufener, nicht als Herrscher <output class="val" id="mhas-v-d" for="mhas-d">50</output></label>
+<div class="zeile"><input type="range" min="0" max="100" value="50" id="mhas-d"></div>
+<div class="score" id="mhas-score">50</div>
+<div class="bar"><i id="mhas-bar" style="width:50%"></i></div>
+<p class="stufe" id="mhas-text"></p>
+<p id="mhas-hint" style="text-align:center"></p>
+<div class="actions">
+<input type="text" id="mhas-name" placeholder="Dein Kürzel (optional)" maxlength="30">
+<button type="button" id="mhas-save">In Rangliste speichern</button>
+<button type="button" class="alt" id="mhas-clear">Rangliste leeren</button>
+</div>
+<p id="mhas-status" class="quelle"></p>
+<h3>Deine Rangliste</h3>
+<ol class="rank" id="mhas-rank"></ol>
+<p class="quelle">Die Rangliste wird nur lokal in deinem Browser gespeichert (localStorage). Es werden keine Daten übertragen.</p>
+</div>
+
+<script>
+(function(){function boot(){try{var root=document.querySelector('#mh-abraham-segen');if(!root){return false;}if(root.getAttribute('data-mhas-ready')==='1'){return true;}root.setAttribute('data-mhas-ready','1');var ids=['e','h','u','w','d'];var K='mhAbrahamSegenRank';function q(sel){return root.querySelector(sel);}function below(a,b){return Math.min(a,b)===a?a!==b:false;}function val(k){var el=q('#mhas-'+k);return el?Number(el.value):0;}function score(){return Math.round(Math.min(100,Math.max(0,(val('e')+val('h')+val('u')+val('w')+val('d'))/5)));}function text(s){if(below(s,20))return 'Der Segen beginnt nicht bei deiner Leistung. Empfange ihn zuerst wie ein Kind: offen, angewiesen, bereit zur Umkehr.';if(below(s,40))return 'Ein Anfang ist gemacht. Frag heute, wo dein Haus den Weg des HERRN sichtbar machen kann: in einem Gebet, einem wahrhaftigen Wort, einer barmherzigen Tat.';if(below(s,60))return 'Du empfängst und denkst schon an andere. Bleib demütig: Christus ist der Hohepriester, du bist sein Diener im Haus.';if(below(s,80))return 'Dein Haus kann ein Ort des Segens sein. Gib weiter, ohne zu herrschen, und bleib selbst ein empfangendes Kind.';return 'Der Segen geht durch dich hindurch: empfangen von Christus, sichtbar im Haus, unterwegs zu anderen. Bleib klein und dankbar.';}function hint(){if(below(val('e'),40))return 'Empfange zuerst. Der Segen ist Gabe, nicht Besitz. Fang mit einem offenen Satz vor Gott an.';if(below(val('h'),40))return 'Mach den Weg des HERRN in deinem Haus sichtbar: ein Gebet, ein wahrhaftiges Wort, eine barmherzige Tat genügt als Anfang.';if(below(val('u'),40))return 'Umkehr heißt nicht Abwertung. Sie heißt, wieder wie ein Kind zu werden: angewiesen, empfänglich, bereit.';if(below(val('w'),40))return 'Der Segen bleibt nicht privat. Frag, wem du diese Woche konkret zum Segen werden kannst.';if(below(val('d'),40))return 'Dienen heißt nicht herrschen. Christus ist der Hohepriester; du bist sein berufener Diener im Haus.';return '';}function upd(){var s=score();ids.forEach(function(k){var v=q('#mhas-v-'+k);if(v){v.textContent=String(val(k));}});var sc=q('#mhas-score');if(sc){sc.textContent=String(s);}var b=q('#mhas-bar');if(b){b.style.width=s+'%';}var t=q('#mhas-text');if(t){t.textContent=text(s);}var h=q('#mhas-hint');if(h){h.textContent=hint();}return s;}function load(){try{var r=JSON.parse(localStorage.getItem(K));return r?r:[];}catch(e){return [];}}function show(){var l=load(),o=q('#mhas-rank');if(!o){return;}while(o.firstChild){o.removeChild(o.firstChild);}if(l.length===0){var li0=document.createElement('li');li0.textContent='Noch keine Versuche gespeichert.';o.appendChild(li0);return;}l.forEach(function(item){var li=document.createElement('li');li.textContent=item.n+' - '+item.s+' Punkte ('+item.d+')';o.appendChild(li);});}ids.forEach(function(k){var el=q('#mhas-'+k);if(el){el.addEventListener('input',upd);el.addEventListener('change',upd);}});var sv=q('#mhas-save');if(sv){sv.addEventListener('click',function(){var l=load(),nm=q('#mhas-name'),n='Mein Haus';if(nm){if(nm.value){n=nm.value.slice(0,30);}}l.push({n:n,s:upd(),d:new Date().toLocaleDateString('de-DE')});l.sort(function(a,b){return b.s-a.s;});l=l.slice(0,10);try{localStorage.setItem(K,JSON.stringify(l));}catch(e){}show();var st=q('#mhas-status');if(st){st.textContent='Gespeichert: '+n+' mit '+score()+' von 100.';}});}var cl=q('#mhas-clear');if(cl){cl.addEventListener('click',function(){try{localStorage.removeItem(K);}catch(e){}show();var st=q('#mhas-status');if(st){st.textContent='Rangliste geleert.';}});}upd();show();return true;}catch(err){return false;}}function go(){if(!boot()){setTimeout(function(){if(!boot()){setTimeout(boot,800);}},300);}}if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',function(){setTimeout(go,50);});}else{setTimeout(go,50);}})();
+</script>
+
+<h2>Fragen zum Nachdenken</h2>
+<ol class="liste-fragen">
+<li>Wo empfängst du den Segen Gottes konkret, und wo bleibt er bei dir stehen?</li>
+<li>Was würde in deinem Haus sichtbar, wenn der Weg des HERRN dort gelehrt und gelebt würde?</li>
+<li>Wo lädt dich Matthäus 18,3 heute zur Umkehr ein, wieder wie ein Kind zu werden?</li>
+<li>Wen kannst du in dieser Woche zum Segen werden, ohne zu herrschen?</li>
+</ol>
+
+<div class="block mh-glatt-pergament">
+<div class="lesen">
+<h2>Gebet</h2>
+<p class="gebet">Herr, du segnest und behütest.<br>
+Lass dein Angesicht über uns leuchten und sei uns gnädig.<br>
+Erhebe dein Angesicht auf uns und gib uns Frieden.<br>
+Wir empfangen deinen Segen wie Kinder und kehren um zu dir.<br>
+Mach unsere Häuser zu Orten, in denen dein Weg sichtbar wird<br>
+und dein Segen zu anderen weitergeht.<br>
+Durch Jesus Christus, unseren großen Hohepriester.<br>
+Amen.</p>
+<h2>Rosenkranz-Impuls</h2>
+<p>Bete heute ein Gesätz der freudenreichen Geheimnisse: „Jesus, den du, o Jungfrau, zu Elisabeth getragen hast.“ Bei jedem Ave denke an ein Haus, dem Segen gelten soll: dein eigenes, ein Nachbarhaus, ein Haus, das Frieden braucht. Bitte um Umkehr und um ein Kindergemüt, das den Segen empfängt und weitergibt.</p>
+</div>
+</div>
+
+<h2>Querverweise</h2>
+<ul>
+<li><strong>Gen 12,2–3</strong> – Gott segnet Abraham, und Abraham soll ein Segen sein, Segen für alle Geschlechter der Erde (<a href="https://ref.ly/logosref/bible$2Belber2016.1.12.2-1.12.3">Logos</a>).</li>
+<li><strong>Gen 18,19</strong> – Abraham soll seinem Haus den Weg des HERRN, Gerechtigkeit und Recht, befehlen (<a href="https://ref.ly/logosref/bible$2Belber2016.1.18.19">Logos</a>).</li>
+<li><strong>Num 6,24–27</strong> – Der aaronitische Segen: Der Name des HERRN wird auf Israel gelegt, und Gott selbst segnet (<a href="https://ref.ly/logosref/bible$2Belber2016.4.6.24-4.6.27">Logos</a>).</li>
+<li><strong>Gal 3,6–14</strong> – Der Segen Abrahams kommt in Christus zu den Völkern; Ziel ist die Verheißung des Geistes (<a href="https://ref.ly/logosref/bible$2Belber2016.69.3.6-69.3.14">Logos</a>).</li>
+<li><strong>Mt 18,3</strong> – Umkehren und werden wie die Kinder, um in das Reich der Himmel hineinzukommen (<a href="https://ref.ly/logosref/bible$2Belber2016.61.18.3">Logos</a>).</li>
+<li><strong>Hebr 10,19–23</strong> – Jesus, der große Hohepriester, öffnet den Zugang zu Gott (<a href="https://ref.ly/logosref/bible$2Belber2016.79.10.19-79.10.23">Logos</a>).</li>
+<li><strong>1. Petr 2,9–10</strong> – Die Glaubenden insgesamt sind ein königliches Priestertum (<a href="https://ref.ly/logosref/bible$2Belber2016.81.2.9-81.2.10">Logos</a>).</li>
+<li><strong>Eph 2,18–22</strong> – Zugang zum Vater, die Gemeinde als Gottes Haus und geistlicher Tempel (<a href="https://ref.ly/logosref/bible$2Belber2016.70.2.18-70.2.22">Logos</a>).</li>
+</ul>
+<p class="quelle">Wörtlich zitiert sind Num 6,24–27 und Mt 18,3 nach der Elberfelder Bibel 2016. Die Querverweise sind sinngemäß wiedergegeben.</p>
+
+<h2>Quellen</h2>
+<ul>
+<li>Bibeltext: Elberfelder Bibel, SCM R. Brockhaus; Christliche Verlagsgesellschaft, Witten; Dillenburg 2016, Num 6,24–27 und Mt 18,3.</li>
+<li>[1] John W. Taylor, „<a href="https://ref.ly/res/LLS:TYNBUL_63/2025-10-13T16:49:51Z/779007?len=273">The Eschatological Interdependence of Jews and Gentiles in Galatians</a>“, <em>Tyndale Bulletin</em> (2012), 63:2:313 (<a href="https://ref.ly/res/LLS%3ATYNBUL_63/2025-10-13T16%3A49%3A51Z/779007?len=273">Logos</a>).</li>
+<li>[2] C. Jeffrey Robinson Sr., „<a href="https://ref.ly/res/LLS:JDFMV03ISSUE01/2025-10-09T15:59:28Z/102338?len=350">The Home Is an Earthly Kingdom. Family Discipleship among Reformers and Puritans</a>“, <em>Journal of Discipleship and Family Ministry: Theological Perspectives on Marriage and Children</em> (2012), 3:1:21 (<a href="https://ref.ly/res/LLS%3AJDFMV03ISSUE01/2025-10-09T15%3A59%3A28Z/102338?len=350">Logos</a>).</li>
+<li>Video: BibleProject – Deutsch, <em>Fluch und Segen</em>, YouTube, geprüft über youtube.com/oembed.</li>
+<li>Karte: OpenStreetMap, Gegend von Mamre, biblisch bei Hebron. © OpenStreetMap-Mitwirkende.</li>
+<li>Titelbild: bildhafte Fassung des aaronitischen Segens zu Numeri 6, verwendet mit Zustimmung des Autors.</li>
+<li>Wandfotos: zwei aktuelle Aufnahmen des Haussegens an der Wand (deutsch und hebräisch, mit Menora und Jerusalem-Motiv), verwendet mit Zustimmung des Autors. Nur Ausrichtung und Größe angepasst, ohne weitere Retusche.</li>
+</ul>
+<p class="autor">Archbishop Dr. (h.c. mult.) Uwe A. E. Rosenkranz. 7. Dezember 2026. rosary.health · Magnifica Humanitas.</p>
+</div>
