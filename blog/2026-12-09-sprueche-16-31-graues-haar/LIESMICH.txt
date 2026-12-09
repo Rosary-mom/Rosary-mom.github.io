@@ -1,0 +1,28 @@
+LIESMICH – Andacht „Graues Haar als Krone“ (Sprüche 16,31)
+Stand: 9. Dezember 2026, Europe/Berlin
+
+Live-Adresse (GitHub Pages):
+  https://rosary-mom.github.io/blog/2026-12-09-sprueche-16-31-graues-haar/
+
+Dateien
+  index-2026-12-09.html / index.html        lokale Vorschau, auch die Seite im Repo (Bilder relativ)
+  wordpress-paste-2026-12-09.html           ein Block "Individuelles HTML" für WordPress
+  blogger-paste-2026-12-09.html             für den HTML-Editor bei Blogger
+  graues-haar-kranz-2026-12-09.webp         Titelbild (1280x720, mit Imagine erzeugt, kein Text im Bild)
+  nikolaus-2026-12-09.gif                   Nikolaus-GIF (480x480, Schleife, ca. 2,6 MB, selbst erzeugt)
+
+Bild- und GIF-Adressen (in den Paste-Dateien eingetragen, absolut):
+  https://rosary-mom.github.io/blog/2026-12-09-sprueche-16-31-graues-haar/graues-haar-kranz-2026-12-09.webp
+  https://rosary-mom.github.io/blog/2026-12-09-sprueche-16-31-graues-haar/nikolaus-2026-12-09.gif
+Die Bilder laden erst, wenn der Ordner auf GitHub Pages liegt (Push). Alternativ Bild und GIF in die
+WordPress-Mediathek hochladen und die beiden src-Adressen in der Paste-Datei ersetzen.
+
+Die Paste-Dateien nicht auf den Server laden, nur in den Editor einfügen.
+
+Inhalt: Spr 16,31 (Elberfelder 2016), Lev 19,32, Spr 20,29, Ps 92,14-15, Röm 8,29, 2Kor 3,18, 2Kor 4,16,
+Phil 3,21, 1Kor 11,14, 1Tim 3,1-7, Tit 1,6-9 (Logos-Links), Quellen [1]-[4] zu Teil 1 und [A]-[C] zu Teil 2,
+Bezug zu Türchen 09 und dem sechsten Licht am Chanukka-Leuchter, Leseplan, Simulation mit Score und lokaler
+Rangliste, Gebet, Rosenkranz-Impuls.
+Hinweis: Der Ref.ly-Link zu 1Kor 11,14 (67.11.14) steht nicht in der Logos-Antwort, er ist nach demselben
+Schema wie die übrigen Links gebildet. Bitte einmal anklicken.
+Hinweis: Titelbild und GIF sind mit KI erzeugt; die Kerzenzahl am Leuchter im Titelbild ist nur ungefähr.
