@@ -1,0 +1,34 @@
+LIESMICH – Andacht „Jesus und die große Rettung“ (Hebräer 2,1–14 und Psalm 41,10)
+Stand: 10. Dezember 2026, Europe/Berlin
+
+Live-Adresse (GitHub Pages):
+  https://rosary-mom.github.io/blog/2026-12-10-hebraeer-2-jesus-und-die-grosse-rettung/
+
+So kommt der Beitrag auf rosary.health (macht Uwe selbst, die Box hat keinen WordPress-Zugang):
+  1. In WordPress einen neuen Beitrag anlegen, Kategorie „Blog“, Titel „Jesus und die große Rettung“.
+  2. Einen Block „Individuelles HTML“ (Custom HTML) einfügen.
+  3. Den gesamten Inhalt von wordpress-paste-2026-12-10.html hineinkopieren (als einen Block, nichts aufteilen).
+  4. Veröffentlichen und die öffentliche Seite testen (Regler bewegen, in Rangliste speichern).
+Die Paste-Dateien nicht auf den Server laden, nur in den Editor einfügen.
+
+Dateien
+  index-2026-12-10.html / index.html        Seite auf GitHub Pages (Bilder absolut)
+  wordpress-paste-2026-12-10.html           ein Block "Individuelles HTML" für WordPress
+  blogger-paste-2026-12-10.html             für den HTML-Editor bei Blogger
+  grosse-rettung-brot-krone-2026-12-10.jpg  Titelbild (1280x720, mit Imagine erzeugt, kein Text im Bild), JPEG für WordPress
+  grosse-rettung-brot-krone-2026-12-10.webp dasselbe als WebP
+  hebraeer-2-14-2026-12-10.jpg              Uwes Versbild zu Hebräer 2,14 (1280x720)
+
+Bildadressen (in den Paste-Dateien eingetragen, absolut):
+  https://rosary-mom.github.io/blog/2026-12-10-hebraeer-2-jesus-und-die-grosse-rettung/grosse-rettung-brot-krone-2026-12-10.jpg
+  https://rosary-mom.github.io/blog/2026-12-10-hebraeer-2-jesus-und-die-grosse-rettung/hebraeer-2-14-2026-12-10.jpg
+
+Inhalt: Dialektik. These Hebr 2,1–14 (Erniedrigung, Menschwerdung, Krönung durch Leiden, Brüder), Antithese Ps 41,10 / Joh 13,18
+(Verrat aus der Nähe, die Ferse), Synthese (in die verratene Nähe tritt der Bruder; Treue Gottes gegen Treubruch;
+nicht am Ziel vorbeigleiten). Die Logos-Recherche „Max Insight“ ist als Gesprächspartner sichtbar, samt ehrlicher
+Abgrenzung: Hebräer 2 zitiert Psalm 41 nicht. Dazu Grafik, Versbild, Türchen-10-Brücke (nur als Bild), Leseplan,
+Simulation mit Score und lokaler Rangliste (nur im Browser des Lesers gespeichert), Gebet, Rosenkranz-Impuls,
+Quellen (MacDonald [1]).
+Hinweis: Die Ref.ly-Links zu Hebr 2,1, 2,5–9, 2,10 und 2,14–15 stehen nicht in Uwes Logos-Antwort, sie sind nach demselben
+Schema (79.2.x) gebildet. Bitte einmal anklicken. Schnackenburg und Calvin nennt die Logos-Antwort ohne Fundstelle.
+Hinweis: Titelbild mit KI erzeugt. Der Wortlaut auf dem Versbild stammt vom Bild selbst, nicht aus dem Fließtext.
