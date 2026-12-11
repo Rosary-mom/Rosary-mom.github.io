@@ -1,0 +1,38 @@
+LIESMICH – Andacht „Lieber weniger versprechen und es halten“ (Prediger 5,4)
+Stand: 11. Dezember 2026, Europe/Berlin
+STATUS: ENTWURF. Nichts ist veröffentlicht, nichts ist auf GitHub, nichts ist auf rosary.health. Erst nach Uwes Ja.
+
+Geplante Live-Adresse (GitHub Pages, erst nach Freigabe und Push):
+  https://rosary-mom.github.io/blog/2026-12-11-prediger-5-4-lieber-weniger-versprechen/
+
+So kommt der Beitrag nach Freigabe auf rosary.health (macht Uwe selbst, die Box hat keinen WordPress-Zugang):
+  1. In WordPress einen neuen Beitrag anlegen, Kategorie „Blog“, Titel „Lieber weniger versprechen und es halten“.
+  2. Einen Block „Individuelles HTML“ (Custom HTML) einfügen.
+  3. Den gesamten Inhalt von wordpress-paste-2026-12-11.html hineinkopieren (als einen Block, nichts aufteilen).
+  4. Veröffentlichen und die öffentliche Seite testen (Regler bewegen, in Rangliste speichern).
+  Das Titelbild liegt als JPEG bei. Die Bilder in den Paste-Dateien zeigen auf die GitHub-Pages-Adresse und werden erst
+  sichtbar, wenn der Beitrag dort veröffentlicht ist. Alternativ das JPEG in die WordPress-Mediathek laden und die Bild-URL im Block ersetzen.
+
+Dateien
+  index-2026-12-11.html / index.html      Seite für GitHub Pages (Bild absolut)
+  wordpress-paste-2026-12-11.html         ein Block "Individuelles HTML" für WordPress
+  blogger-paste-2026-12-11.html           für den HTML-Editor bei Blogger
+  versprechen-halten-2026-12-11.jpg       Titelbild 1280x720, JPEG (ca. 224 KB), mit Imagine erzeugt, kein Text im Bild
+  original-imagine.jpg                    Original des Bildes (nur Archiv, nicht hochladen)
+  body.tpl, script.js, build.py           Bauteile (Beitrag neu bauen: python3 build.py)
+
+Bildadresse (in den Paste-Dateien eingetragen, absolut):
+  https://rosary-mom.github.io/blog/2026-12-11-prediger-5-4-lieber-weniger-versprechen/versprechen-halten-2026-12-11.jpg
+
+Inhalt: Elberfelder-Text Pred 5,3–6 (V. 4 hervorgehoben), Hinweis zur Zählung (Elberfelder 2016 / Luther / EÜ / hebräisch: 5,4;
+Elberfelder 1905, KJV und viele englische Bibeln: 5,5), BibleProject-Video (Buchvideo Prediger, ID QkhASgIUrkM, per oEmbed geprüft),
+historischer Kontext, OpenStreetMap-Karte (Jerusalem), Grafik These/Antithese/Synthese, Dialektik mit rabbinischer Debatte
+(Rabbi Meir / Rabbi Jehuda, Nedarim 9a), „Was wir nicht behaupten“, Querverweistabelle (5. Mose 23,22–24; Mt 5,37; Jak 5,12; Ps 15,4 u. a.),
+Deutung für heute, Türchen 11 (nur als Bild, ohne Link: die Türchen-Adresse ist noch Platzhalter), 5-Tage-Leseplan,
+Simulation „Gelübde-Waage“ mit Score 0–100 und lokaler Rangliste (nur im Browser des Lesers gespeichert), Gebet, Rosenkranz-Impuls, Quellen.
+
+Hinweise
+  - Eine Logos-Antwort liegt nicht vor. Die Recherche stützt sich auf öffentliche Quellen (siehe Abschnitt Quellen im Beitrag).
+    Die Ref.ly-Links zu den Bibelstellen sind nach dem Schema bible+elber2016.<Buch>.<Kap>.<Vers> gebildet und noch nicht angeklickt.
+  - Der Wortlaut von Pred 5,4 folgt der Elberfelder Bibel („nicht erfüllst“). Türchen 11 zitiert „nicht bezahlst“ (so die ältere Elberfelder Fassung).
+  - Titelbild mit KI erzeugt. Die Karte ist © OpenStreetMap-Mitwirkende. Das Video wird erst beim Abspielen von YouTube geladen.
