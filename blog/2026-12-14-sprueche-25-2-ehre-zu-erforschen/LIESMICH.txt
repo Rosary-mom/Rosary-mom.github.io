@@ -1,0 +1,36 @@
+LIESMICH – Andacht „Die Ehre, eine Sache zu erforschen“ (Sprüche 25,2)
+Stand: 14. Dezember 2026, Europe/Berlin
+STATUS: Auf GitHub Pages veröffentlicht (Uwes Freigabe für die täglichen Andachten vom 14.12.2026). Auf rosary.health fügt Uwe die WordPress-Datei selbst ein.
+
+Live-Adresse (GitHub Pages):
+  https://rosary-mom.github.io/blog/2026-12-14-sprueche-25-2-ehre-zu-erforschen/
+
+So kommt der Beitrag auf rosary.health (macht Uwe selbst, die Box hat keinen WordPress-Zugang):
+  1. In WordPress einen neuen Beitrag anlegen, Kategorie „Blog“, Titel „Die Ehre, eine Sache zu erforschen“.
+  2. Einen Block „Individuelles HTML“ (Custom HTML) einfügen.
+  3. Den gesamten Inhalt von wordpress-paste-2026-12-14.html hineinkopieren (als einen Block, nichts aufteilen).
+  4. Veröffentlichen und die öffentliche Seite testen (Regler bewegen, in Rangliste speichern).
+  Das Titelbild liegt als JPEG bei. Die Bilder in den Paste-Dateien zeigen auf die GitHub-Pages-Adresse. Alternativ das JPEG in die WordPress-Mediathek laden und die Bild-URL im Block ersetzen.
+
+Dateien
+  index-2026-12-14.html / index.html      Seite für GitHub Pages (Bild absolut)
+  wordpress-paste-2026-12-14.html         ein Block "Individuelles HTML" für WordPress
+  blogger-paste-2026-12-14.html           für den HTML-Editor bei Blogger
+  forschen-ehre-2026-12-14.jpg            Titelbild 1280x720, JPEG (ca. 219 KB), mit Imagine erzeugt, kein Text im Bild
+  original-imagine.jpg                    Original des Bildes (nur Archiv, nicht hochladen; liegt nur in der Kopie auf der Box und auf dem PC)
+  body.tpl, script.js, build.py           Bauteile (Beitrag neu bauen: python3 build.py; nur Box und PC)
+
+Bildadresse (in den Paste-Dateien eingetragen, absolut):
+  https://rosary-mom.github.io/blog/2026-12-14-sprueche-25-2-ehre-zu-erforschen/forschen-ehre-2026-12-14.jpg
+
+Inhalt: Elberfelder-Text Spr 25,1–3 (V. 2 hervorgehoben), BibleProject-Video (Buchvideo Sprüche, ID CZtN1nW_18k, per oEmbed geprüft),
+historischer Kontext (Männer Hiskias, Weisheit am Königshof, Rashi und Metzudat David), OpenStreetMap-Karte (Jerusalem, Südosthügel),
+Grafik These/Antithese/Synthese, „Was wir nicht behaupten“, Querverweistabelle (5. Mose 29,28; Ps 111,2; Röm 11,33; Hiob 11,7; Dan 2,22; Kol 2,3 u. a.),
+Deutung für heute (ethisch und geistlich, Naturwissenschaft und Mathematik als Erforschen der Schöpfung), Türchen 14 (nur als Text, ohne Link),
+5-Tage-Leseplan, Simulation „Forscher-Waage“ mit Score 0–100 und lokaler Rangliste (nur im Browser des Lesers gespeichert), Gebet, Rosenkranz-Impuls, Quellen.
+
+Hinweise
+  - Eine Logos-Antwort liegt nicht vor. Die Recherche stützt sich auf öffentliche Quellen (siehe Abschnitt Quellen im Beitrag).
+    Die Ref.ly-Links zu den Bibelstellen sind nach dem Schema bible+elber2016.<Buch>.<Kap>.<Vers> gebildet und noch nicht angeklickt.
+  - Der Bibelwortlaut wurde mit Bibleserver (Elberfelder) abgeglichen; kleine Abweichungen zur Ausgabe 2016 sind möglich.
+  - Titelbild mit KI erzeugt. Die Karte ist © OpenStreetMap-Mitwirkende. Das Video wird erst beim Abspielen von YouTube geladen.
