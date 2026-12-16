@@ -1,0 +1,36 @@
+LIESMICH – Andacht „Euer Ja sei ein Ja“ (Matthäus 5,37)
+Stand: 16. Dezember 2026, Europe/Berlin
+STATUS: Auf GitHub Pages veröffentlicht (Uwes Freigabe für die täglichen Andachten vom 14.12.2026, Probezeit bis 21.12.2026). Auf rosary.health fügt Uwe die WordPress-Datei selbst ein.
+
+Live-Adresse (GitHub Pages):
+  https://rosary-mom.github.io/blog/2026-12-16-mt-5-37-euer-ja-sei-ja/
+
+So kommt der Beitrag auf rosary.health (macht Uwe selbst, die Box hat keinen WordPress-Zugang):
+  1. In WordPress einen neuen Beitrag anlegen, Kategorie „Blog“, Titel „Euer Ja sei ein Ja“.
+  2. Einen Block „Individuelles HTML“ (Custom HTML) einfügen.
+  3. Den gesamten Inhalt von wordpress-paste-2026-12-16.html hineinkopieren (als einen Block, nichts aufteilen).
+  4. Veröffentlichen und die öffentliche Seite testen (Regler bewegen, in Rangliste speichern).
+  Das Titelbild liegt als JPEG bei. Die Bilder in den Paste-Dateien zeigen auf die GitHub-Pages-Adresse.
+
+Dateien
+  index-2026-12-16.html / index.html      Seite für GitHub Pages (Bild absolut)
+  wordpress-paste-2026-12-16.html         ein Block "Individuelles HTML" für WordPress
+  blogger-paste-2026-12-16.html           für den HTML-Editor bei Blogger
+  euer-ja-sei-ja-2026-12-16.jpg           Titelbild 1280x720, JPEG (ca. 109 KB), mit Imagine erzeugt, kein Text im Bild
+  original-imagine.jpg                    Original des Bildes (nur Archiv; nur Box und PC)
+  body.tpl, script.js, build.py           Bauteile (Beitrag neu bauen: python3 build.py; nur Box und PC)
+
+Bildadresse (absolut):
+  https://rosary-mom.github.io/blog/2026-12-16-mt-5-37-euer-ja-sei-ja/euer-ja-sei-ja-2026-12-16.jpg
+
+Inhalt: Elberfelder-Text Mt 5,33–37 (V. 37 hervorgehoben), BibleProject-Video („Weisheit aus Gesetzen | Bergpredigt • Folge 4“, ID 5_2thc6WIm8, per oEmbed geprüft),
+historischer Kontext (fünfte Gegenüberstellung der Bergpredigt, Tora zu Eid und Gelübde, Ersatzformeln, Talmud Bava Metzia 49a, Essener nach Josephus, Jak 5,12),
+OpenStreetMap-Karte (Berg der Seligpreisungen am See Genezareth), Grafik „Drei Mal Ja“ (Mt 5,37 · 2 Kor 1,20 · Lk 1,38), „Was wir nicht behaupten“,
+Querverweise (3 Mose 19,12; 4 Mose 30,3; 5 Mose 23,22–24; Ps 15; Mt 23,16–22; Jak 5,12; 2 Kor 1,17–20; Offb 3,14; Lk 1,38; Eph 4,15.25), Deutung für heute,
+Türchen 16 (nur als Text, ohne Mathematik, ohne Link), 5-Tage-Leseplan, Simulation „Ja-Kompass“ mit Score 0–100 und lokaler Rangliste,
+Gebet, Rosenkranz-Impuls (1. freudenreiches Gesätz, Marias Ja), Quellen.
+
+Hinweise
+  - Mt 5,37 kam bisher nur als Querverweis im Beitrag vom 11.12.2026 (Pred 5,4, Gelübde) vor; hier neuer Blickwinkel: Wahrhaftigkeit im Alltag und Gottes Ja im Advent.
+  - Jak 5,12 wird nur teilweise zitiert (ohne den Schluss des Verses).
+  - Die Ref.ly-Links sind nach dem Schema bible+elber2016.<Buch>.<Kap>.<Vers> gebildet.

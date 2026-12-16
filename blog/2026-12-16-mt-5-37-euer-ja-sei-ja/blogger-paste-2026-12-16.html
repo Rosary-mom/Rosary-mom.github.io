@@ -1,0 +1,364 @@
+<link href="https://fonts.googleapis.com/css2?family=Rosario:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+#mh-mt-5-37{background:linear-gradient(180deg,#F8F3EA 0%,#F3EBDD 40%,#EDE2CF 70%,#E6D8BF 100%)!important;background-color:#F3EBDD!important;color:#1F1A17!important;font:19px/1.7 Rosario,Palatino,'Palatino Linotype','Book Antiqua',Georgia,serif!important;max-width:900px;width:auto!important;margin:0 auto!important;padding:16px!important;border-radius:16px;box-sizing:border-box!important;overflow-wrap:break-word;overflow-x:hidden!important;border-top:6px solid #6b1028;border-bottom:6px solid #b8902f}
+#mh-mt-5-37 *{box-sizing:border-box}
+#mh-mt-5-37 p,#mh-mt-5-37 li,#mh-mt-5-37 figcaption,#mh-mt-5-37 label,#mh-mt-5-37 td,#mh-mt-5-37 th,#mh-mt-5-37 output{color:#1F1A17!important;font-size:19px!important;line-height:1.7!important}
+#mh-mt-5-37 h1,#mh-mt-5-37 h2,#mh-mt-5-37 h3{font-family:'Rockwell Extra Bold',Rockwell,'Roboto Slab',Georgia,serif!important;font-weight:800;color:#5E1520!important;line-height:1.25!important;margin:1.15em 0 .45em;max-width:100%!important}
+#mh-mt-5-37 h1{font-size:2.05em!important;text-align:center;margin:.1em 0 .4em}
+#mh-mt-5-37 h2{font-size:1.45em!important;border-bottom:4px solid #b8902f;padding-bottom:.2em}
+#mh-mt-5-37 h3{font-size:1.2em!important}
+#mh-mt-5-37 a{color:#5A1320!important;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+#mh-mt-5-37 a:hover{background:#F3EBDD!important;color:#1F1A17!important}
+#mh-mt-5-37 a:focus,#mh-mt-5-37 a:focus-visible,#mh-mt-5-37 button:focus,#mh-mt-5-37 button:focus-visible,#mh-mt-5-37 input:focus,#mh-mt-5-37 input:focus-visible{outline:3px solid #1F1A17!important;outline-offset:3px;box-shadow:0 0 0 6px #f0d58a}
+#mh-mt-5-37 img{max-width:100%!important;height:auto!important;display:block}
+#mh-mt-5-37 .kicker{text-align:center;color:#6b1028!important;letter-spacing:.14em;text-transform:uppercase;font-size:.85em!important;font-weight:700;margin:0 0 .5em}
+#mh-mt-5-37 .lead{text-align:center;font-style:italic;margin:0 0 .4em}
+#mh-mt-5-37 .lesen{background:rgba(247,241,230,.92)!important;color:#1F1A17!important;padding:20px 22px;border-radius:12px;box-shadow:0 4px 18px rgba(26,18,12,.16);max-width:100%!important;position:relative;z-index:1}
+#mh-mt-5-37 .lesen>h2:first-child,#mh-mt-5-37 .lesen>h3:first-child{margin-top:0}
+#mh-mt-5-37 .hero{background:linear-gradient(180deg,#f7f1e6 0%,#e8d9b0 40%,#c4a15a 70%,#6b1028 100%)!important;background-color:#6b1028!important;padding:36px 16px;border-radius:14px;margin:0 0 16px;max-width:100%!important}
+#mh-mt-5-37 .mh-glatt-sandmorgen{background:linear-gradient(180deg,#f7f1e6 0%,#F3EBDD 25%,#e8d9b0 50%,#dccaa8 75%,#c4a15a 100%)!important;background-color:#f7f1e6!important}
+#mh-mt-5-37 .mh-glatt-weihrauchhimmel{background:linear-gradient(180deg,#f7f1e6 0%,#e8d9b0 25%,#c4a15a 50%,#6b1028 75%,#2a0810 100%)!important;background-color:#f7f1e6!important}
+#mh-mt-5-37 .mh-glatt-pergament{background:linear-gradient(180deg,#f7f1e6 0%,#f3ece0 25%,#F3EBDD 50%,#e8dcc8 75%,#E6D8BF 100%)!important;background-color:#f7f1e6!important}
+#mh-mt-5-37 .mh-glatt-zedernschatten{background:linear-gradient(180deg,#F3EBDD 0%,#c4b098 25%,#3d2a1c 50%,#2a1c14 75%,#1a120c 100%)!important;background-color:#F3EBDD!important}
+#mh-mt-5-37 .block{padding:22px 14px;border-radius:14px;margin:1.15em 0;max-width:100%!important;position:relative}
+#mh-mt-5-37 .bibel{font-family:Palatino,'Palatino Linotype','Book Antiqua',Georgia,serif!important;background:rgba(247,241,230,.92)!important;border-left:6px solid #6b1028;padding:16px 20px;border-radius:0 10px 10px 0;margin:1em 0}
+#mh-mt-5-37 .quelle{color:#3d322c!important;margin-top:.6em}
+#mh-mt-5-37 .kern{font-family:Palatino,'Palatino Linotype','Book Antiqua',Georgia,serif!important;font-size:1.15em!important;text-align:center;color:#5E1520!important;border:3px solid #b8902f;border-radius:12px;padding:18px;background:rgba(247,241,230,.92)!important;margin:1em 0}
+#mh-mt-5-37 figure{margin:1.4em 0;text-align:center;max-width:100%!important}
+#mh-mt-5-37 figure img{border-radius:12px;border:3px solid #b8902f;margin:0 auto}
+#mh-mt-5-37 figcaption{font-style:italic;color:#3d322c!important;margin-top:8px}
+#mh-mt-5-37 .card,#mh-mt-5-37 .sim{background:linear-gradient(180deg,#f7f1e6 0%,#F3EBDD 50%,#e8d9b0 100%)!important;background-color:#F3EBDD!important;border:3px solid #1F1A17;border-radius:12px;padding:16px 20px;margin:1em 0;max-width:100%!important}
+#mh-mt-5-37 .sim{border-width:4px;border-color:#5A1320}
+#mh-mt-5-37 table{width:100%!important;border-collapse:collapse;max-width:100%!important}
+#mh-mt-5-37 th{background:#6b1028!important;color:#fff!important;text-align:left;padding:8px 10px}
+#mh-mt-5-37 td{padding:8px 10px;border-bottom:1px solid #d3c19f;vertical-align:top;background:transparent}
+#mh-mt-5-37 .sim label{display:block;font-weight:700;margin-top:16px;max-width:100%!important}
+#mh-mt-5-37 .sim .zeile{display:flex;align-items:center;gap:12px;max-width:100%!important}
+#mh-mt-5-37 .sim output,#mh-mt-5-37 .sim .val{min-width:3.2ch;font-weight:800;font-size:1.15em!important;text-align:right;color:#5E1520!important;float:none}
+#mh-mt-5-37 .sim input[type=range]{flex:1;min-width:0;width:100%;height:44px;margin:0;background:transparent;accent-color:#5A1320;cursor:pointer;-webkit-appearance:none;appearance:none;max-width:100%!important}
+#mh-mt-5-37 .sim input[type=range]::-webkit-slider-runnable-track{height:12px;background:#6b5a4e;border-radius:6px}
+#mh-mt-5-37 .sim input[type=range]::-moz-range-track{height:12px;background:#6b5a4e;border-radius:6px}
+#mh-mt-5-37 .sim input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:44px;height:44px;margin-top:-16px;border-radius:50%;background:#5A1320;border:4px solid #f0d58a;box-shadow:0 0 0 2px #1F1A17}
+#mh-mt-5-37 .sim input[type=range]::-moz-range-thumb{width:36px;height:36px;border-radius:50%;background:#5A1320;border:4px solid #f0d58a;box-shadow:0 0 0 2px #1F1A17}
+#mh-mt-5-37 .sim input[type=text]{font:1em inherit!important;min-height:48px;padding:8px 12px;border:3px solid #1F1A17;background:#fff!important;color:#1F1A17!important;width:100%;max-width:30rem!important}
+#mh-mt-5-37 .score{font-family:'Rockwell Extra Bold',Rockwell,'Roboto Slab',Georgia,serif;font-size:2.6em!important;line-height:1.1!important;color:#5E1520!important;text-align:center;margin:.35em 0 0;max-width:none!important}
+#mh-mt-5-37 .bar{height:20px;background:#fff!important;border:3px solid #1F1A17;border-radius:7px;overflow:hidden;max-width:100%!important}
+#mh-mt-5-37 .bar i{display:block;height:100%;background:linear-gradient(90deg,#6b1028,#5A1320)!important;width:50%}
+#mh-mt-5-37 .stufe{font-weight:700;text-align:center;font-style:italic;margin:.5em 0 0}
+#mh-mt-5-37 button,#mh-mt-5-37 .btn{display:inline-block;min-height:48px;padding:10px 16px;background:linear-gradient(180deg,#6b1028 0%,#5A1320 55%,#2a0810 100%)!important;background-color:#5A1320!important;color:#fff!important;font:700 1em/1.3 inherit!important;border:3px solid #5A1320;border-radius:8px;cursor:pointer;margin:6px 8px 0 0;text-align:center}
+#mh-mt-5-37 button:hover,#mh-mt-5-37 .btn:hover{background:#1a120c!important;color:#fff!important}
+#mh-mt-5-37 button.alt{background:linear-gradient(180deg,#d4bc70 0%,#c4a15a 100%)!important;background-color:#F7F1E6!important;color:#1a120c!important;border-color:#1F1A17}
+#mh-mt-5-37 ol.rank{padding-left:1.5em}
+#mh-mt-5-37 ol.rank li{padding:3px 0}
+#mh-mt-5-37 .gebet{font-style:italic;text-align:center}
+#mh-mt-5-37 .autor{text-align:center;font-weight:800;color:#5E1520!important;margin-top:1.5em;font-size:1.08em!important}
+#mh-mt-5-37 .fn{font-size:.85em;vertical-align:super}
+#mh-mt-5-37 .liste-fragen li{margin:.4em 0}
+#mh-mt-5-37 .actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px;max-width:100%!important}
+#mh-mt-5-37 .handeln{margin:.8em 0;padding:14px 18px;border:3px solid #1F1A17;border-left:10px solid #6b1028;border-radius:10px;background:rgba(247,241,230,.92)!important}
+#mh-mt-5-37 .handeln h3{margin-top:0}
+#mh-mt-5-37 .video{position:relative;padding-bottom:56.25%;height:0;border:3px solid #b8902f;border-radius:12px;overflow:hidden;max-width:100%!important;margin:0 0 1em}
+#mh-mt-5-37 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+#mh-mt-5-37 .map{width:100%;height:380px;border:3px solid #b8902f;border-radius:12px;max-width:100%!important}
+#mh-mt-5-37 svg{max-width:100%;height:auto;display:block;margin:0 auto}
+#mh-mt-5-37 .grafik{background:rgba(247,241,230,.92)!important;border:3px solid #1F1A17;border-radius:12px;padding:12px 12px 8px;margin:1em 0;max-width:100%!important}
+
+#mh-mt-5-37 .wandfotos{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0;max-width:100%!important}
+#mh-mt-5-37 .wandfotos img{width:100%!important;height:auto!important;border-radius:12px;border:3px solid #b8902f;margin:0}
+#mh-mt-5-37 figure.wandfotos-wrap{margin:1.4em 0;text-align:center;max-width:100%!important}
+
+@media (max-width:600px){#mh-mt-5-37{padding:10px!important;border-radius:10px}#mh-mt-5-37 h1{font-size:1.55em!important}#mh-mt-5-37 .lesen{padding:14px}#mh-mt-5-37 table,#mh-mt-5-37 thead,#mh-mt-5-37 tbody,#mh-mt-5-37 th,#mh-mt-5-37 td,#mh-mt-5-37 tr{display:block!important;width:100%!important}#mh-mt-5-37 th{margin-top:8px}#mh-mt-5-37 .sim .zeile{flex-wrap:wrap}#mh-mt-5-37 .wandfotos{grid-template-columns:1fr}}
+#mh-mt-5-37 button,#mh-mt-5-37 .btn{font-family:Rosario,Palatino,Georgia,serif!important;font-size:1em!important;font-weight:700!important;line-height:1.3!important}
+#mh-mt-5-37 .bibel .vers{background:#F3E3A8!important;border-left:6px solid #b8902f;padding:8px 12px;border-radius:6px;font-weight:700}
+#mh-mt-5-37 .waage{margin:.4em 0 1em}
+#mh-mt-5-37 .waage .wl{margin:.5em 0 .2em;font-weight:700}
+#mh-mt-5-37 .bar2 i{background:linear-gradient(90deg,#5E1520,#2A0A10)!important}
+#mh-mt-5-37 .sim h3{margin-top:1em}
+</style>
+<div id="mh-mt-5-37">
+<div class="hero">
+<div class="lesen">
+<p class="kicker">Magnifica Humanitas · Andacht · 16. Dezember 2026</p>
+<h1>Euer Ja sei ein Ja</h1>
+<p class="lead">Matthäus 5,37: Ein Wort, auf das man sich verlassen kann. Wahrhaftigkeit im Alltag und im Advent.</p>
+</div>
+</div>
+
+<figure>
+<img src="https://rosary-mom.github.io/blog/2026-12-16-mt-5-37-euer-ja-sei-ja/euer-ja-sei-ja-2026-12-16.jpg" width="1280" height="720" alt="Gemalte Szene am See Genezareth im Morgenlicht. Im Vordergrund reichen sich zwei Menschen in hellen Gewändern mit bordeauxroten Säumen die Hand über einem schlichten Holztisch, auf dem eine brennende Kerze und ein hölzerner Rosenkranz liegen. Dahinter sitzt eine kleine Gruppe auf einem grasbewachsenen Hang und hört einem Lehrer zu, der am Ufer steht. Farben in Sand, Gold und Bordeauxrot.">
+<figcaption>Ein Handschlag, eine Kerze, ein Rosenkranz: Ein Wort gilt, weil der Mensch dahinter steht. Titelbild: für diesen Beitrag mit KI erzeugt (Imagine), ohne Text im Bild.</figcaption>
+</figure>
+
+<h2>Ein Wort, das trägt</h2>
+<p>Jesus sitzt auf einem Berg in Galiläa und lehrt. Er spricht über das Leben im Reich Gottes, auch über etwas ganz Alltägliches: wie wir reden. Seine Antwort ist erstaunlich schlicht. Kein feierlicher Schwur, keine Beteuerung, keine Ausflüchte. Ein Ja soll ein Ja sein, ein Nein ein Nein. Wer so spricht, braucht keine Zusatzformeln. Sein Wort genügt.</p>
+
+<div class="bibel">
+<h3>Matthäus 5,33–37</h3>
+<p><strong>33</strong> Wiederum habt ihr gehört, dass zu den Alten gesagt ist: Du sollst nicht falsch schwören, du sollst aber dem Herrn deine Eide erfüllen.</p>
+<p><strong>34</strong> Ich aber sage euch: Schwört überhaupt nicht! Weder bei dem Himmel, denn er ist Gottes Thron;</p>
+<p><strong>35</strong> noch bei der Erde, denn sie ist seiner Füße Schemel; noch bei Jerusalem, denn sie ist des großen Königs Stadt;</p>
+<p><strong>36</strong> noch sollst du bei deinem Haupt schwören, denn du kannst nicht ein Haar weiß oder schwarz machen.</p>
+<p class="vers"><strong>37</strong> Es sei aber euer Wort Ja ⟨ein⟩ Ja, ⟨und⟩ Nein ⟨ein⟩ Nein! Was aber darüber hinausgeht, ist vom Bösen.</p>
+<p class="quelle">Elberfelder Bibel, SCM R. Brockhaus; Christliche Verlagsgesellschaft, Witten; Dillenburg 2016, Mt 5,33–37 (<a href="https://ref.ly/logosref/bible$2Belber2016.61.5.37">Mt 5,37</a> in Logos; der Vers des Tages ist V. 37). Wortlaut abgeglichen mit der Elberfelder Bibel auf Bibleserver (ERF). Die Winkelklammern ⟨ ⟩ markieren Wörter, die die Elberfelder zum besseren Verständnis ergänzt.</p>
+</div>
+
+<div class="kern">Nicht mehr beteuern, sondern einfach meinen, was ich sage. Und tun, was ich zugesagt habe.</div>
+
+<h2>Das Video zur Bergpredigt</h2>
+<p>Das deutsche BibleProject erklärt in der vierten Folge seiner Bergpredigt-Reihe, wie Jesus die Gebote der Tora aufnimmt und weiterführt, auch das Gebot über Eide und das wahrhaftige Wort.</p>
+<div class="video">
+<iframe src="https://www.youtube.com/embed/5_2thc6WIm8" title="BibleProject Deutsch: Weisheit aus Gesetzen, Bergpredigt Folge 4" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+<p class="quelle">Video: BibleProject Deutsch, „Weisheit aus Gesetzen | Bergpredigt • Folge 4“, YouTube. Es wird erst beim Abspielen von YouTube geladen.</p>
+
+<h2>Historischer Kontext</h2>
+<div class="block mh-glatt-sandmorgen">
+<div class="lesen">
+<ul>
+<li><strong>Die fünfte Gegenüberstellung:</strong> In Matthäus 5 stellt Jesus sechsmal einem überlieferten Gebot sein „Ich aber sage euch“ gegenüber. Er hebt die Tora nicht auf, er führt sie zu ihrem Ziel (<a href="https://ref.ly/logosref/bible$2Belber2016.61.5.17">Mt 5,17</a>). Beim Thema Eid geht er an die Wurzel: Wozu braucht es überhaupt einen Schwur?<sup class="fn"><a href="https://bibleproject.visiomedia.org/serie/bergpredigt">[3]</a></sup></li>
+<li><strong>Was die Tora sagt:</strong> Wer bei Gottes Namen schwört, soll nicht falsch schwören (<a href="https://ref.ly/logosref/bible$2Belber2016.3.19.12">3. Mose 19,12</a>). Wer ein Gelübde ablegt, soll sein Wort nicht brechen (<a href="https://ref.ly/logosref/bible$2Belber2016.4.30.3">4. Mose 30,3</a>). Und das Deuteronomium fügt hinzu: Wer nichts gelobt, auf dem liegt keine Schuld (<a href="https://ref.ly/logosref/bible$2Belber2016.5.23.22-5.23.24">5. Mose 23,22–24</a>). Schon hier zählt vor allem das gehaltene Wort.<sup class="fn"><a href="https://www.sefaria.org/Leviticus.19.12">[2]</a></sup></li>
+<li><strong>Ersatzformeln:</strong> Um den Gottesnamen nicht zu gebrauchen, schwor man im Alltag „beim Himmel“, „bei der Erde“, „bei Jerusalem“ oder „bei meinem Haupt“. Jesus zeigt: Auch diese Formeln führen am Ende zu Gott, denn der Himmel ist sein Thron und die Erde seiner Füße Schemel. Ähnlich spricht er später über die Schwüre beim Tempel und beim Altar (<a href="https://ref.ly/logosref/bible$2Belber2016.61.23.16-61.23.22">Mt 23,16–22</a>).<sup class="fn"><a href="https://enduringword.com/bible-commentary/matthew-5/">[4]</a></sup></li>
+<li><strong>Ein Haar weiß oder schwarz:</strong> Wer „bei seinem Haupt“ schwört, setzt etwas ein, über das er gar nicht verfügt. Nicht einmal die Farbe eines Haares liegt in unserer Hand. Ein schlichtes Ja ist darum ehrlicher als ein großer Schwur.</li>
+<li><strong>Jüdische Stimmen:</strong> Auch der Talmud kennt diesen Gedanken. Zu „ein gerechtes Efa und ein gerechtes Hin“ (<a href="https://ref.ly/logosref/bible$2Belber2016.3.19.36">3. Mose 19,36</a>) heißt es dort sinngemäß: Dein Ja soll gerecht sein und dein Nein soll gerecht sein. Und ein Gelehrter fügt hinzu: Man soll nicht das eine mit dem Mund sagen und etwas anderes im Herzen denken.<sup class="fn"><a href="https://www.sefaria.org/Bava_Metzia.49a">[5]</a></sup> Nach Flavius Josephus lehnten auch die Essener im Alltag das Schwören ab, mit Ausnahme des Eides beim Eintritt in ihre Gemeinschaft.<sup class="fn"><a href="https://de.wikipedia.org/wiki/Essener">[6]</a></sup></li>
+<li><strong>Der Brief des Jakobus:</strong> Jakobus, der Bruder des Herrn, nimmt das Wort Jesu fast wörtlich auf: „Es sei aber euer Ja ein Ja und euer Nein ein Nein“ (<a href="https://ref.ly/logosref/bible$2Belber2016.80.5.12">Jak 5,12</a>). Die frühe Gemeinde hat diesen Satz als Lebensregel weitergegeben.</li>
+</ul>
+</div>
+</div>
+
+<h3>Am See Genezareth: der Berg der Seligpreisungen</h3>
+<iframe class="map" title="Karte: Nordufer des Sees Genezareth mit dem Berg der Seligpreisungen (OpenStreetMap)" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=35.4700%2C32.8100%2C35.6500%2C32.9200&amp;layer=mapnik&amp;marker=32.8811%2C35.5567"></iframe>
+<p class="quelle">Karte: © OpenStreetMap-Mitwirkende. Die Markierung zeigt den Berg der Seligpreisungen am Nordufer des Sees Genezareth, nahe Kafarnaum und Tabgha. Die Überlieferung verortet die Bergpredigt hier; der Text selbst nennt nur „den Berg“ (<a href="https://ref.ly/logosref/bible$2Belber2016.61.5.1">Mt 5,1</a>).<sup class="fn"><a href="https://de.wikipedia.org/wiki/Berg_der_Seligpreisungen">[7]</a></sup></p>
+
+<h2>Drei Mal Ja</h2>
+<div class="grafik">
+<svg viewBox="0 0 900 260" role="img" aria-label="Grafik: Drei Mal Ja. Dein Ja, Matthäus 5,37: Ein Wort ohne Hintertür. Gottes Ja, 2. Korinther 1,20: In Christus ist das Ja. Marias Ja, Lukas 1,38: Mir geschehe nach deinem Wort.">
+<rect x="0" y="0" width="900" height="260" rx="12" fill="#2A0A10"/>
+<text x="450" y="34" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="22" font-weight="700" fill="#FFFFFF">Drei Mal Ja</text>
+<rect x="30" y="60" width="250" height="170" rx="10" fill="#4A0D1B" stroke="#b8902f" stroke-width="3"/>
+<text x="155" y="92" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="20" font-weight="700" fill="#FFFFFF">Dein Ja</text>
+<text x="155" y="124" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="16" fill="#F7F1E6">Matthäus 5,37</text>
+<text x="155" y="152" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="16" fill="#F7F1E6">Ein Wort ohne</text>
+<text x="155" y="176" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="16" fill="#F7F1E6">Hintertür, das</text>
+<text x="155" y="200" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="16" fill="#F7F1E6">man halten kann.</text>
+<rect x="325" y="60" width="250" height="170" rx="10" fill="#4A0D1B" stroke="#b8902f" stroke-width="3"/>
+<text x="450" y="92" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="20" font-weight="700" fill="#FFFFFF">Gottes Ja</text>
+<text x="450" y="124" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="16" fill="#F7F1E6">2. Korinther 1,20</text>
+<text x="450" y="152" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="16" fill="#F7F1E6">Alle Verheißungen</text>
+<text x="450" y="176" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="16" fill="#F7F1E6">finden in Christus</text>
+<text x="450" y="200" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="16" fill="#F7F1E6">ihr Ja und Amen.</text>
+<rect x="620" y="60" width="250" height="170" rx="10" fill="#6b1028" stroke="#b8902f" stroke-width="3"/>
+<text x="745" y="92" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="20" font-weight="700" fill="#FFFFFF">Marias Ja</text>
+<text x="745" y="124" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="16" fill="#F7F1E6">Lukas 1,38</text>
+<text x="745" y="152" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="16" fill="#F7F1E6">Es geschehe mir</text>
+<text x="745" y="176" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="16" fill="#F7F1E6">nach deinem Wort:</text>
+<text x="745" y="200" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="16" fill="#F7F1E6">das Ja des Advents.</text>
+<line x1="282" y1="145" x2="323" y2="145" stroke="#b8902f" stroke-width="4"/>
+<line x1="577" y1="145" x2="618" y2="145" stroke="#b8902f" stroke-width="4"/>
+</svg>
+</div>
+
+<h2>Dein Ja: ein Wort ohne Hintertür</h2>
+<div class="block mh-glatt-pergament">
+<div class="lesen">
+<p>Jesus will nicht, dass wir feierliche Formeln brauchen, um glaubwürdig zu sein. Er wünscht sich Menschen, deren gewöhnliches Wort schon so verlässlich ist wie ein Eid.</p>
+<ul>
+<li><strong>Keine zwei Klassen von Wahrheit:</strong> Wer nur beim Schwur die Wahrheit sagt, teilt seine Worte in wichtige und unwichtige. Jesus kennt nur eine Sorte: das wahre Wort.</li>
+<li><strong>Kein Vielleicht als Versteck:</strong> Ein klares Ja oder Nein ist ehrlicher als ein ausweichendes „Mal sehen“, wenn ich längst weiß, was ich will.</li>
+<li><strong>Das „Darüber hinaus“:</strong> Der griechische Ausdruck kann „vom Bösen“ oder „vom Bösen her“ meinen. Gemeint ist: Dass wir überhaupt beteuern müssen, zeigt, wie sehr Worte im Alltag an Gewicht verloren haben. Jesus lädt ein, dieses Gewicht zurückzugeben.<sup class="fn"><a href="https://enduringword.com/bible-commentary/matthew-5/">[4]</a></sup></li>
+<li><strong>Wort und Herz gehören zusammen:</strong> Der Psalm beschreibt den Menschen, der „Wahrheit redet in seinem Herzen“ und zu seinem Wort steht, auch wenn es ihn etwas kostet (<a href="https://ref.ly/logosref/bible$2Belber2016.19.15.2">Psalm 15,2</a>, <a href="https://ref.ly/logosref/bible$2Belber2016.19.15.4">Psalm 15,4</a>).</li>
+</ul>
+</div>
+</div>
+
+<h2>Gottes Ja: in ihm ist das Ja</h2>
+<div class="block mh-glatt-sandmorgen">
+<div class="lesen">
+<p>Paulus musste einen Reiseplan ändern. Manche in Korinth fragten darauf, ob sein Wort überhaupt gilt. Er antwortet mit einem großen Gedanken: Unser Ja hat einen Grund, der größer ist als wir.</p>
+<ul>
+<li><strong>Nicht Ja und Nein zugleich:</strong> „Gott aber ist treu ⟨und bürgt dafür⟩, dass unser Wort an euch nicht Ja und Nein ⟨zugleich⟩ ist“ (<a href="https://ref.ly/logosref/bible$2Belber2016.68.1.18">2. Kor 1,18</a>).</li>
+<li><strong>Christus ist Gottes Ja:</strong> „Denn so viele Verheißungen Gottes es gibt, in ihm ist das Ja, deshalb auch durch ihn das Amen“ (<a href="https://ref.ly/logosref/bible$2Belber2016.68.1.20">2. Kor 1,20</a>). Was Gott versprochen hat, hält er in Jesus.</li>
+<li><strong>Der „Amen“:</strong> Die Offenbarung nennt Christus den, „der »Amen« ⟨heißt⟩, der treue und wahrhaftige Zeuge“ (<a href="https://ref.ly/logosref/bible$2Belber2016.87.3.14">Offb 3,14</a>). Wenn wir Amen sagen, stimmen wir in dieses Ja ein.</li>
+<li><strong>Darum können wir klar reden:</strong> Wer sich von Gottes Treue getragen weiß, muss sich nicht mit Beteuerungen absichern. Ein schlichtes Ja reicht, weil Gott selbst treu ist.</li>
+</ul>
+</div>
+</div>
+
+<h2>Was wir nicht behaupten</h2>
+<div class="card">
+<ul>
+<li>Der Vers verlangt nicht, alles zu sagen, was man denkt. Wahrhaftig sein heißt nicht taktlos sein. Paulus spricht von der Wahrheit „in Liebe“ (<a href="https://ref.ly/logosref/bible$2Belber2016.70.4.15">Eph 4,15</a>).</li>
+<li>Christliche Traditionen verstehen das Schwurverbot unterschiedlich: als wörtliches Verbot jedes Eides oder als Ruf zu einer Wahrhaftigkeit, die Eide überflüssig macht. Wir lesen es hier vor allem als Einladung zum verlässlichen Wort im Alltag.</li>
+<li>Der Text sagt nicht, dass man seine Meinung nie ändern darf. Paulus änderte einen Plan und blieb doch treu. Entscheidend ist, offen zu sagen, was sich geändert hat.</li>
+<li>Die genaue Lage des Berges der Bergpredigt ist eine Überlieferung, kein Befund des Textes.</li>
+<li>Dieser Beitrag verspricht kein bestimmtes Ergebnis. Er lädt ein, das eigene Reden ehrlich anzuschauen.</li>
+</ul>
+</div>
+
+<h2>Marias Ja: das Ja des Advents</h2>
+<div class="block mh-glatt-pergament">
+<div class="lesen">
+<p>Hier beginnt unsere eigene Zusammenschau. Sie stützt sich auf die genannten Quellen, ist aber eine Auslegung für die Andacht und kein Beleg aus dem Text.</p>
+<div class="handeln">
+<h3>1. Ein Ja ohne Zusatz</h3>
+<p>Als der Engel zu Maria kommt, fragt sie ehrlich nach. Dann sagt sie: „Siehe, ⟨ich bin⟩ die Magd des Herrn; es geschehe mir nach deinem Wort!“ (<a href="https://ref.ly/logosref/bible$2Belber2016.63.1.38">Lk 1,38</a>). Kein Schwur, keine Bedingung. Ein schlichtes Ja, das ein ganzes Leben trägt.</p>
+</div>
+<div class="handeln">
+<h3>2. Gottes Ja kommt in die Welt</h3>
+<p>Weihnachten feiert, dass Gott sein Wort hält. Die Verheißungen der Propheten werden in einem Kind wahr. In ihm ist das Ja (<a href="https://ref.ly/logosref/bible$2Belber2016.68.1.20">2. Kor 1,20</a>).</p>
+</div>
+<div class="handeln">
+<h3>3. Unser Ja antwortet</h3>
+<p>Wer Gottes Ja empfangen hat, kann selbst verlässlich werden. Unser kleines, gehaltenes Ja im Alltag wird so zum Echo seines großen Ja.</p>
+</div>
+</div>
+</div>
+
+<h2>Querverweise im Überblick</h2>
+<div class="card">
+<table>
+<thead>
+<tr><th>Stelle</th><th>Was sie zeigt</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="https://ref.ly/logosref/bible$2Belber2016.3.19.12">3. Mose 19,12</a></td><td>Nicht falsch schwören bei Gottes Namen.</td></tr>
+<tr><td><a href="https://ref.ly/logosref/bible$2Belber2016.4.30.3">4. Mose 30,3</a></td><td>Wer gelobt, soll sein Wort nicht brechen.</td></tr>
+<tr><td><a href="https://ref.ly/logosref/bible$2Belber2016.5.23.22-5.23.24">5. Mose 23,22–24</a></td><td>Wer nicht gelobt, auf dem liegt keine Schuld; was über die Lippen ging, soll man halten.</td></tr>
+<tr><td><a href="https://ref.ly/logosref/bible$2Belber2016.19.15.2">Psalm 15,2</a> · <a href="https://ref.ly/logosref/bible$2Belber2016.19.15.4">Psalm 15,4</a></td><td>Wahrheit im Herzen und Treue zum gegebenen Wort.</td></tr>
+<tr><td><a href="https://ref.ly/logosref/bible$2Belber2016.61.23.16-61.23.22">Mt 23,16–22</a></td><td>Schwüre beim Tempel und beim Altar führen zu Gott selbst.</td></tr>
+<tr><td><a href="https://ref.ly/logosref/bible$2Belber2016.80.5.12">Jak 5,12</a></td><td>Jakobus: Euer Ja sei ein Ja, euer Nein ein Nein.</td></tr>
+<tr><td><a href="https://ref.ly/logosref/bible$2Belber2016.68.1.17-68.1.20">2. Kor 1,17–20</a></td><td>Paulus: Nicht Ja und Nein zugleich; in Christus ist das Ja.</td></tr>
+<tr><td><a href="https://ref.ly/logosref/bible$2Belber2016.87.3.14">Offb 3,14</a></td><td>Christus, der „Amen“, der treue und wahrhaftige Zeuge.</td></tr>
+<tr><td><a href="https://ref.ly/logosref/bible$2Belber2016.63.1.38">Lk 1,38</a></td><td>Marias Ja: Es geschehe mir nach deinem Wort.</td></tr>
+<tr><td><a href="https://ref.ly/logosref/bible$2Belber2016.70.4.15">Eph 4,15</a> · <a href="https://ref.ly/logosref/bible$2Belber2016.70.4.25">Eph 4,25</a></td><td>Die Wahrheit in Liebe reden; einander Wahrheit sagen.</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>Deutung für heute</h2>
+<div class="block mh-glatt-sandmorgen">
+<div class="lesen">
+<h3>Ethisch: Verlässlich reden im Alltag</h3>
+<ul>
+<li><strong>Sag zu, was du halten kannst.</strong> Gerade im Dezember häufen sich Einladungen, Bitten und Termine. Ein ehrliches Nein ist besser als ein Ja, das später still zerbricht.</li>
+<li><strong>Halte kleine Zusagen.</strong> „Ich ruf dich zurück“, „Ich bring es morgen mit“: Vertrauen wächst aus vielen kleinen, gehaltenen Worten.</li>
+<li><strong>Sprich klar und gütig.</strong> Klarheit ohne Güte verletzt, Güte ohne Klarheit verwirrt. Eph 4,15 verbindet beides: die Wahrheit reden in Liebe.</li>
+<li><strong>Brauch keine Verstärker.</strong> „Ehrlich“, „wirklich“, „ich schwör“: Wenn dein Wort ohnehin gilt, werden solche Zusätze überflüssig.</li>
+<li><strong>Auch digital gilt das Ja.</strong> Eine Zusage in einer Nachricht ist genauso ein Wort wie ein Handschlag.</li>
+</ul>
+<h3>Geistlich: Mit Gottes Ja durch den Advent</h3>
+<ul>
+<li><strong>Gott hält Wort.</strong> Der Advent erinnert daran, dass Gottes Verheißungen nicht ins Leere gehen. Das gibt Ruhe und Zuversicht.</li>
+<li><strong>Bete mit einem ehrlichen Ja.</strong> Im Gebet musst du nichts beteuern. Sag Gott schlicht, was ist, und was du ihm zusagen möchtest.</li>
+<li><strong>Dein Amen zählt.</strong> Jedes Amen im Gottesdienst und im Rosenkranz ist ein kleines Ja zu Gottes großem Ja in Christus.</li>
+</ul>
+</div>
+</div>
+
+<div class="block mh-glatt-pergament">
+<div class="lesen">
+<h2>Türchen 16 im Adventskalender</h2>
+<p>Im Adventskalender trägt Türchen 16 heute diesen Vers. Die Karte heißt „Henry vor den Mikrofonen“. Wer vor Mikrofonen spricht, weiß: Jedes Wort zählt. Darum gilt hier, eine Aussage genau so wiederzugeben, wie sie gemeint ist, ohne etwas hinzuzufügen.</p>
+<p>Mehr soll diese Brücke nicht sagen.</p>
+</div>
+</div>
+
+<h2>Dein 5-Tage-Leseplan</h2>
+<div class="card">
+<table>
+<thead>
+<tr><th>Tag</th><th>Text</th><th>Impuls</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td><a href="https://ref.ly/logosref/bible$2Belber2016.61.5.33-61.5.37">Mt 5,33–37</a></td><td>Lies die Worte Jesu langsam. Welche Beteuerung benutzt du selbst oft?</td></tr>
+<tr><td>2</td><td><a href="https://ref.ly/logosref/bible$2Belber2016.68.1.15-68.1.22">2. Kor 1,15–22</a></td><td>Paulus und sein geänderter Plan. Wie gehst du ehrlich mit Änderungen um?</td></tr>
+<tr><td>3</td><td><a href="https://ref.ly/logosref/bible$2Belber2016.63.1.26-63.1.38">Lk 1,26–38</a></td><td>Marias Ja im Advent. Wozu möchtest du heute Ja sagen?</td></tr>
+<tr><td>4</td><td><a href="https://ref.ly/logosref/bible$2Belber2016.19.15.1-19.15.5">Psalm 15</a></td><td>Wer darf auf Gottes Berg wohnen? Achte auf alles, was mit Reden zu tun hat.</td></tr>
+<tr><td>5</td><td><a href="https://ref.ly/logosref/bible$2Belber2016.70.4.25-70.4.32">Eph 4,25–32</a></td><td>Wahrheit und Güte im Miteinander. Wem willst du heute ein gutes, wahres Wort sagen?</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>Simulation: Ja-Kompass</h2>
+<div class="sim">
+<p>Wie verlässlich und wie gütig ist dein Wort im Alltag? Die Regler sind keine Bewertung deines Glaubens, sondern eine ehrliche Selbstwahrnehmung. 0 bedeutet: Hier bin ich noch ganz am Anfang. 100: Hier möchte ich bewusst leben. Der Gesamtwert liegt zwischen 0 und 100. Er steigt, wenn Klarheit, Verlässlichkeit, Güte, Mut zum Nein und Bedenken zusammenkommen. Er sinkt, wenn Klarheit und Güte weit auseinanderliegen, und etwas auch, wenn du Zusagen kaum hältst.</p>
+<label for="mhja-k">Klarheit: So deutlich sage ich Ja oder Nein, statt auszuweichen <output class="val" id="mhja-v-k" for="mhja-k">50</output></label>
+<div class="zeile"><input type="range" min="0" max="100" value="50" id="mhja-k"></div>
+<label for="mhja-v">Verlässlichkeit: So oft halte ich, was ich zugesagt habe <output class="val" id="mhja-v-v" for="mhja-v">50</output></label>
+<div class="zeile"><input type="range" min="0" max="100" value="50" id="mhja-v"></div>
+<label for="mhja-f">Güte: So freundlich bleibt mein Ton, auch wenn ich klar rede <output class="val" id="mhja-v-f" for="mhja-f">50</output></label>
+<div class="zeile"><input type="range" min="0" max="100" value="50" id="mhja-f"></div>
+<label for="mhja-n">Mut zum Nein: So ehrlich sage ich Nein, wenn ich etwas nicht kann <output class="val" id="mhja-v-n" for="mhja-n">50</output></label>
+<div class="zeile"><input type="range" min="0" max="100" value="50" id="mhja-n"></div>
+<label for="mhja-b">Bedenken: So bewusst überlege ich, bevor ich etwas zusage <output class="val" id="mhja-v-b" for="mhja-b">50</output></label>
+<div class="zeile"><input type="range" min="0" max="100" value="50" id="mhja-b"></div>
+<h3>Der Kompass</h3>
+<div class="waage">
+<p class="wl">Klarheit <output class="val" id="mhja-w-k">50</output></p>
+<div class="bar"><i id="mhja-bar-k" style="width:50%"></i></div>
+<p class="wl">Güte <output class="val" id="mhja-w-f">50</output></p>
+<div class="bar bar2"><i id="mhja-bar-f" style="width:50%"></i></div>
+<p id="mhja-waage" class="stufe">Klarheit und Güte halten sich die Waage.</p>
+</div>
+<div class="score" id="mhja-score">50</div>
+<div class="bar"><i id="mhja-bar" style="width:50%"></i></div>
+<p class="stufe" id="mhja-text"></p>
+<p id="mhja-hint" style="text-align:center"></p>
+<div class="actions">
+<input type="text" id="mhja-name" placeholder="Dein Kürzel (optional)" maxlength="30">
+<button type="button" id="mhja-save">In Rangliste speichern</button>
+<button type="button" class="alt" id="mhja-clear">Rangliste leeren</button>
+</div>
+<p id="mhja-status" class="quelle"></p>
+<h3>Deine Rangliste</h3>
+<ol class="rank" id="mhja-rank"></ol>
+<p class="quelle">Die Rangliste wird nur lokal in deinem Browser gespeichert (localStorage). Es werden keine Daten übertragen.</p>
+</div>
+
+<script>
+(function(){function boot(){try{var root=document.querySelector('#mh-mt-5-37');if(!root){return false;}if(root.getAttribute('data-mhja-ready')==='1'){return true;}root.setAttribute('data-mhja-ready','1');var ids=['k','v','f','n','b'];var K='mhJaSeiJaRank';function q(sel){return root.querySelector(sel);}function below(a,b){return Math.min(a,b)===a?a!==b:false;}function val(k){var el=q('#mhja-'+k);return el?Number(el.value):0;}function score(){var k=val('k');var f=val('f');var v=val('v');var avg=(k+v+f+val('n')+val('b'))/5;var gap=Math.abs(k-f);var low=Math.max(0,30-v);return Math.round(Math.min(100,Math.max(0,avg-gap*0.4-low*0.4)));}function text(s){if(below(s,20))return 'Ein Anfang: Gib heute eine kleine Zusage und halte sie.';if(below(s,40))return 'Du bist unterwegs. Sag heute einmal bewusst klar Ja oder Nein.';if(below(s,60))return 'Dein Wort gewinnt Gewicht. Gib dem schwächeren Regler heute etwas mehr Raum.';if(below(s,80))return 'Klar und freundlich zugleich. Andere können sich auf dich verlassen.';return 'Dein Ja ist ein Ja. Bleib dabei, und bleib gütig im Ton.';}function waage(){var k=val('k');var f=val('f');if(below(f+15,k))return 'Schlagseite: Du sprichst sehr klar, aber die Güte im Ton kommt zu kurz. Wahrheit braucht Liebe.';if(below(k+15,f))return 'Du bist sehr freundlich, aber dein Wort bleibt oft unklar. Ein klares Nein kann auch Liebe sein.';return 'Klarheit und Güte halten sich die Waage.';}function hint(){if(below(val('v'),40))return 'Verlässlichkeit: Erledige heute eine kleine Zusage, die noch offen ist.';if(below(val('k'),40))return 'Klarheit: Antworte heute einmal ohne Vielleicht.';if(below(val('f'),40))return 'Güte: Sag eine klare Sache heute mit einem freundlichen Satz dazu.';if(below(val('n'),40))return 'Mut zum Nein: Sag heute zu einer Bitte, die du nicht erfüllen kannst, ehrlich Nein.';if(below(val('b'),40))return 'Bedenken: Nimm dir vor der nächsten Zusage einen Atemzug Zeit.';return '';}function setw(id,v){var el=q(id);if(el){el.style.width=v+'%';}}function upd(){var s=score();ids.forEach(function(k){var o=q('#mhja-v-'+k);if(o){o.textContent=String(val(k));}});var sc=q('#mhja-score');if(sc){sc.textContent=String(s);}setw('#mhja-bar',s);setw('#mhja-bar-k',val('k'));setw('#mhja-bar-f',val('f'));var wk=q('#mhja-w-k');if(wk){wk.textContent=String(val('k'));}var wf=q('#mhja-w-f');if(wf){wf.textContent=String(val('f'));}var w=q('#mhja-waage');if(w){w.textContent=waage();}var t=q('#mhja-text');if(t){t.textContent=text(s);}var hh=q('#mhja-hint');if(hh){hh.textContent=hint();}return s;}function load(){try{var r=JSON.parse(localStorage.getItem(K));return r?r:[];}catch(e){return [];}}function show(){var l=load(),o=q('#mhja-rank');if(!o){return;}while(o.firstChild){o.removeChild(o.firstChild);}if(l.length===0){var li0=document.createElement('li');li0.textContent='Noch keine Versuche gespeichert.';o.appendChild(li0);return;}l.forEach(function(item){var li=document.createElement('li');li.textContent=item.n+' - '+item.s+' Punkte ('+item.d+')';o.appendChild(li);});}ids.forEach(function(k){var el=q('#mhja-'+k);if(el){el.addEventListener('input',upd);el.addEventListener('change',upd);}});var sv=q('#mhja-save');if(sv){sv.addEventListener('click',function(){var l=load(),nm=q('#mhja-name'),n='Mein Ja-Kompass';if(nm){if(nm.value){n=nm.value.slice(0,30);}}var sc=upd();l.push({n:n,s:sc,d:new Date().toLocaleDateString('de-DE')});l.sort(function(a,b){return b.s-a.s;});l=l.slice(0,10);try{localStorage.setItem(K,JSON.stringify(l));}catch(e){}show();var st=q('#mhja-status');if(st){st.textContent='Gespeichert: '+n+' mit '+sc+' von 100.';}});}var cl=q('#mhja-clear');if(cl){cl.addEventListener('click',function(){try{localStorage.removeItem(K);}catch(e){}show();var st=q('#mhja-status');if(st){st.textContent='Rangliste geleert.';}});}upd();show();return true;}catch(err){return false;}}function go(){if(!boot()){setTimeout(function(){if(!boot()){setTimeout(boot,800);}},300);}}if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',function(){setTimeout(go,50);});}else{setTimeout(go,50);}})();
+</script>
+
+<h2>Fragen zum Nachdenken</h2>
+<ol class="liste-fragen">
+<li>Wo sage ich Ja, obwohl ich eigentlich Nein meine?</li>
+<li>Welche kleine Zusage ist bei mir noch offen, und wann löse ich sie ein?</li>
+<li>Wie kann ich heute klar und zugleich gütig reden?</li>
+</ol>
+
+<div class="block mh-glatt-pergament">
+<div class="lesen">
+<h2>Gebet</h2>
+<p class="gebet">Treuer Gott,<br>
+du hältst dein Wort,<br>
+und in Jesus Christus ist dein Ja zu uns.<br>
+Mach mein Reden schlicht und wahr.<br>
+Lass mein Ja ein Ja sein<br>
+und mein Nein ein Nein,<br>
+klar im Inhalt und gütig im Ton.<br>
+Hilf mir, zu halten, was ich zusage,<br>
+und ehrlich zu sagen, was ich nicht kann.<br>
+Mit Maria spreche ich in diesem Advent:<br>
+Mir geschehe nach deinem Wort.<br>
+Amen.</p>
+<h2>Rosenkranz-Impuls</h2>
+<p>Bete heute das erste freudenreiche Gesätz: „den du, o Jungfrau, vom Heiligen Geist empfangen hast“. Es erinnert an Marias schlichtes Ja (<a href="https://ref.ly/logosref/bible$2Belber2016.63.1.38">Lk 1,38</a>). Denke bei jedem Ave an eine Zusage, die du gegeben hast oder geben möchtest, und bitte: Herr, mach mein Ja zu einem Ja. Beim abschließenden Amen erinnere dich: In Christus ist Gottes Ja (<a href="https://ref.ly/logosref/bible$2Belber2016.68.1.20">2. Kor 1,20</a>).</p>
+</div>
+</div>
+
+<h2>Quellen</h2>
+<ul>
+<li>Bibeltext: Elberfelder Bibel (SCM R. Brockhaus), Wortlaut abgeglichen mit den Bibelstellen auf <a href="https://www.bibleserver.com/ELB/Matth%C3%A4us5">Bibleserver (ERF)</a>. Die Ref.ly-Links öffnen die Stellen in Logos, soweit du dort angemeldet bist.</li>
+<li>Recherche: Die Auslegung stützt sich auf die öffentlich zugänglichen Quellen unten; nichts davon ist wörtlich übernommen.</li>
+<li>[1] <a href="https://www.bibleserver.com/ELB/Matth%C3%A4us5">Elberfelder Bibel, Matthäus 5, Bibleserver (ERF)</a> mit den Parallelstellen.</li>
+<li>[2] Hebräischer Text und Übersetzung von 3. Mose 19,12 auf <a href="https://www.sefaria.org/Leviticus.19.12">Sefaria</a>.</li>
+<li>[3] <a href="https://bibleproject.visiomedia.org/serie/bergpredigt">BibleProject Deutsch, Serie Bergpredigt</a>.</li>
+<li>[4] <a href="https://enduringword.com/bible-commentary/matthew-5/">David Guzik, Enduring Word: Matthew 5</a> (Ersatzschwüre, Wahrhaftigkeit, „vom Bösen“).</li>
+<li>[5] Babylonischer Talmud, Bava Metzia 49a (Dein Ja sei gerecht), auf <a href="https://www.sefaria.org/Bava_Metzia.49a">Sefaria</a>.</li>
+<li>[6] <a href="https://de.wikipedia.org/wiki/Essener">Wikipedia: Essener</a> (Bericht des Flavius Josephus).</li>
+<li>[7] <a href="https://de.wikipedia.org/wiki/Berg_der_Seligpreisungen">Wikipedia: Berg der Seligpreisungen</a> (Lage und Überlieferung).</li>
+<li>Zum Weiterlesen, nicht eingesehen: Ulrich Luz, Das Evangelium nach Matthäus, Bd. 1 (Evangelisch-Katholischer Kommentar zum Neuen Testament); Dietrich Bonhoeffer, Nachfolge (Abschnitt zur Wahrhaftigkeit).</li>
+<li>Video: BibleProject Deutsch, <a href="https://www.youtube.com/watch?v=5_2thc6WIm8">Weisheit aus Gesetzen | Bergpredigt • Folge 4</a>.</li>
+</ul>
+<p class="quelle">Bibeltext: Elberfelder Bibel, SCM R. Brockhaus; Christliche Verlagsgesellschaft, Witten; Dillenburg 2016. Titelbild: für diesen Beitrag mit KI erzeugt (Imagine), ohne Text im Bild. Karte: © OpenStreetMap-Mitwirkende.</p>
+<p class="autor">Archbishop Dr. (h.c. mult.) Uwe A. E. Rosenkranz. 16.12.2026. rosary.health · Magnifica Humanitas.</p>
+</div>
