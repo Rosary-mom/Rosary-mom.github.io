@@ -1,0 +1,380 @@
+<link href="https://fonts.googleapis.com/css2?family=Rosario:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+#mh-2-chr-24{background:linear-gradient(180deg,#F8F3EA 0%,#F3EBDD 40%,#EDE2CF 70%,#E6D8BF 100%)!important;background-color:#F3EBDD!important;color:#1F1A17!important;font:19px/1.7 Rosario,Palatino,'Palatino Linotype','Book Antiqua',Georgia,serif!important;max-width:900px;width:auto!important;margin:0 auto!important;padding:16px!important;border-radius:16px;box-sizing:border-box!important;overflow-wrap:break-word;overflow-x:hidden!important;border-top:6px solid #6b1028;border-bottom:6px solid #b8902f}
+#mh-2-chr-24 *{box-sizing:border-box}
+#mh-2-chr-24 p,#mh-2-chr-24 li,#mh-2-chr-24 figcaption,#mh-2-chr-24 label,#mh-2-chr-24 td,#mh-2-chr-24 th,#mh-2-chr-24 output{color:#1F1A17!important;font-size:19px!important;line-height:1.7!important}
+#mh-2-chr-24 h1,#mh-2-chr-24 h2,#mh-2-chr-24 h3{font-family:'Rockwell Extra Bold',Rockwell,'Roboto Slab',Georgia,serif!important;font-weight:800;color:#5E1520!important;line-height:1.25!important;margin:1.15em 0 .45em;max-width:100%!important}
+#mh-2-chr-24 h1{font-size:2.05em!important;text-align:center;margin:.1em 0 .4em}
+#mh-2-chr-24 h2{font-size:1.45em!important;border-bottom:4px solid #b8902f;padding-bottom:.2em}
+#mh-2-chr-24 h3{font-size:1.2em!important}
+#mh-2-chr-24 a{color:#5A1320!important;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+#mh-2-chr-24 a:hover{background:#F3EBDD!important;color:#1F1A17!important}
+#mh-2-chr-24 a:focus,#mh-2-chr-24 a:focus-visible,#mh-2-chr-24 button:focus,#mh-2-chr-24 button:focus-visible,#mh-2-chr-24 input:focus,#mh-2-chr-24 input:focus-visible{outline:3px solid #1F1A17!important;outline-offset:3px;box-shadow:0 0 0 6px #f0d58a}
+#mh-2-chr-24 img{max-width:100%!important;height:auto!important;display:block}
+#mh-2-chr-24 .kicker{text-align:center;color:#6b1028!important;letter-spacing:.14em;text-transform:uppercase;font-size:.85em!important;font-weight:700;margin:0 0 .5em}
+#mh-2-chr-24 .lead{text-align:center;font-style:italic;margin:0 0 .4em}
+#mh-2-chr-24 .lesen{background:rgba(247,241,230,.92)!important;color:#1F1A17!important;padding:20px 22px;border-radius:12px;box-shadow:0 4px 18px rgba(26,18,12,.16);max-width:100%!important;position:relative;z-index:1}
+#mh-2-chr-24 .lesen>h2:first-child,#mh-2-chr-24 .lesen>h3:first-child{margin-top:0}
+#mh-2-chr-24 .hero{background:linear-gradient(180deg,#f7f1e6 0%,#e8d9b0 40%,#c4a15a 70%,#6b1028 100%)!important;background-color:#6b1028!important;padding:36px 16px;border-radius:14px;margin:0 0 16px;max-width:100%!important}
+#mh-2-chr-24 .mh-glatt-sandmorgen{background:linear-gradient(180deg,#f7f1e6 0%,#F3EBDD 25%,#e8d9b0 50%,#dccaa8 75%,#c4a15a 100%)!important;background-color:#f7f1e6!important}
+#mh-2-chr-24 .mh-glatt-weihrauchhimmel{background:linear-gradient(180deg,#f7f1e6 0%,#e8d9b0 25%,#c4a15a 50%,#6b1028 75%,#2a0810 100%)!important;background-color:#f7f1e6!important}
+#mh-2-chr-24 .mh-glatt-pergament{background:linear-gradient(180deg,#f7f1e6 0%,#f3ece0 25%,#F3EBDD 50%,#e8dcc8 75%,#E6D8BF 100%)!important;background-color:#f7f1e6!important}
+#mh-2-chr-24 .mh-glatt-zedernschatten{background:linear-gradient(180deg,#F3EBDD 0%,#c4b098 25%,#3d2a1c 50%,#2a1c14 75%,#1a120c 100%)!important;background-color:#F3EBDD!important}
+#mh-2-chr-24 .block{padding:22px 14px;border-radius:14px;margin:1.15em 0;max-width:100%!important;position:relative}
+#mh-2-chr-24 .bibel{font-family:Palatino,'Palatino Linotype','Book Antiqua',Georgia,serif!important;background:rgba(247,241,230,.92)!important;border-left:6px solid #6b1028;padding:16px 20px;border-radius:0 10px 10px 0;margin:1em 0}
+#mh-2-chr-24 .quelle{color:#3d322c!important;margin-top:.6em}
+#mh-2-chr-24 .kern{font-family:Palatino,'Palatino Linotype','Book Antiqua',Georgia,serif!important;font-size:1.15em!important;text-align:center;color:#5E1520!important;border:3px solid #b8902f;border-radius:12px;padding:18px;background:rgba(247,241,230,.92)!important;margin:1em 0}
+#mh-2-chr-24 figure{margin:1.4em 0;text-align:center;max-width:100%!important}
+#mh-2-chr-24 figure img{border-radius:12px;border:3px solid #b8902f;margin:0 auto}
+#mh-2-chr-24 figcaption{font-style:italic;color:#3d322c!important;margin-top:8px}
+#mh-2-chr-24 .card,#mh-2-chr-24 .sim{background:linear-gradient(180deg,#f7f1e6 0%,#F3EBDD 50%,#e8d9b0 100%)!important;background-color:#F3EBDD!important;border:3px solid #1F1A17;border-radius:12px;padding:16px 20px;margin:1em 0;max-width:100%!important}
+#mh-2-chr-24 .sim{border-width:4px;border-color:#5A1320}
+#mh-2-chr-24 table{width:100%!important;border-collapse:collapse;max-width:100%!important}
+#mh-2-chr-24 th{background:#6b1028!important;color:#fff!important;text-align:left;padding:8px 10px}
+#mh-2-chr-24 td{padding:8px 10px;border-bottom:1px solid #d3c19f;vertical-align:top;background:transparent}
+#mh-2-chr-24 .sim label{display:block;font-weight:700;margin-top:16px;max-width:100%!important}
+#mh-2-chr-24 .sim .zeile{display:flex;align-items:center;gap:12px;max-width:100%!important}
+#mh-2-chr-24 .sim output,#mh-2-chr-24 .sim .val{min-width:3.2ch;font-weight:800;font-size:1.15em!important;text-align:right;color:#5E1520!important;float:none}
+#mh-2-chr-24 .sim input[type=range]{flex:1;min-width:0;width:100%;height:44px;margin:0;background:transparent;accent-color:#5A1320;cursor:pointer;-webkit-appearance:none;appearance:none;max-width:100%!important}
+#mh-2-chr-24 .sim input[type=range]::-webkit-slider-runnable-track{height:12px;background:#6b5a4e;border-radius:6px}
+#mh-2-chr-24 .sim input[type=range]::-moz-range-track{height:12px;background:#6b5a4e;border-radius:6px}
+#mh-2-chr-24 .sim input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:44px;height:44px;margin-top:-16px;border-radius:50%;background:#5A1320;border:4px solid #f0d58a;box-shadow:0 0 0 2px #1F1A17}
+#mh-2-chr-24 .sim input[type=range]::-moz-range-thumb{width:36px;height:36px;border-radius:50%;background:#5A1320;border:4px solid #f0d58a;box-shadow:0 0 0 2px #1F1A17}
+#mh-2-chr-24 .sim input[type=text]{font:1em inherit!important;min-height:48px;padding:8px 12px;border:3px solid #1F1A17;background:#fff!important;color:#1F1A17!important;width:100%;max-width:30rem!important}
+#mh-2-chr-24 .score{font-family:'Rockwell Extra Bold',Rockwell,'Roboto Slab',Georgia,serif;font-size:2.6em!important;line-height:1.1!important;color:#5E1520!important;text-align:center;margin:.35em 0 0;max-width:none!important}
+#mh-2-chr-24 .bar{height:20px;background:#fff!important;border:3px solid #1F1A17;border-radius:7px;overflow:hidden;max-width:100%!important}
+#mh-2-chr-24 .bar i{display:block;height:100%;background:linear-gradient(90deg,#6b1028,#5A1320)!important;width:50%}
+#mh-2-chr-24 .stufe{font-weight:700;text-align:center;font-style:italic;margin:.5em 0 0}
+#mh-2-chr-24 button,#mh-2-chr-24 .btn{display:inline-block;min-height:48px;padding:10px 16px;background:linear-gradient(180deg,#6b1028 0%,#5A1320 55%,#2a0810 100%)!important;background-color:#5A1320!important;color:#fff!important;font:700 1em/1.3 inherit!important;border:3px solid #5A1320;border-radius:8px;cursor:pointer;margin:6px 8px 0 0;text-align:center}
+#mh-2-chr-24 button:hover,#mh-2-chr-24 .btn:hover{background:#1a120c!important;color:#fff!important}
+#mh-2-chr-24 button.alt{background:linear-gradient(180deg,#d4bc70 0%,#c4a15a 100%)!important;background-color:#F7F1E6!important;color:#1a120c!important;border-color:#1F1A17}
+#mh-2-chr-24 ol.rank{padding-left:1.5em}
+#mh-2-chr-24 ol.rank li{padding:3px 0}
+#mh-2-chr-24 .gebet{font-style:italic;text-align:center}
+#mh-2-chr-24 .autor{text-align:center;font-weight:800;color:#5E1520!important;margin-top:1.5em;font-size:1.08em!important}
+#mh-2-chr-24 .fn{font-size:.85em;vertical-align:super}
+#mh-2-chr-24 .liste-fragen li{margin:.4em 0}
+#mh-2-chr-24 .actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px;max-width:100%!important}
+#mh-2-chr-24 .handeln{margin:.8em 0;padding:14px 18px;border:3px solid #1F1A17;border-left:10px solid #6b1028;border-radius:10px;background:rgba(247,241,230,.92)!important}
+#mh-2-chr-24 .handeln h3{margin-top:0}
+#mh-2-chr-24 .video{position:relative;padding-bottom:56.25%;height:0;border:3px solid #b8902f;border-radius:12px;overflow:hidden;max-width:100%!important;margin:0 0 1em}
+#mh-2-chr-24 .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+#mh-2-chr-24 .map{width:100%;height:380px;border:3px solid #b8902f;border-radius:12px;max-width:100%!important}
+#mh-2-chr-24 svg{max-width:100%;height:auto;display:block;margin:0 auto}
+#mh-2-chr-24 .grafik{background:rgba(247,241,230,.92)!important;border:3px solid #1F1A17;border-radius:12px;padding:12px 12px 8px;margin:1em 0;max-width:100%!important}
+
+#mh-2-chr-24 .wandfotos{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0;max-width:100%!important}
+#mh-2-chr-24 .wandfotos img{width:100%!important;height:auto!important;border-radius:12px;border:3px solid #b8902f;margin:0}
+#mh-2-chr-24 figure.wandfotos-wrap{margin:1.4em 0;text-align:center;max-width:100%!important}
+
+@media (max-width:600px){#mh-2-chr-24{padding:10px!important;border-radius:10px}#mh-2-chr-24 h1{font-size:1.55em!important}#mh-2-chr-24 .lesen{padding:14px}#mh-2-chr-24 table,#mh-2-chr-24 thead,#mh-2-chr-24 tbody,#mh-2-chr-24 th,#mh-2-chr-24 td,#mh-2-chr-24 tr{display:block!important;width:100%!important}#mh-2-chr-24 th{margin-top:8px}#mh-2-chr-24 .sim .zeile{flex-wrap:wrap}#mh-2-chr-24 .wandfotos{grid-template-columns:1fr}}
+#mh-2-chr-24 button,#mh-2-chr-24 .btn{font-family:Rosario,Palatino,Georgia,serif!important;font-size:1em!important;font-weight:700!important;line-height:1.3!important}
+#mh-2-chr-24 .bibel .vers{background:#F3E3A8!important;border-left:6px solid #b8902f;padding:8px 12px;border-radius:6px;font-weight:700}
+#mh-2-chr-24 .waage{margin:.4em 0 1em}
+#mh-2-chr-24 .waage .wl{margin:.5em 0 .2em;font-weight:700}
+#mh-2-chr-24 .bar2 i{background:linear-gradient(90deg,#5E1520,#2A0A10)!important}
+#mh-2-chr-24 .sim h3{margin-top:1em}
+#mh-2-chr-24 .mh-glatt-weihrauchhimmel .lesen{background:rgba(247,241,230,.96)!important}
+#mh-2-chr-24 figure img.gif{border-color:#6b1028}
+</style>
+<div id="mh-2-chr-24">
+<div class="hero">
+<div class="lesen">
+<p class="kicker">Magnifica Humanitas · Andacht · 17. Dezember 2026</p>
+<h1>Kirchenrestauration und Tempelbau</h1>
+<p class="lead">Joasch, Franziskus von Assisi und das Haus des Nikolaus: Wie aus einem beschädigten Haus wieder ein Ort der Gegenwart Gottes wird. Mit einem Blick in den Dezemberhimmel.</p>
+</div>
+</div>
+
+<figure>
+<img src="https://rosary-mom.github.io/blog/2026-12-17-kirchenrestauration-haus-des-nikolaus/kirchenrestauration-haus-des-nikolaus-2026-12-17.jpg" width="1280" height="720" alt="Gemalte Winterszene in den Hügeln Umbriens in der Abenddämmerung. Ein barfüßiger Bruder im braunen Habit trägt einen Stein auf der Schulter zu einer kleinen Steinkapelle mit Glockengiebel und Kreuz. An der Kapelle steht ein Holzgerüst, neben der offenen, golden leuchtenden Tür ein hölzerner Opferkasten. Darüber ein tiefblauer Sternenhimmel mit einer Mondsichel und fünf hellen Sternen, die wie ein Haus mit spitzem Dach angeordnet sind.">
+<figcaption>Ein Stein auf der Schulter, ein Kasten an der Tür, ein Haus aus Sternen: Bauen ist Gottesdienst mit den Händen. Titelbild: für diesen Beitrag mit KI erzeugt, ohne Text im Bild.</figcaption>
+</figure>
+
+<h2>Ein Haus, das wieder leuchtet</h2>
+<p>Manche Häuser erzählen davon, dass jemand sie liebt. Ein frisch gestrichener Fensterrahmen, eine reparierte Tür, ein Licht im Fenster. Die Bibel erzählt von einem König, dem das Haus Gottes am Herzen lag. Die Kirchengeschichte erzählt von einem jungen Mann aus Assisi, der Steine schleppte, weil er einen Ruf gehört hatte. Und im Advent zeichnen Kinder mit einem einzigen Strich ein kleines Haus: „Das ist das Haus vom Ni-ko-laus.“</p>
+<p>Diese drei Häuser gehören nicht einfach zusammen. Aber sie können einander erhellen, solange wir die Ebenen unterscheiden. In <a href="https://ref.ly/logosref/bible$2Belber2016.14.24">2. Chronik 24</a> geht es zuerst um die konkrete Wiederherstellung des Jerusalemer Tempels. Bei Franziskus von Assisi verbindet sich die Reparatur eines Kirchengebäudes mit einer geistlichen Erneuerung. Das „Haus des Nikolaus“ kann höchstens als adventliches Symbol für Geben, Fürsorge und ein offenes Haus daran anschließen. Eine direkte historische oder biblische Verbindung zwischen dem Nikolaushaus und Joaschs Tempelreparatur ist nicht belegt.</p>
+
+<div class="bibel">
+<h3>2. Chronik 24,4–14</h3>
+<p><strong>4</strong> Und es geschah danach, dass es Joasch am Herzen lag, das Haus des HERRN zu erneuern.</p>
+<p><strong>5</strong> Und er versammelte die Priester und die Leviten und sagte zu ihnen: Zieht aus in die Städte Judas und sammelt von ganz Israel Geld ein, um das Haus eures Gottes von Jahr zu Jahr auszubessern! Und ihr sollt ⟨euch⟩ mit der Sache beeilen! Aber die Leviten beeilten sich nicht.</p>
+<p><strong>6</strong> Da rief der König den Oberpriester Jojada und sagte zu ihm: Warum hast du die Leviten nicht aufgefordert, aus Juda und Jerusalem die Abgabe hereinzuholen, die Mose, der Knecht des HERRN, der Versammlung Israels für das Zelt des Zeugnisses auferlegt hat?</p>
+<p><strong>7</strong> Denn Atalja, die Gottlosigkeit ⟨in Person⟩, ⟨und⟩ ihre Söhne sind in das Haus Gottes eingebrochen und haben auch alle heiligen Gaben des Hauses des HERRN für die Baalim verwendet. –</p>
+<p><strong>8</strong> Und der König befahl, und man machte einen Kasten und stellte ihn draußen im Tor des Hauses des HERRN auf.</p>
+<p><strong>9</strong> Und man rief in Juda und in Jerusalem aus, dass man dem HERRN die Abgabe bringen solle, die Mose, der Knecht Gottes, Israel in der Wüste auferlegt hatte.</p>
+<p class="vers"><strong>10</strong> Da freuten sich alle Obersten und das ganze Volk. Und sie brachten ⟨ihre Gaben⟩ und warfen ⟨sie⟩ in den Kasten, bis er voll war.</p>
+<p><strong>11</strong> Und es geschah jedes Mal, wenn man den Kasten durch die Leviten zur Verwaltung des Königs brachte und wenn man sah, dass viel Geld ⟨darin⟩ war, dann kamen der Schreiber des Königs und der Beamte des Oberpriesters und leerten den Kasten aus und nahmen ihn auf und brachten ihn wieder an seinen Platz. So machten sie es Tag für Tag und sammelten Geld in Menge.</p>
+<p><strong>12</strong> Und der König und Jojada gaben es denen, die das Werk der Arbeit am Haus des HERRN ausführten, und diese warben Steinhauer und Zimmerleute an, das Haus des HERRN zu erneuern, und auch Handwerker in Eisen und Bronze, das Haus des HERRN auszubessern.</p>
+<p class="vers"><strong>13</strong> Und die Werkmeister arbeiteten, und die Ausbesserung des Werkes ging durch ihre Hand voran. Und sie stellten das Haus Gottes in seinem früheren Zustand wieder her und verstärkten es.</p>
+<p><strong>14</strong> Und als sie fertig waren, brachten sie den Rest des Geldes vor den König und vor Jojada. Und er ließ dafür Geräte machen für das Haus des HERRN, Geräte für den Dienst und für die Brandopfer, und Schalen und goldene und silberne Geräte. Und man opferte regelmäßig Brandopfer im Haus des HERRN, alle Tage Jojadas.</p>
+<p class="quelle">Elberfelder Bibel, SCM R. Brockhaus; Christliche Verlagsgesellschaft, Witten; Dillenburg 2016, <a href="https://ref.ly/logosref/bible$2Belber2016.14.24.4-14.24.14">2. Chr 24,4–14</a> (in Logos). Wortlaut abgeglichen mit der Elberfelder Bibel auf <a href="https://www.bibleserver.com/ELB/2.Chronik24">Bibleserver (ERF)</a>. Die Winkelklammern ⟨ ⟩ markieren Wörter, die die Elberfelder zum besseren Verständnis ergänzt. Hervorgehoben sind V. 10 (die Freude am Geben) und V. 13 (die Arbeit der Werkmeister).</p>
+</div>
+
+<div class="kern">Ein Haus wird nicht nur repariert. Es wird wieder zu dem, wofür es gebaut wurde: ein Ort, an dem Gott verehrt wird und Menschen Platz finden.</div>
+
+<h2>Das Haus des Nikolaus, in einem Strich</h2>
+<figure>
+<img src="https://rosary-mom.github.io/blog/2026-12-17-kirchenrestauration-haus-des-nikolaus/haus-des-nikolaus-2026-12-17.gif" width="800" height="450" alt="Animiertes Bild: Vor einem funkelnden Nachthimmel wird das Haus vom Nikolaus in einem durchgehenden goldenen Strich gezeichnet, acht Striche, darunter leuchten nacheinander die Silben Das, ist, das, Haus, vom, Ni, ko, laus. Dann fliegt ein goldener Pfeil wie eine Sternschnuppe ins Haus, ein Fenster und eine bordeauxrote Tür leuchten auf, eine rote Nikolausmütze fällt aufs Dach, ein lachender Stern zwinkert und Funken springen vom Dach. Darüber steht: Ein offenes Haus im Advent.">
+<figcaption>Das ist das Haus vom Ni-ko-laus: acht Striche, kein Absetzen. Ein Pfeil vom Himmel, ein Licht im Fenster, eine Mütze auf dem Dach. Animation: für diesen Beitrag gezeichnet.</figcaption>
+</figure>
+
+<h2>Joasch: Wiederherstellung nach religiösem Verfall</h2>
+<div class="block mh-glatt-sandmorgen">
+<div class="lesen">
+<p>Joasch beginnt die Erneuerung nicht aus bloßem Bauinteresse. Der Tempel war durch die Herrschaft Ataljas und ihrer Söhne vernachlässigt und seines heiligen Besitzes beraubt worden. Die Chronik erklärt ausdrücklich, dass geweihte Gaben für die Baalsverehrung verwendet worden waren. Deshalb bedeutet die Reparatur eine Rückkehr zur rechten Verehrung des HERRN (<a href="https://ref.ly/logosref/bible$2Belber2016.14.24.6-14.24.9">2. Chr 24,6–9</a>).</p>
+<p>Auffällig ist die Verbindung von geistlichem Anliegen, gemeinschaftlicher Finanzierung und fachlicher Arbeit:</p>
+<ul>
+<li>Joasch nimmt die Schäden wahr und drängt auf ihre Beseitigung.</li>
+<li>Die Leviten und Priester sollen die Mittel sammeln.</li>
+<li>Als dieses Verfahren nicht funktioniert, wird ein besonderer Kasten am Eingang des Tempels aufgestellt.</li>
+<li>Das Volk gibt bereitwillig und mit Freude.</li>
+<li>Steinhauer, Zimmerleute sowie Handwerker für Eisen und Bronze führen die Arbeiten aus.</li>
+<li>Der Bau wird wieder auf seinen früheren Zustand gebracht und verstärkt.</li>
+<li>Übriggebliebene Mittel dienen schließlich der Herstellung von Geräten für den Gottesdienst (<a href="https://ref.ly/logosref/bible$2Belber2016.14.24.4-14.24.14">2. Chr 24,4–14</a>).</li>
+</ul>
+<p>Die Ausleger betonen dabei unterschiedliche Aspekte. Carl Friedrich Keil hebt hervor, dass die Chronik den Kasten und die Verwaltung der Mittel besonders genau beschreibt: Das Geld wird regelmäßig kontrolliert und unmittelbar den mit den Bauarbeiten Beauftragten übergeben.<sup class="fn"><a href="https://ref.ly/logosres/LLS:KLDLTZKMMCHRN?pos=res%2fLLS%3aKLDLTZKMMCHRN%2f2016-04-04T21%3a09%3a11Z%2f1058353">[1]</a></sup> Die kritische Chronik-Auslegung von Curtis und Madsen weist zusätzlich darauf hin, dass der Chronist die parallele Darstellung in 2. Könige (<a href="https://ref.ly/logosref/bible$2Belber2016.12.12.5-12.12.17">2. Kön 12,5–17</a>) theologisch neu akzentuiert: Nicht die Priester werden als nachlässig oder eigennützig in den Mittelpunkt gestellt, sondern die Schädigung des Tempels wird mit Atalja und dem Baalsdienst erklärt.<sup class="fn"><a href="https://ref.ly/logosres/LLS:ICC$5F12CH?pos=res%2fLLS%3aICC_12CH%2f2017-06-26T14%3a11%3a41Z%2f1084145">[2]</a></sup></p>
+<p>Die Abgabe, auf die Joasch sich beruft, geht auf die Ordnung zurück, die Mose für das Zelt des Zeugnisses gab (<a href="https://ref.ly/logosref/bible$2Belber2016.2.30.12-2.30.16">2. Mose 30,12–16</a>). Damit ist 2. Chronik 24 kein allgemeines Beispiel für „schöne Kirchengebäude“, sondern für die Wiederherstellung eines durch falsche Verehrung, Vernachlässigung und missbrauchte Ressourcen beschädigten Ortes der Gottesgegenwart.</p>
+</div>
+</div>
+
+<h2>Franziskus: vom Kirchengebäude zur Erneuerung der Kirche</h2>
+<div class="block mh-glatt-pergament">
+<div class="lesen">
+<p>Die Franziskusüberlieferung erzählt, dass Franziskus vor dem Kreuz in San Damiano den Ruf hörte, das Haus Christi zu reparieren, weil es einzustürzen drohe. Zunächst verstand er diesen Auftrag wörtlich: Er sammelte Almosen, trug selbst Steine und half, San Damiano wieder instand zu setzen. Danach widmete er sich auch weiteren verfallenen Kirchen, unter anderem einer Petruskirche und der Portiuncula.<sup class="fn"><a href="https://ref.ly/logosres/LLS:BUTLERSAINTS01?pos=res%2fLLS%3aBUTLERSAINTS01%2f2022-11-29T18%3a47%3a14Z%2f9839770">[3]</a></sup><sup class="fn"><a href="https://ref.ly/logosres/LLS:BUTLERSAINTS01?pos=res%2fLLS%3aBUTLERSAINTS01%2f2022-11-29T18%3a47%3a14Z%2f9843711">[3]</a></sup></p>
+<p>Die Gemeinsamkeit mit Joasch liegt in mehreren Punkten:</p>
+<ul>
+<li><strong>Wahrnehmung des Verfalls:</strong> Beide Geschichten beginnen mit einem beschädigten oder vernachlässigten Gotteshaus.</li>
+<li><strong>Konkretes Handeln:</strong> Die Erneuerung bleibt nicht bei Worten. Geld, Material, Handwerker und körperliche Arbeit werden eingesetzt.</li>
+<li><strong>Mobilisierung anderer:</strong> Joasch ruft Volk und Verantwortliche zur Abgabe auf. Franziskus bittet um Almosen und gewinnt dadurch Unterstützung.</li>
+<li><strong>Wiederherstellung des Gottesdienstortes:</strong> Es geht nicht nur um die Statik, sondern darum, dass der Ort wieder seinem geistlichen Zweck dient.</li>
+</ul>
+<p>Der entscheidende Unterschied liegt in der Ausgangsposition. Joasch handelt als König und organisiert eine öffentliche, institutionelle Restaurierung mit geordneten Abgaben und Aufsicht. Franziskus handelt zunächst als armer Büßer, der Besitz aufgibt, Almosen erbittet und selbst mitarbeitet. In der Franziskusüberlieferung wird der Auftrag an San Damiano später weiter verstanden: „Meine Kirche“ bezeichnet nicht nur ein einzelnes Gebäude, sondern die Kirche, die einer Erneuerung im Geist des Evangeliums bedarf. Diese Verbindung von Kirchenreform, Armut, Buße und Hinwendung zu den Armen hebt auch die franziskanische Reformdeutung hervor.<sup class="fn"><a href="https://ref.ly/logosres/LLS:RFRMDRRFRMTN?pos=res%2fLLS%3aRFRMDRRFRMTN%2f2016-03-15T20%3a43%3a05Z%2f153208">[4]</a></sup></p>
+<p>Der Vergleich darf deshalb nicht so klingen, als habe Franziskus einfach Joasch nachgeahmt. Näher liegt eine typologische Parallele: Ein heiliger Ort ist beschädigt. Menschen werden zur Wiederherstellung bewegt. Äußerer Bau und geistliche Erneuerung gehören zusammen.</p>
+</div>
+</div>
+
+<h3>San Damiano bei Assisi</h3>
+<iframe class="map" title="Karte: San Damiano unterhalb der Altstadt von Assisi (OpenStreetMap)" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=12.5931%2C43.0477%2C12.6431%2C43.0757&amp;layer=mapnik&amp;marker=43.06167%2C12.61806"></iframe>
+<p class="quelle">Karte: © OpenStreetMap-Mitwirkende. Die Markierung zeigt die Kirche San Damiano, etwa einen Kilometer südlich der Altstadt von Assisi, wo Franziskus nach der Überlieferung den Ruf vor dem Kreuz hörte.<sup class="fn"><a href="https://en.wikipedia.org/wiki/San_Damiano,_Assisi">[10]</a></sup></p>
+
+<h2>Die neutestamentliche Grenze des Vergleichs</h2>
+<div class="block mh-glatt-sandmorgen">
+<div class="lesen">
+<p>Das Neue Testament verschiebt das Tempelmotiv zugleich auf Christus und die Gemeinde. In <a href="https://ref.ly/logosref/bible$2Belber2016.64.2">Johannes 2</a> deutet Jesus den Tempel auf seinen eigenen Leib: „Brecht diesen Tempel ab, und in drei Tagen werde ich ihn aufrichten.“ Und der Evangelist fügt hinzu: „Er aber sprach von dem Tempel seines Leibes“ (<a href="https://ref.ly/logosref/bible$2Belber2016.64.2.19-64.2.21">Joh 2,19–21</a>). Der eigentliche „Wiederaufbau“ geschieht nicht durch die bloße Reparatur eines Gebäudes, sondern durch Tod und Auferstehung Christi.<sup class="fn"><a href="https://ref.ly/logosres/LLS:DSJHNSCHNACK?pos=res%2fLLS%3aDSJHNSCHNACK%2f2018-04-11T23%3a50%3a31Z%2f2145942">[5]</a></sup></p>
+<p>Paulus nennt nicht ein Kirchengebäude, sondern die Gemeinde den Tempel Gottes, weil Gottes Geist in ihr wohnt: „Wisst ihr nicht, dass ihr Gottes Tempel seid und der Geist Gottes in euch wohnt?“ (<a href="https://ref.ly/logosref/bible$2Belber2016.67.3.16">1. Kor 3,16</a>). Das „Bauen“ der Kirche betrifft daher ihre Einheit, Heiligkeit und Ausrichtung auf Christus. Wer die Gemeinde durch Spaltung, Konkurrenz oder weltliche Maßstäbe belastet, baut im paulinischen Sinn nicht auf, sondern ab.<sup class="fn"><a href="https://ref.ly/logosres/LLS:HTA67CO1?pos=res%2fLLS%3aHTA67CO1%2f2022-06-21T21%3a41%3a37Z%2f1251203">[6]</a></sup><sup class="fn"><a href="https://ref.ly/logosres/LLS:HTA67CO1?pos=res%2fLLS%3aHTA67CO1%2f2022-06-21T21%3a41%3a37Z%2f1255369">[6]</a></sup></p>
+<p>Ähnlich beschreibt der erste Petrusbrief die Christen als lebendige Steine: „lasst euch auch selbst als lebendige Steine aufbauen, als ein geistliches Haus“ (<a href="https://ref.ly/logosref/bible$2Belber2016.81.2.5">1. Petr 2,5</a>). Sie werden auf Christus, dem lebendigen Stein, zu einem geistlichen Haus aufgebaut (<a href="https://ref.ly/logosref/bible$2Belber2016.81.2.4-81.2.5">1. Petr 2,4–5</a>). Der Gottesdienst besteht nicht mehr in den alttestamentlichen Tieropfern, sondern in geistlichen Opfern, die durch Jesus Christus dargebracht werden.<sup class="fn"><a href="https://ref.ly/logosres/LLS:DPTRSBRFDJDSBRF?pos=res%2fLLS%3aDPTRSBRFDJDSBRF%2f2018-04-11T23%3a50%3a49Z%2f339059">[7]</a></sup><sup class="fn"><a href="https://ref.ly/logosres/LLS:DPTRSBRFDJDSBRF?pos=res%2fLLS%3aDPTRSBRFDJDSBRF%2f2018-04-11T23%3a50%3a49Z%2f342095">[7]</a></sup></p>
+</div>
+</div>
+
+<h2>Drei Häuser, eine Bewegung</h2>
+<div class="grafik">
+<svg viewBox="0 0 900 270" role="img" aria-label="Grafik: Drei Häuser. Joasch, 2. Chronik 24: Das Heiligtum wird nach religiöser Verwahrlosung instand gesetzt. Franziskus, San Damiano: Ein verfallenes Kirchengebäude wird Ausgangspunkt einer erneuerten Lebensform der Kirche. Neues Testament, Johannes 2 und 1. Petrus 2: Christus ist der Tempel, die Gemeinde ist das geistliche Haus aus lebendigen Steinen.">
+<rect x="0" y="0" width="900" height="270" rx="12" fill="#2A0A10"/>
+<text x="450" y="34" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="22" font-weight="700" fill="#FFFFFF">Drei Häuser, eine Bewegung</text>
+<rect x="30" y="60" width="250" height="180" rx="10" fill="#4A0D1B" stroke="#b8902f" stroke-width="3"/>
+<text x="155" y="92" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="20" font-weight="700" fill="#FFFFFF">Joasch</text>
+<text x="155" y="122" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="16" fill="#F0D58A">2. Chronik 24</text>
+<text x="155" y="152" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="16" fill="#F7F1E6">Das Heiligtum wird</text>
+<text x="155" y="176" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="16" fill="#F7F1E6">nach Verwahrlosung</text>
+<text x="155" y="200" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="16" fill="#F7F1E6">instand gesetzt.</text>
+<rect x="325" y="60" width="250" height="180" rx="10" fill="#4A0D1B" stroke="#b8902f" stroke-width="3"/>
+<text x="450" y="92" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="20" font-weight="700" fill="#FFFFFF">Franziskus</text>
+<text x="450" y="122" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="16" fill="#F0D58A">San Damiano</text>
+<text x="450" y="152" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="16" fill="#F7F1E6">Aus Steinen tragen</text>
+<text x="450" y="176" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="16" fill="#F7F1E6">wird eine erneuerte</text>
+<text x="450" y="200" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="16" fill="#F7F1E6">Lebensform der Kirche.</text>
+<rect x="620" y="60" width="250" height="180" rx="10" fill="#6b1028" stroke="#b8902f" stroke-width="3"/>
+<text x="745" y="92" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="20" font-weight="700" fill="#FFFFFF">Neues Testament</text>
+<text x="745" y="122" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="16" fill="#F0D58A">Joh 2 · 1 Kor 3 · 1 Petr 2</text>
+<text x="745" y="152" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="16" fill="#F7F1E6">Christus ist der Tempel,</text>
+<text x="745" y="176" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="16" fill="#F7F1E6">die Gemeinde ein Haus</text>
+<text x="745" y="200" text-anchor="middle" font-family="Palatino, Georgia, serif" font-size="16" fill="#F7F1E6">aus lebendigen Steinen.</text>
+</svg>
+</div>
+<ul>
+<li><strong>Joasch:</strong> Das konkrete Heiligtum wird nach religiöser Verwahrlosung instand gesetzt.</li>
+<li><strong>Franziskus:</strong> Ein verfallenes Kirchengebäude wird zum Ausgangspunkt einer erneuerten Lebensform der Kirche.</li>
+<li><strong>Neues Testament:</strong> Christus ist der entscheidende Tempel. Die Gemeinde ist als vom Geist bewohnte Gemeinschaft das geistliche Haus.</li>
+</ul>
+
+<h2>Wie das Haus des Nikolaus im Advent anschließen kann</h2>
+<div class="block mh-glatt-pergament">
+<div class="lesen">
+<p>Beim Ausdruck „Haus des Nikolaus“ lohnt ein genauer Blick. In den herangezogenen Quellen findet sich keine Auslegung, die dieses Zeichen direkt mit 2. Chronik 24 oder mit dem Tempelbau Joaschs verbindet. Der Nikolausbrauch gehört zur christlichen Fest- und Brauchgeschichte rund um den 6. Dezember. Mit Nikolaus von Myra verbindet sich besonders die Beschenkung von Kindern. Solche Gabenbräuche stehen im weiteren Umfeld der Adventszeit.<sup class="fn"><a href="https://ref.ly/logosres/LLS:RLGNGSCH18RGSTR?pos=res%2fLLS%3aRLGNGSCH18RGSTR%2f2023-10-05T22%3a24%3a11Z%2f34448331">[8]</a></sup><sup class="fn"><a href="https://ref.ly/logosres/LLS:RLGNGSCH18RGSTR?pos=res%2fLLS%3aRLGNGSCH18RGSTR%2f2023-10-05T22%3a24%3a11Z%2f51365583">[9]</a></sup></p>
+<p>Eine Verbindung ist daher symbolisch und nachträglich möglich:</p>
+<ul>
+<li>Das Haus kann für einen Ort stehen, an dem Menschen aufgenommen und versorgt werden.</li>
+<li>Der Nikolausbrauch erinnert an das Weitergeben von Gaben an Bedürftige und Kinder.</li>
+<li>Die Adventszeit richtet den Blick auf Gottes Kommen in Christus.</li>
+<li>Joaschs Kasten sammelt Mittel, damit das Haus Gottes wieder brauchbar wird.</li>
+<li>Das Nikolausmotiv lenkt die Aufmerksamkeit darauf, dass empfangene Gaben anderen zugutekommen sollen.</li>
+</ul>
+<p>So kann das „Haus des Nikolaus“ als kindgerechtes Bild für ein offenes, gebendes und schützendes Haus gelesen werden. Es ist dann eine moderne pädagogische Brücke: Wie das Volk mit Freude für die Wiederherstellung des Tempels gab (<a href="https://ref.ly/logosref/bible$2Belber2016.14.24.10">2. Chr 24,10</a>), so wird im Nikolausbrauch das Geben selbst zum Zeichen christlicher Nächstenliebe. Paulus sagt es in einem Satz: Gott liebt einen fröhlichen Geber (<a href="https://ref.ly/logosref/bible$2Belber2016.68.9.7">2. Kor 9,7</a>).</p>
+<p>Die Grenze bleibt wichtig: Der Nikolausbrauch ist keine verborgene Auslegung von 2. Chronik 24, und das Nikolaushaus ist nicht mit dem Jerusalemer Tempel gleichzusetzen. Inhaltlich berühren sich beide Motive dort, wo ein Haus nicht nur als Gebäude verstanden wird, sondern als Ort, an dem Gottesdienst, Gemeinschaft, Fürsorge und verantwortlicher Umgang mit Gaben sichtbar werden.</p>
+<p>Und noch etwas verrät das Kinderspiel: Das Haus vom Nikolaus gelingt nur, wenn man an der richtigen Ecke unten anfängt und den Stift nicht absetzt. Vielleicht ist das ein kleines Gleichnis für jeden Bau am Haus Gottes. Man beginnt unten, beim Fundament, und bleibt dran, Strich für Strich.</p>
+</div>
+</div>
+
+<h2>Ein Blick nach oben: der Himmel in der Nacht vom 16. auf den 17. Dezember 2026</h2>
+<div class="block mh-glatt-weihrauchhimmel">
+<div class="lesen">
+<p>Gestern Nacht stand über Deutschland ein klarer Winterhimmel, und Uwe Rosenkranz sah darin ein Bild, das zu diesem Tag passt: einen Pfeil, wie aus dem Zeichen des Schützen, gerichtet in „Sein Haus“, und dieses Haus sah aus wie das Haus vom Nikolaus, mit einem Strich gezeichnet, so wie Kinder es malen.</p>
+<p>Wer an diesem Abend nach oben schaute, konnte tatsächlich beides finden. Im Kalender ist gerade die Zeit des Schützen. Das Sternbild Schütze selbst steht in diesen Tagen mit der Sonne am Taghimmel: Um den 18. Dezember wandert die Sonne in dieses Sternbild hinein, nachts liegt es darum unter dem Horizont. Dafür stand am frühen Abend ein anderer Pfeil am Himmel: das kleine Sternbild <strong>Pfeil</strong> (lateinisch Sagitta), gleich neben dem hellen Stern Atair. Gegen 18 Uhr leuchtete es etwa 40 Grad hoch im Westsüdwesten, gegen 20 Uhr sank es tiefer nach Westen.<sup class="fn"><a href="https://de.wikipedia.org/wiki/Pfeil_(Sternbild)">[11]</a></sup></p>
+<p>Und das Haus? Hoch im Nordwesten stand zur selben Zeit der <strong>Kepheus</strong>: fünf Sterne, ein Viereck mit einem spitzen Dach obendrauf. Viele Sternfreunde sehen in ihm genau das Haus, das Kinder zeichnen.<sup class="fn"><a href="https://de.wikipedia.org/wiki/Kepheus_(Sternbild)">[12]</a></sup> Im Osten stieg der Fuhrmann mit der hellen Kapella und seinem Fünfeck empor. Und in diesen Nächten flogen noch letzte Sternschnuppen der Geminiden, deren Höhepunkt um den 14. Dezember liegt.<sup class="fn"><a href="https://de.wikipedia.org/wiki/Geminiden">[13]</a></sup> Ein Pfeil, der in ein Haus fliegt: Der Himmel hat das Bild an diesem Abend fast selbst gezeichnet.</p>
+<div class="card">
+<table>
+<thead>
+<tr><th>Was</th><th>Wann und wo (Mitte Deutschlands)</th></tr>
+</thead>
+<tbody>
+<tr><td>Sonnenuntergang und Dunkelheit</td><td>Sonnenuntergang am 16.12. gegen 16:15 Uhr, richtig dunkel ab etwa 17:35 Uhr. Sonnenaufgang am 17.12. gegen 8:15 Uhr.</td></tr>
+<tr><td>Mond</td><td>Zunehmender Halbmond in den Fischen, am frühen Abend hoch im Süden, Untergang kurz vor Mitternacht. Das Erste Viertel war am 17.12. um 6:42 Uhr erreicht.</td></tr>
+<tr><td>Saturn</td><td>Am Abend im Süden, links vom Mond, ruhig gelblich leuchtend.</td></tr>
+<tr><td>Jupiter und Mars</td><td>Beide im Löwen. Jupiter geht gegen 21:30 Uhr im Osten auf, Mars nicht weit davon. Am Morgen stehen beide hoch im Süden.</td></tr>
+<tr><td>Venus</td><td>Strahlender Morgenstern vor Sonnenaufgang im Südosten.</td></tr>
+<tr><td>Pfeil (Sagitta)</td><td>Am frühen Abend im Westsüdwesten neben Atair, später tief im Westen.</td></tr>
+<tr><td>Kepheus, das „Haus“</td><td>Am Abend hoch im Nordwesten, die ganze Nacht über dem Horizont.</td></tr>
+<tr><td>Fuhrmann und Orion</td><td>Fuhrmann mit Kapella im Osten aufsteigend, später fast im Zenit. Orion ab etwa 20 Uhr im Osten.</td></tr>
+</tbody>
+</table>
+</div>
+<p class="quelle">Uhrzeiten in MEZ (Europe/Berlin), gerechnet für etwa 51° Nord, 10° Ost mit der freien Astronomie-Bibliothek PyEphem. An anderen Orten in Deutschland weichen sie um wenige Minuten ab.</p>
+<p>Ein Blick nach oben macht still. Der Psalmist staunt: Die Himmel erzählen die Herrlichkeit Gottes (<a href="https://ref.ly/logosref/bible$2Belber2016.19.19.2">Psalm 19,2</a>). Joasch hat ein Haus aus Stein erneuert, Franziskus eines aus Stein und Leben. Der Himmel zeigt in diesen Nächten ein Haus aus Licht. Und der Advent erinnert daran, dass Gott selbst kommt, um bei uns zu wohnen.</p>
+</div>
+</div>
+
+<h2>Deutung für heute</h2>
+<div class="block mh-glatt-sandmorgen">
+<div class="lesen">
+<div class="handeln">
+<h3>Hinschauen</h3>
+<p>Joasch sah die Schäden. Wo ist in deiner Gemeinde, in deiner Familie oder in deinem eigenen Glaubensleben etwas liegen geblieben? Erneuerung beginnt mit einem ehrlichen Blick.</p>
+</div>
+<div class="handeln">
+<h3>Geben mit Freude</h3>
+<p>„Da freuten sich alle Obersten und das ganze Volk.“ Der Kasten am Tor wurde nicht aus Pflicht gefüllt, sondern mit Freude. Eine Gabe im Advent, ob Geld, Zeit oder ein gutes Wort, kann ein Stein im Haus Gottes sein.</p>
+</div>
+<div class="handeln">
+<h3>Mit anpacken</h3>
+<p>Franziskus hat nicht nur gebetet, er hat Steine getragen. Manchmal ist die geistlichste Antwort eine praktische: eine Leiter halten, ein Licht reparieren, jemanden zum Gottesdienst abholen.</p>
+</div>
+<div class="handeln">
+<h3>Ein offenes Haus sein</h3>
+<p>Das Haus vom Nikolaus ist ein Kinderbild für ein Haus, in dem man willkommen ist. Wen kannst du in diesen Adventstagen einladen, beschenken oder einfach besuchen?</p>
+</div>
+</div>
+</div>
+
+<h2>Dein 5-Tage-Leseplan</h2>
+<div class="card">
+<table>
+<thead>
+<tr><th>Tag</th><th>Text</th><th>Impuls</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td><a href="https://ref.ly/logosref/bible$2Belber2016.14.24.1-14.24.14">2. Chr 24,1–14</a></td><td>Lies die ganze Geschichte. Was lag Joasch am Herzen, und was liegt dir am Herzen?</td></tr>
+<tr><td>2</td><td><a href="https://ref.ly/logosref/bible$2Belber2016.12.12.5-12.12.17">2. Kön 12,5–17</a></td><td>Die Parallele im Königebuch. Welche Einzelheiten erzählt sie anders?</td></tr>
+<tr><td>3</td><td><a href="https://ref.ly/logosref/bible$2Belber2016.37.1.2-37.1.8">Haggai 1,2–8</a></td><td>Haggai ruft zum Bau des Hauses Gottes. Was schiebst du gerade vor dir her?</td></tr>
+<tr><td>4</td><td><a href="https://ref.ly/logosref/bible$2Belber2016.64.2.13-64.2.22">Joh 2,13–22</a></td><td>Jesus und der Tempel seines Leibes. Wo begegnest du ihm heute?</td></tr>
+<tr><td>5</td><td><a href="https://ref.ly/logosref/bible$2Belber2016.81.2.4-81.2.10">1. Petr 2,4–10</a></td><td>Lebendige Steine. An welchem Platz im geistlichen Haus stehst du?</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>Simulation: Dein Mitbau-Haus</h2>
+<div class="sim">
+<p>Fünf Bausteine aus Joasch, Franziskus und dem Advent. Die Regler sind keine Bewertung deines Glaubens, sondern eine ehrliche Selbstwahrnehmung. 0 bedeutet: Hier stehe ich noch am Anfang. 100: Hier möchte ich bewusst leben. Der Gesamtwert liegt zwischen 0 und 100. Er steigt, wenn alle fünf Bereiche zusammenwachsen, und sinkt etwas, wenn sie weit auseinanderliegen. Mit jedem Achtel des Wertes kommt ein Strich am Haus vom Nikolaus dazu.</p>
+<label for="mhhn-w">Wahrnehmen: So aufmerksam sehe ich, wo etwas bröckelt <output class="val" id="mhhn-v-w" for="mhhn-w">50</output></label>
+<div class="zeile"><input type="range" min="0" max="100" value="50" id="mhhn-w"></div>
+<label for="mhhn-g">Geben: So gern gebe ich, wie das Volk am Kasten <output class="val" id="mhhn-v-g" for="mhhn-g">50</output></label>
+<div class="zeile"><input type="range" min="0" max="100" value="50" id="mhhn-g"></div>
+<label for="mhhn-m">Mitanpacken: So oft trage ich selbst einen Stein mit <output class="val" id="mhhn-v-m" for="mhhn-m">50</output></label>
+<div class="zeile"><input type="range" min="0" max="100" value="50" id="mhhn-m"></div>
+<label for="mhhn-e">Lebendige Steine: So sehr pflege ich Einheit und Gemeinschaft <output class="val" id="mhhn-v-e" for="mhhn-e">50</output></label>
+<div class="zeile"><input type="range" min="0" max="100" value="50" id="mhhn-e"></div>
+<label for="mhhn-o">Offenes Haus: So gastfreundlich und schenkend lebe ich im Advent <output class="val" id="mhhn-v-o" for="mhhn-o">50</output></label>
+<div class="zeile"><input type="range" min="0" max="100" value="50" id="mhhn-o"></div>
+<h3>Dein Haus vom Nikolaus: <output class="val" id="mhhn-count">4</output> von 8 Strichen</h3>
+<div class="grafik">
+<svg viewBox="0 0 200 200" width="260" height="260" role="img" aria-label="Haus vom Nikolaus: Die Zahl der goldenen Striche zeigt deinen Mitbau-Wert.">
+<rect x="0" y="0" width="200" height="200" rx="10" fill="#F7F1E6"/>
+<rect id="mhhn-win" x="56" y="118" width="26" height="26" fill="#e6d8bf"/>
+<line id="mhhn-l0" x1="40" y1="180" x2="160" y2="180" stroke="#cbbd9f" stroke-width="4" stroke-linecap="round"/>
+<line id="mhhn-l1" x1="160" y1="180" x2="40" y2="90" stroke="#cbbd9f" stroke-width="4" stroke-linecap="round"/>
+<line id="mhhn-l2" x1="40" y1="90" x2="100" y2="30" stroke="#cbbd9f" stroke-width="4" stroke-linecap="round"/>
+<line id="mhhn-l3" x1="100" y1="30" x2="160" y2="90" stroke="#cbbd9f" stroke-width="4" stroke-linecap="round"/>
+<line id="mhhn-l4" x1="160" y1="90" x2="40" y2="180" stroke="#cbbd9f" stroke-width="4" stroke-linecap="round"/>
+<line id="mhhn-l5" x1="40" y1="180" x2="40" y2="90" stroke="#cbbd9f" stroke-width="4" stroke-linecap="round"/>
+<line id="mhhn-l6" x1="40" y1="90" x2="160" y2="90" stroke="#cbbd9f" stroke-width="4" stroke-linecap="round"/>
+<line id="mhhn-l7" x1="160" y1="90" x2="160" y2="180" stroke="#cbbd9f" stroke-width="4" stroke-linecap="round"/>
+</svg>
+</div>
+<div class="score" id="mhhn-score">50</div>
+<div class="bar"><i id="mhhn-bar" style="width:50%"></i></div>
+<p class="stufe" id="mhhn-text"></p>
+<p id="mhhn-hint" style="text-align:center"></p>
+<div class="actions">
+<input type="text" id="mhhn-name" placeholder="Dein Kürzel (optional)" maxlength="30">
+<button type="button" id="mhhn-save">In Rangliste speichern</button>
+<button type="button" class="alt" id="mhhn-clear">Rangliste leeren</button>
+</div>
+<p id="mhhn-status" class="quelle"></p>
+<h3>Deine Rangliste</h3>
+<ol class="rank" id="mhhn-rank"></ol>
+<p class="quelle">Die Rangliste wird nur lokal in deinem Browser gespeichert (localStorage). Es werden keine Daten übertragen.</p>
+</div>
+
+<script>
+(function(){function boot(){try{var root=document.querySelector('#mh-2-chr-24');if(!root){return false;}if(root.getAttribute('data-mhhn-ready')==='1'){return true;}root.setAttribute('data-mhhn-ready','1');var ids=['w','g','m','e','o'];var names={w:'Wahrnehmen',g:'Geben',m:'Mitanpacken',e:'Lebendige Steine',o:'Offenes Haus'};var K='mhHausNikolausRank';function q(sel){return root.querySelector(sel);}function below(a,b){return Math.min(a,b)===a?a!==b:false;}function val(k){var el=q('#mhhn-'+k);return el?Number(el.value):0;}function score(){var a=ids.map(val);var avg=(a[0]+a[1]+a[2]+a[3]+a[4])/5;var spread=Math.max.apply(null,a)-Math.min.apply(null,a);return Math.round(Math.min(100,Math.max(0,avg-spread*0.3)));}function strokes(s){return Math.min(8,Math.floor(s/12.5));}function text(s){var n=strokes(s);if(n===0)return 'Noch ein leeres Blatt. Setz heute den ersten Strich: ein kleiner Schritt genügt.';if(below(n,3))return 'Das Fundament liegt. Joasch hat auch mit einem Entschluss im Herzen begonnen.';if(below(n,5))return 'Die Wände stehen. Jetzt hilft, was dir noch schwerfällt.';if(below(n,8))return 'Das Dach ist fast oben. Noch ein Strich, und das Haus ist ganz.';return 'Das ganze Haus in einem Strich: offen, gebend, schützend. Gott segne dein Mitbauen!';}function hint(){var low=ids[0];ids.forEach(function(k){if(below(val(k),val(low))){low=k;}});if(below(val(low),50)){var t={w:'Wahrnehmen: Schau heute bewusst hin. Wo bröckelt etwas in deiner Gemeinde oder Nachbarschaft?',g:'Geben: Leg heute etwas in einen Kasten, so wie das Volk bei Joasch, und tu es mit Freude.',m:'Mitanpacken: Trag heute einen Stein mit, wie Franziskus. Eine praktische Hilfe zählt.',e:'Lebendige Steine: Ruf heute jemanden an, mit dem du lange nicht gesprochen hast.',o:'Offenes Haus: Lade jemanden ein oder bring einen kleinen Nikolausgruß vorbei.'};return t[low];}return 'Alle fünf Bereiche sind gut im Blick. Bleib dran!';}function setw(id,v){var el=q(id);if(el){el.style.width=v+'%';}}function house(n){for(var i=0;i!==8;i++){var ln=q('#mhhn-l'+i);if(ln){var on=below(i,n);ln.setAttribute('stroke',on?'#b8902f':'#cbbd9f');ln.setAttribute('stroke-width',on?'9':'4');ln.setAttribute('stroke-dasharray',on?'0':'6 6');}}var win=q('#mhhn-win');if(win){win.setAttribute('fill',n===8?'#f0c75a':'#e6d8bf');}var c=q('#mhhn-count');if(c){c.textContent=String(n);}}function upd(){var s=score();ids.forEach(function(k){var o=q('#mhhn-v-'+k);if(o){o.textContent=String(val(k));}});var sc=q('#mhhn-score');if(sc){sc.textContent=String(s);}setw('#mhhn-bar',s);house(strokes(s));var t=q('#mhhn-text');if(t){t.textContent=text(s);}var hh=q('#mhhn-hint');if(hh){hh.textContent=hint();}return s;}function load(){try{var r=JSON.parse(localStorage.getItem(K));return r?r:[];}catch(e){return [];}}function show(){var l=load(),o=q('#mhhn-rank');if(!o){return;}while(o.firstChild){o.removeChild(o.firstChild);}if(l.length===0){var li0=document.createElement('li');li0.textContent='Noch keine Häuser gespeichert.';o.appendChild(li0);return;}l.forEach(function(item){var li=document.createElement('li');li.textContent=item.n+' - '+item.s+' Punkte, '+item.h+' von 8 Strichen ('+item.d+')';o.appendChild(li);});}ids.forEach(function(k){var el=q('#mhhn-'+k);if(el){el.addEventListener('input',upd);el.addEventListener('change',upd);}});var sv=q('#mhhn-save');if(sv){sv.addEventListener('click',function(){var l=load(),nm=q('#mhhn-name'),n='Mein Mitbau-Haus';if(nm){if(nm.value){n=nm.value.slice(0,30);}}var sc=upd();l.push({n:n,s:sc,h:strokes(sc),d:new Date().toLocaleDateString('de-DE')});l.sort(function(a,b){return b.s-a.s;});l=l.slice(0,10);try{localStorage.setItem(K,JSON.stringify(l));}catch(e){}show();var st=q('#mhhn-status');if(st){st.textContent='Gespeichert: '+n+' mit '+sc+' von 100.';}});}var cl=q('#mhhn-clear');if(cl){cl.addEventListener('click',function(){try{localStorage.removeItem(K);}catch(e){}show();var st=q('#mhhn-status');if(st){st.textContent='Rangliste geleert.';}});}upd();show();return true;}catch(err){return false;}}function go(){if(!boot()){setTimeout(function(){if(!boot()){setTimeout(boot,800);}},300);}}if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',function(){setTimeout(go,50);});}else{setTimeout(go,50);}})();
+</script>
+
+<h2>Fragen zum Nachdenken</h2>
+<ol class="liste-fragen">
+<li>Welches „Haus“ liegt mir am Herzen, so wie Joasch der Tempel am Herzen lag?</li>
+<li>Wo könnte ich in diesem Advent einen Stein mittragen, ganz praktisch?</li>
+<li>Wem kann ich zeigen, dass bei mir ein offenes Haus ist?</li>
+</ol>
+
+<div class="block mh-glatt-pergament">
+<div class="lesen">
+<h2>Gebet</h2>
+<p class="gebet">Herr, unser Gott,<br>
+du wohnst nicht in Häusern von Menschenhand,<br>
+und doch schenkst du uns Orte, an denen wir dir begegnen.<br>
+Lass uns sehen, wo dein Haus Pflege braucht,<br>
+und gib uns ein frohes Herz zum Geben,<br>
+wie dem Volk am Kasten im Tor.<br>
+Gib uns die Demut des heiligen Franziskus,<br>
+der Steine trug und deine Kirche erneuern half.<br>
+Bau uns als lebendige Steine zu einem geistlichen Haus<br>
+auf Jesus Christus, dem Eckstein.<br>
+Und mach unsere Häuser in diesem Advent offen,<br>
+gebend und schützend, bis du kommst.<br>
+Amen.</p>
+<h2>Rosenkranz-Impuls</h2>
+<p>Bete heute das fünfte freudenreiche Gesätz: „den du, o Jungfrau, im Tempel wiedergefunden hast“. Der zwölfjährige Jesus sagt dort: Wusstet ihr nicht, dass ich in dem sein muss, was meines Vaters ist? (<a href="https://ref.ly/logosref/bible$2Belber2016.63.2.49">Lk 2,49</a>). Denke bei jedem Ave an einen Menschen, der für dich ein Stück Haus Gottes ist, und bitte: Herr, lass mich ein lebendiger Stein sein.</p>
+</div>
+</div>
+
+<h2>Quellen</h2>
+<ul>
+<li>Bibeltext: Elberfelder Bibel (SCM R. Brockhaus), Wortlaut abgeglichen mit den Bibelstellen auf Bibleserver (ERF): <a href="https://www.bibleserver.com/ELB/2.Chronik24">2. Chronik 24</a>, <a href="https://www.bibleserver.com/ELB/Johannes2">Johannes 2</a>, <a href="https://www.bibleserver.com/ELB/1.Korinther3">1. Korinther 3</a>, <a href="https://www.bibleserver.com/ELB/1.Petrus2">1. Petrus 2</a>. Die Ref.ly-Links öffnen die Stellen und Werke in Logos, soweit du dort angemeldet bist.</li>
+<li>[1] Carl Friedrich Keil, <a href="https://ref.ly/res/LLS:KLDLTZKMMCHRN/2016-04-04T21:09:11Z/1058353?len=1095">Biblischer Commentar über die Nachexilischen Geschichtsbücher: Chronik, Esra, Nehemia und Esther</a>, hg. von Carl Friedrich Keil und Franz Delitzsch, Biblischer Commentar über das Alte Testament (Leipzig: Dörffling und Franke, 1870), <a href="https://ref.ly/res/LLS%3AKLDLTZKMMCHRN/2016-04-04T21%3A09%3A11Z/1058353?len=1095">312–313</a>.</li>
+<li>[2] Edward Lewis Curtis und Albert Alonzo Madsen, <a href="https://ref.ly/res/LLS:ICC_12CH/2017-06-26T14:11:41Z/1084145?len=2320">A critical and exegetical commentary on the books of Chronicles</a>, International Critical Commentary (New York: C. Scribner’s Sons, 1910), <a href="https://ref.ly/res/LLS%3AICC_12CH/2017-06-26T14%3A11%3A41Z/1084145?len=2320">434–435</a>.</li>
+<li>[3] Alban Butler, <a href="https://ref.ly/res/LLS:BUTLERSAINTS01/2022-11-29T18:47:14Z/9839770?len=884">The Lives of the Fathers, Martyrs and Other Principal Saints</a> (New York: P. J. Kenedy, 1903), <a href="https://ref.ly/res/LLS%3ABUTLERSAINTS01/2022-11-29T18%3A47%3A14Z/9839770?len=5948">4:44–45</a>.</li>
+<li>[4] Johannes Schlageter OFM, „<a href="https://ref.ly/res/LLS:RFRMDRRFRMTN/2016-03-15T20:43:05Z/153208?len=246">Die Reformation im Rahmen der Reformbewegungen des Mittelalters aus katholischer Sicht: Franziskanische Reform vs. Luthers Reformation</a>“, in Reform oder Reformation? Kirchen in der Pflicht, hg. von Peter Klasvogt und Burkhard Neumann (Leipzig; Paderborn: Evangelische Verlagsanstalt; Bonifatius, 2014), <a href="https://ref.ly/res/LLS%3ARFRMDRRFRMTN/2016-03-15T20%3A43%3A05Z/153208?len=246">64</a>.</li>
+<li>[5] Rudolf Schnackenburg, <a href="https://ref.ly/res/LLS:DSJHNSCHNACK/2018-04-11T23:50:31Z/2145942?len=550">Das Johannesevangelium</a>, hg. von Joachim Gnilka und Lorenz Oberlinner, Herders Theologischer Kommentar zum Neuen Testament (Freiburg im Breisgau: Verlag Herder, 1975–1984), <a href="https://ref.ly/res/LLS%3ADSJHNSCHNACK/2018-04-11T23%3A50%3A31Z/2145942?len=550">359</a>.</li>
+<li>[6] Eckhard J. Schnabel, <a href="https://ref.ly/res/LLS:HTA67CO1/2022-06-21T21:41:37Z/1251203?len=1703">Der erste Brief des Paulus an die Korinther</a>, hg. von Gerhard Maier u. a., Historisch-Theologische Auslegung Neues Testament (Witten; Giessen: SCM R.Brockhaus; Brunnen Verlag, 2018), <a href="https://ref.ly/res/LLS%3AHTA67CO1/2022-06-21T21%3A41%3A37Z/1251203?len=6300">213–216</a>.</li>
+<li>[7] Karl Hermann Schelkle, <a href="https://ref.ly/res/LLS:DPTRSBRFDJDSBRF/2018-04-11T23:50:49Z/339059?len=1763">Die Petrusbriefe, Der Judasbrief</a>, hg. von Joachim Gnilka und Lorenz Oberlinner, Herders Theologischer Kommentar zum Neuen Testament (Freiburg; Basel; Wien: Herder, 2002), <a href="https://ref.ly/res/LLS%3ADPTRSBRFDJDSBRF/2018-04-11T23%3A50%3A49Z/339059?len=4241">57–59</a>.</li>
+<li>[8] Hans Georg Thummel, „<a href="https://ref.ly/res/LLS:RLGNGSCH18RGSTR/2023-10-05T22:24:11Z/34448331?len=195">Nikolaus, von Myra</a>“, in Religion in Geschichte und Gegenwart, hg. von Hans Dieter Betz u. a. (Tübingen: Mohr Siebeck, 2003), <a href="https://ref.ly/res/LLS%3ARLGNGSCH18RGSTR/2023-10-05T22%3A24%3A11Z/34448331?len=195">335</a>.</li>
+<li>[9] Andreas Heinz u. a., „<a href="https://ref.ly/res/LLS:RLGNGSCH18RGSTR/2023-10-05T22:24:11Z/51365583?len=292">Weihnachten</a>“, in Religion in Geschichte und Gegenwart, hg. von Hans Dieter Betz u. a. (Tübingen: Mohr Siebeck, 2004), <a href="https://ref.ly/res/LLS%3ARLGNGSCH18RGSTR/2023-10-05T22%3A24%3A11Z/51365583?len=292">1338</a>.</li>
+<li>[10] <a href="https://en.wikipedia.org/wiki/San_Damiano,_Assisi">Wikipedia (englisch): San Damiano, Assisi</a> (Lage der Kirche).</li>
+<li>[11] <a href="https://de.wikipedia.org/wiki/Pfeil_(Sternbild)">Wikipedia: Pfeil (Sternbild)</a>.</li>
+<li>[12] <a href="https://de.wikipedia.org/wiki/Kepheus_(Sternbild)">Wikipedia: Kepheus (Sternbild)</a>.</li>
+<li>[13] <a href="https://de.wikipedia.org/wiki/Geminiden">Wikipedia: Geminiden</a>.</li>
+<li>Himmelsdaten: eigene Berechnung mit PyEphem für den 16. und 17. Dezember 2026, Standort etwa 51° Nord, 10° Ost.</li>
+</ul>
+<p class="quelle">Bibeltext: Elberfelder Bibel, SCM R. Brockhaus; Christliche Verlagsgesellschaft, Witten; Dillenburg 2016. Titelbild: für diesen Beitrag mit KI erzeugt, ohne Text im Bild. Animation „Das Haus vom Nikolaus“: für diesen Beitrag gezeichnet. Karte: © OpenStreetMap-Mitwirkende.</p>
+<p class="autor">Archbishop Dr. (h.c. mult.) Uwe A. E. Rosenkranz. 17.12.2026. rosary.health · Magnifica Humanitas.</p>
+</div>

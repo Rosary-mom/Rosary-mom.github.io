@@ -1,0 +1,29 @@
+LIESMICH – Andacht „Kirchenrestauration und Tempelbau“ (2. Chronik 24,4–14)
+Stand: 17. Dezember 2026, Europe/Berlin
+STATUS: Auf GitHub Pages veröffentlicht (Probe-Ausnahme A bis zur WV am 21.12.2026). Für rosary.health und uwerosenkranz.com liegt die WordPress-Datei bereit.
+
+Live-Adresse (GitHub Pages):
+  https://rosary-mom.github.io/blog/2026-12-17-kirchenrestauration-haus-des-nikolaus/
+
+So kommt der Beitrag in WordPress:
+  1. Neuen Beitrag anlegen, Kategorie „Blog“, Titel „Kirchenrestauration und Tempelbau“.
+  2. Einen Block „Individuelles HTML“ (Custom HTML) einfügen.
+  3. Den gesamten Inhalt von wordpress-paste-2026-12-17.html hineinkopieren (als einen Block, nichts aufteilen).
+  4. Veröffentlichen und die öffentliche Seite testen (Regler bewegen, Haus wächst, in Rangliste speichern).
+  Blogger: blogger-paste-2026-12-17.html im HTML-Editor einfügen.
+
+Dateien
+  index-2026-12-17.html / index.html             Seite für GitHub Pages
+  wordpress-paste-2026-12-17.html                ein Block "Individuelles HTML" für WordPress
+  blogger-paste-2026-12-17.html                  für den HTML-Editor bei Blogger
+  kirchenrestauration-haus-des-nikolaus-2026-12-17.jpg   Titelbild 1280x720, JPEG, KI-erzeugt, kein Text im Bild
+  haus-des-nikolaus-2026-12-17.gif               Animation 800x450, 44 Bilder, Endlosschleife (ca. 230 KB)
+
+Bildadressen (absolut):
+  https://rosary-mom.github.io/blog/2026-12-17-kirchenrestauration-haus-des-nikolaus/kirchenrestauration-haus-des-nikolaus-2026-12-17.jpg
+  https://rosary-mom.github.io/blog/2026-12-17-kirchenrestauration-haus-des-nikolaus/haus-des-nikolaus-2026-12-17.gif
+
+Inhalt: Elberfelder-Text 2 Chr 24,4–14 (V. 10 und 13 hervorgehoben, mit Bibleserver abgeglichen), Logos-Vorlage vollständig verarbeitet
+(Joasch, Franziskus/San Damiano, Joh 2, 1 Kor 3, 1 Petr 2, Haus des Nikolaus) mit allen 9 Logos-Belegen, Karte San Damiano,
+Grafik „Drei Häuser“, Himmelsblick 16./17.12.2026 (Pfeil/Sagitta, Kepheus als „Haus“, Halbmond, Saturn, Jupiter, Mars, Venus, Geminiden),
+5-Tage-Leseplan, Simulation „Mitbau-Haus“ (Score 0–100, Haus vom Nikolaus wächst Strich für Strich, lokale Rangliste), Gebet, Rosenkranz-Impuls (5. freudenreiches Gesätz).
