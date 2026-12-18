@@ -1,0 +1,27 @@
+LIESMICH – Andacht „Prüft aber alles, das Gute haltet fest“ (1. Thessalonicher 5,16–24)
+Stand: 18. Dezember 2026, Europe/Berlin
+STATUS: Auf GitHub Pages veröffentlicht (dauerhafte Freigabe seit 17.12.2026 / Probezeit-Ausnahme A). Für rosary.health und uwerosenkranz.com liegt die WordPress-Datei bereit.
+
+Live-Adresse (GitHub Pages):
+  https://rosary-mom.github.io/blog/2026-12-18-1-thess-5-21-prueft-aber-alles/
+
+So kommt der Beitrag in WordPress:
+  1. Neuen Beitrag anlegen, Kategorie „Blog“, Titel „Prüft aber alles, das Gute haltet fest“.
+  2. Einen Block „Individuelles HTML“ (Custom HTML) einfügen.
+  3. Den gesamten Inhalt von wordpress-paste-2026-12-18.html hineinkopieren (als einen Block, nichts aufteilen).
+  4. Veröffentlichen und die öffentliche Seite testen (Regler bewegen, Score und Rangliste prüfen).
+  Blogger: blogger-paste-2026-12-18.html im HTML-Editor einfügen.
+
+Dateien
+  index-2026-12-18.html / index.html             Seite für GitHub Pages
+  wordpress-paste-2026-12-18.html                ein Block "Individuelles HTML" für WordPress
+  blogger-paste-2026-12-18.html                  für den HTML-Editor bei Blogger
+  prueft-aber-alles-2026-12-18.jpg             Titelbild 1280x720, JPEG (< 400 KB), KI-erzeugt, kein Text im Bild
+
+Bildadresse (absolut):
+  https://rosary-mom.github.io/blog/2026-12-18-1-thess-5-21-prueft-aber-alles/prueft-aber-alles-2026-12-18.jpg
+
+Inhalt: Elberfelder-Text 1. Thess 5,16–24 (V. 21 hervorgehoben, mit Bibleserver abgeglichen), BibleProject Deutsch Video (1. Thessalonicher),
+historischer Kontext (Thessaloniki an der Via Egnatia, dokimazein / Prüfstein), OpenStreetMap-Karte Thessaloniki,
+Inline-SVG „Der Weg der Unterscheidung“, Auslegung für heute, 7 Querverweise, 5-Tage-Leseplan,
+Simulation „Der Prüfstein-Kompass“ (Score 0–100 + lokale Rangliste), Nachdenkfragen, Gebet und Rosenkranz-Impuls (3. glorreiches Gesätz).
