@@ -1,0 +1,32 @@
+LIESMICH – Adventskalender-Andacht „Psalm 73 und heutige Zuversicht“ (Psalm 73,25–28)
+Stand: 18. Dezember 2026, Europe/Berlin
+STATUS: Auf GitHub Pages veröffentlicht (dauerhafte Freigabe für Andachten auf rosary-mom.github.io seit 17.12.2026; Uwe: „Ladde alle posts auf github sowie unseren Blogs“). Für rosary.health und uwerosenkranz.com liegt die WordPress-Datei bereit.
+
+Live-Adresse (GitHub Pages):
+  https://rosary-mom.github.io/blog/2026-12-18-psalm-73-zuversicht/
+
+So kommt der Beitrag in WordPress:
+  1. Neuen Beitrag anlegen, Kategorie „Blog“, Titel „Psalm 73 und heutige Zuversicht“.
+  2. Einen Block „Individuelles HTML“ (Custom HTML) einfügen.
+  3. Den gesamten Inhalt von wordpress-paste-2026-12-18.html hineinkopieren (als einen Block, nichts aufteilen).
+  4. Veröffentlichen und die öffentliche Seite testen (Regler bewegen, Haus wächst auf dem Felsen, in Rangliste speichern).
+  Blogger: blogger-paste-2026-12-18.html im HTML-Editor einfügen.
+
+Dateien
+  index-2026-12-18.html / index.html             Seite für GitHub Pages
+  wordpress-paste-2026-12-18.html                ein Block "Individuelles HTML" für WordPress
+  blogger-paste-2026-12-18.html                  für den HTML-Editor bei Blogger
+  psalm-73-zuversicht-2026-12-18.jpg             Titelbild 1280x720, JPEG (ca. 215 KB), KI-erzeugt, kein Text im Bild
+  haus-des-nikolaus-fels-2026-12-18.gif          neue Animation 800x450, 50 Bilder, Endlosschleife (ca. 350 KB)
+
+Bildadressen (absolut):
+  https://rosary-mom.github.io/blog/2026-12-18-psalm-73-zuversicht/psalm-73-zuversicht-2026-12-18.jpg
+  https://rosary-mom.github.io/blog/2026-12-18-psalm-73-zuversicht/haus-des-nikolaus-fels-2026-12-18.gif
+
+Inhalt: Elberfelder-Text Psalm 73,25–28 (V. 26 und 28 hervorgehoben, mit Bibleserver ELB abgeglichen), Uwes Logos-Ausarbeitung vollständig
+(Krise, Gott als höchstes Gut, Hoffnung trotz Vergänglichkeit, Gottesnähe als das eigentliche Gute, Zeugnis, bleibende Botschaft) mit allen 5 Logos-Belegen,
+Brücke zum Morgen-Post 1. Thess 5,21 (gegenseitig verlinkt), BibleProject Deutsch „Buchvideo: Psalmen“ (oEmbed 200),
+neue Animation „Das Haus auf dem Fels“, 5-Tage-Leseplan, Simulation „Das Haus auf dem Fels“ (Score 0–100, Haus vom Nikolaus wächst Strich für Strich auf dem Felsen, lokale Rangliste),
+Nachdenkfragen, Gebet, Rosenkranz-Impuls (4. glorreiches Gesätz).
+
+Bauteile (Vorlage, Generator, Test): /workspace/brain/blog/2026-12-18-psalm-73-zuversicht/
