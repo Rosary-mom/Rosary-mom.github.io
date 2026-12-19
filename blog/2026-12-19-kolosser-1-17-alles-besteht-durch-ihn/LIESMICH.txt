@@ -1,0 +1,27 @@
+LIESMICH – Andacht „Und alles besteht durch ihn“ (Kolosser 1,15–20, Schwerpunkt V. 17)
+Stand: 19. Dezember 2026, Europe/Berlin
+STATUS: Auf GitHub Pages veröffentlicht (dauerhafte Freigabe seit 17.12.2026). Für rosary.health und uwerosenkranz.com liegt die WordPress-Datei bereit.
+
+Live-Adresse (GitHub Pages):
+  https://rosary-mom.github.io/blog/2026-12-19-kolosser-1-17-alles-besteht-durch-ihn/
+
+So kommt der Beitrag in WordPress:
+  1. Neuen Beitrag anlegen, Kategorie „Blog“, Titel „Und alles besteht durch ihn (Kolosser 1,17)“.
+  2. Einen Block „Individuelles HTML“ (Custom HTML) einfügen.
+  3. Den gesamten Inhalt von wordpress-paste-2026-12-19.html hineinkopieren (als einen Block, nichts aufteilen).
+  4. Veröffentlichen und die öffentliche Seite testen (Regler bewegen, Score und Rangliste prüfen).
+  Blogger: blogger-paste-2026-12-19.html im HTML-Editor einfügen.
+
+Dateien
+  index-2026-12-19.html / index.html             Seite für GitHub Pages
+  wordpress-paste-2026-12-19.html                ein Block "Individuelles HTML" für WordPress
+  blogger-paste-2026-12-19.html                  für den HTML-Editor bei Blogger
+  alles-besteht-durch-ihn-2026-12-19.jpg       Titelbild 1280x720, JPEG (< 400 KB), KI-erzeugt, kein Text im Bild
+
+Bildadresse (absolut):
+  https://rosary-mom.github.io/blog/2026-12-19-kolosser-1-17-alles-besteht-durch-ihn/alles-besteht-durch-ihn-2026-12-19.jpg
+
+Inhalt: Elberfelder-Text Kolosser 1,15–20 (V. 17 hervorgehoben, mit Bibleserver ELB abgeglichen), BibleProject Deutsch Video (Kolosser),
+historischer und sprachlicher Kontext (Kolossä im Lykostal, Epaphras, Christushymnus, pro pantōn, synestēken), OpenStreetMap-Karte Kolossä,
+Inline-SVG „Die tragende Mitte“, Auslegung für heute, 7 Querverweise, 5-Tage-Leseplan,
+Simulation „Der Mitte-Kompass“ (Score 0–100 + lokale Rangliste), Nachdenkfragen, Gebet und Rosenkranz-Impuls (3. freudenreiches Gesätz).
