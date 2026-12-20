@@ -1,0 +1,11 @@
+rosary.health · Blogbeitrag Tagesthema · 20.12.2026 (4. Advent)
+Bibelstelle: Philipper 4,4–7 (Elberfelder 2016)
+Titel: Der Herr ist nahe – Freude, Milde und der Friede Gottes
+Live-URL: https://rosary-mom.github.io/blog/2026-12-20-philipper-4-4-7-der-herr-ist-nahe/
+Titelbild: https://rosary-mom.github.io/blog/2026-12-20-philipper-4-4-7-der-herr-ist-nahe/philipper-4-freude-4-advent-2026-12-20.jpg
+
+Dateien in diesem Ordner:
+- wordpress-paste-2026-12-20.html  (als EINEN Block „Individuelles HTML“ in WordPress einfügen)
+- blogger-paste-2026-12-20.html    (für Blogger in der HTML-Ansicht einfügen)
+- index.html / index-2026-12-20.html (eigenständige Seite auf GitHub Pages)
+- philipper-4-freude-4-advent-2026-12-20.jpg (Titelbild, JPEG < 400 KB, 1280x720)
