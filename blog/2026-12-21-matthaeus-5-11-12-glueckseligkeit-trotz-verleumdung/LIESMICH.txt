@@ -1,0 +1,11 @@
+rosary.health · Blogbeitrag Tagesthema · 21.12.2026
+Bibelstelle: Matthäus 5,11–12 (Elberfelder 2016)
+Titel: Glückseligkeit trotz Verleumdung
+Live-URL: https://rosary-mom.github.io/blog/2026-12-21-matthaeus-5-11-12-glueckseligkeit-trotz-verleumdung/
+Titelbild: https://rosary-mom.github.io/blog/2026-12-21-matthaeus-5-11-12-glueckseligkeit-trotz-verleumdung/glueckseligkeit-trotz-verleumdung-2026-12-21.jpg
+
+Dateien in diesem Ordner:
+- wordpress-paste-2026-12-21.html  (als EINEN Block „Individuelles HTML“ in WordPress einfügen)
+- blogger-paste-2026-12-21.html    (für Blogger in der HTML-Ansicht einfügen)
+- index.html / index-2026-12-21.html (eigenständige Seite auf GitHub Pages)
+- glueckseligkeit-trotz-verleumdung-2026-12-21.jpg (Titelbild, JPEG, 1280x720)
