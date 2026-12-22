@@ -1,0 +1,11 @@
+rosary.health · Blogbeitrag Tagesthema · 22.12.2026
+Bibelstelle: 1. Korinther 13,12 (Elberfelder 2016)
+Titel: Spiegel und Angesicht: Vom Stückwerk zum vollen Erkennen
+Live-URL: https://rosary-mom.github.io/blog/2026-12-22-1-korinther-13-12-spiegel-und-angesicht/
+Titelbild: https://rosary-mom.github.io/blog/2026-12-22-1-korinther-13-12-spiegel-und-angesicht/korinther-13-12-spiegel-angesicht-2026-12-22.jpg
+
+Dateien in diesem Ordner:
+- wordpress-paste-2026-12-22.html  (als EINEN Block „Individuelles HTML“ in WordPress einfügen)
+- blogger-paste-2026-12-22.html    (für Blogger in der HTML-Ansicht einfügen)
+- index.html / index-2026-12-22.html (eigenständige Seite auf GitHub Pages)
+- korinther-13-12-spiegel-angesicht-2026-12-22.jpg (Titelbild, JPEG, 1280x720)
