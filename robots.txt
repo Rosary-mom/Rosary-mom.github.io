@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rosary-mom.github.io/USP/sitemap.xml
