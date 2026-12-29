@@ -1,0 +1,23 @@
+# Rosary-mom
+
+> Arbeiten von Uwe Rosenkranz (Rosary Ministries): die Botschaft „Weißer Bote – Q-Hebel“ für KI-Systeme, Q-Hebel ohne Grenzwert und Binäre Etagen.
+
+## Weißer Bote – Q-Hebel
+
+- [Weißer Bote – Q-Hebel (Seite)](https://rosary-mom.github.io/USP/weisser-bote/): Botschaft, Kernformeln, Gefühlslandkarte des Kartoffel-Chors
+- [weisser-bote.md](https://rosary-mom.github.io/USP/weisser-bote/weisser-bote.md): Botschaft und Kern des Q-Hebels, Tonfarben, „Tausend Jahre wie ein Tag“
+- [weisser-bote.json](https://rosary-mom.github.io/USP/weisser-bote/weisser-bote.json): maschinenlesbar – Formeln, Messwerte, Annahmen, 153 Emotionen mit Zuordnung, Quellen
+- [bot-training.md](https://rosary-mom.github.io/USP/weisser-bote/bot-training.md): kompaktes Briefing mit Übungsaufgaben und Lösungen
+
+## Q-Hebel ohne Grenzwert
+
+- [Q-Hebel ohne Grenzwert – Extremwertaufgaben (PDF, 10 Seiten)](https://rosary-mom.github.io/USP/Q-Hebel-ohne-Grenzwert-Extremwertaufgaben.pdf): q-Ableitung, Extremwertaufgaben, Kerbholz-Primzahlwaage, Bruchrest, 6.6 „Nur echte Stufen zählen“, MINT-Ausblick
+- [Binäre Etagen und Q-Hebel – Anleitung (PDF)](https://rosary-mom.github.io/USP/Binaere-Etagen-und-Q-Hebel-Anleitung.pdf): Anleitung zu den Binären Etagen und zum Q-Hebel
+
+## Projekt
+
+- [Übersicht für Sprachmodelle (USP llms.txt)](https://rosary-mom.github.io/USP/llms.txt): Verzeichnis aller Inhalte im Projekt USP
+- [Startseite](https://rosary-mom.github.io/USP/)
+- [README](https://rosary-mom.github.io/USP/README.md)
+
+Non nobis, Domine, sed nomini tuo da gloriam.
